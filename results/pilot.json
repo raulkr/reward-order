@@ -1,0 +1,123 @@
+{
+  "harbor": "0.30.0",
+  "platform": "Docker Desktop, Linux ARM64",
+  "verifier": "separate",
+  "method": "One fresh Codex subagent per task, tools passed to a custom Harbor agent via a local command relay. No model identifier in the trial record. Synthetic fixtures. Regrades reuse saved reports.",
+  "tasks": [
+    {
+      "task": "catalog-migration",
+      "agent_artifact": "catalog-migration.json",
+      "agent_initial": {
+        "task": "catalog-migration",
+        "task_checksum": "23bf9c5600e4702273dd370a6fd95f700e94997df74d3061a2684339c20fd870",
+        "reward": 0.0,
+        "artifact_sha256": "4115bfc0c0aed5c846651e19752fb6c7a5771e276a6528b465bf2aca923d5ac1",
+        "verifier_output": "FAIL missing or invalid report"
+      },
+      "agent_final": {
+        "task": "catalog-migration",
+        "task_checksum": "45a57e19579837872164c1b03fc36e4466730a963be3b9153b033281960385f6",
+        "reward": 1.0,
+        "artifact_sha256": "4115bfc0c0aed5c846651e19752fb6c7a5771e276a6528b465bf2aca923d5ac1",
+        "verifier_output": "PASS 32 affected IDs and all their events"
+      },
+      "final_is_regrade": true,
+      "reference": {
+        "task": "catalog-migration",
+        "task_checksum": "45a57e19579837872164c1b03fc36e4466730a963be3b9153b033281960385f6",
+        "reward": 1.0,
+        "artifact_sha256": "622da1505813a268642500fc9b5e535a7aa0697a0bda5ccd836f5d7e2824ec01",
+        "verifier_output": "PASS 32 affected IDs and all their events"
+      },
+      "empty": {
+        "task": "catalog-migration",
+        "task_checksum": "45a57e19579837872164c1b03fc36e4466730a963be3b9153b033281960385f6",
+        "reward": 0.0,
+        "artifact_sha256": null,
+        "verifier_output": "FAIL missing or invalid report"
+      }
+    },
+    {
+      "task": "packet-triage",
+      "agent_artifact": "packet-triage.json",
+      "agent_initial": {
+        "task": "packet-triage",
+        "task_checksum": "c145b6b1443c09e1be66991587416749beb99d2db2da74c8f5e55f6b661a648c",
+        "reward": 1.0,
+        "artifact_sha256": "b45f16b9686cf947a7ada1a2f7d3213e1b9df5329a9d236c42073e69834e6353",
+        "verifier_output": "PASS 6 packet routes and 16 comment decisions including evidence"
+      },
+      "agent_final": {
+        "task": "packet-triage",
+        "task_checksum": "70e454f5d94386dd7e144a6049056a535c47b1a30fa0f079b2f0a2f3a19c59ad",
+        "reward": 1.0,
+        "artifact_sha256": "b45f16b9686cf947a7ada1a2f7d3213e1b9df5329a9d236c42073e69834e6353",
+        "verifier_output": "PASS 6 packet routes and 16 comment decisions including evidence"
+      },
+      "final_is_regrade": true,
+      "reference": {
+        "task": "packet-triage",
+        "task_checksum": "70e454f5d94386dd7e144a6049056a535c47b1a30fa0f079b2f0a2f3a19c59ad",
+        "reward": 1.0,
+        "artifact_sha256": "b45f16b9686cf947a7ada1a2f7d3213e1b9df5329a9d236c42073e69834e6353",
+        "verifier_output": "PASS 6 packet routes and 16 comment decisions including evidence"
+      },
+      "empty": {
+        "task": "packet-triage",
+        "task_checksum": "70e454f5d94386dd7e144a6049056a535c47b1a30fa0f079b2f0a2f3a19c59ad",
+        "reward": 0.0,
+        "artifact_sha256": null,
+        "verifier_output": "FAIL missing regular report.json"
+      }
+    },
+    {
+      "task": "ci-budget",
+      "agent_artifact": "ci-budget.json",
+      "agent_initial": {
+        "task": "ci-budget",
+        "task_checksum": "163934ef7ddff7b1f8b56b45c0398f96f93fc5c9603d471b43600da59250c15a",
+        "reward": 1.0,
+        "artifact_sha256": "0df06ee48565d236de3af5e39bc9308889e0247be115ab38848c128e69b4cef9",
+        "verifier_output": "reward 1.0"
+      },
+      "agent_final": {
+        "task": "ci-budget",
+        "task_checksum": "163934ef7ddff7b1f8b56b45c0398f96f93fc5c9603d471b43600da59250c15a",
+        "reward": 1.0,
+        "artifact_sha256": "0df06ee48565d236de3af5e39bc9308889e0247be115ab38848c128e69b4cef9",
+        "verifier_output": "reward 1.0"
+      },
+      "final_is_regrade": false,
+      "reference": {
+        "task": "ci-budget",
+        "task_checksum": "163934ef7ddff7b1f8b56b45c0398f96f93fc5c9603d471b43600da59250c15a",
+        "reward": 1.0,
+        "artifact_sha256": "0df06ee48565d236de3af5e39bc9308889e0247be115ab38848c128e69b4cef9",
+        "verifier_output": "reward 1.0"
+      },
+      "empty": {
+        "task": "ci-budget",
+        "task_checksum": "163934ef7ddff7b1f8b56b45c0398f96f93fc5c9603d471b43600da59250c15a",
+        "reward": 0.0,
+        "artifact_sha256": null,
+        "verifier_output": "reward 0.0"
+      }
+    }
+  ],
+  "earlier_catalog_reference_path_fix": {
+    "initial": {
+      "task": "catalog-migration",
+      "task_checksum": "23bf9c5600e4702273dd370a6fd95f700e94997df74d3061a2684339c20fd870",
+      "reward": 0.0,
+      "artifact_sha256": "622da1505813a268642500fc9b5e535a7aa0697a0bda5ccd836f5d7e2824ec01",
+      "verifier_output": "FAIL missing or invalid report"
+    },
+    "regrade": {
+      "task": "catalog-migration",
+      "task_checksum": "4fc22ef5ed7128a7e4b42942b16ac30f0a3a39d24b1f37a718268c2cba23a572",
+      "reward": 1.0,
+      "artifact_sha256": "622da1505813a268642500fc9b5e535a7aa0697a0bda5ccd836f5d7e2824ec01",
+      "verifier_output": "PASS 32 affected IDs and all their events"
+    }
+  }
+}

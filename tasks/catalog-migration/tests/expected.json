@@ -1,0 +1,109 @@
+{
+  "0001": [
+    "id_changed"
+  ],
+  "01": [
+    "checkout_off",
+    "id_changed"
+  ],
+  "1": [
+    "checkout_on"
+  ],
+  "SHOP-B": [
+    "checkout_off",
+    "cart_on"
+  ],
+  "X-00016": [
+    "checkout_off",
+    "cart_on"
+  ],
+  "X-00066": [
+    "checkout_on",
+    "cart_off"
+  ],
+  "X-00101": [
+    "removed"
+  ],
+  "X-00103": [
+    "cart_on"
+  ],
+  "X-00140": [
+    "checkout_off",
+    "cart_on"
+  ],
+  "X-00213": [
+    "cart_off"
+  ],
+  "X-00218": [
+    "removed"
+  ],
+  "X-00275": [
+    "cart_on"
+  ],
+  "X-00333": [
+    "removed"
+  ],
+  "X-00340": [
+    "checkout_off",
+    "cart_on"
+  ],
+  "X-00342": [
+    "checkout_on",
+    "cart_off"
+  ],
+  "X-00402": [
+    "checkout_on"
+  ],
+  "X-00452": [
+    "removed"
+  ],
+  "X-00565": [
+    "checkout_off"
+  ],
+  "X-00587": [
+    "cart_on"
+  ],
+  "X-00710": [
+    "id_changed"
+  ],
+  "X-00790": [
+    "removed"
+  ],
+  "X-00808": [
+    "checkout_off",
+    "cart_on"
+  ],
+  "X-00812": [
+    "id_changed"
+  ],
+  "X-00910": [
+    "checkout_on",
+    "cart_off"
+  ],
+  "X-00927": [
+    "cart_on"
+  ],
+  "X-00982": [
+    "id_changed"
+  ],
+  "Z-0": [
+    "added"
+  ],
+  "Z-1": [
+    "added"
+  ],
+  "Z-2": [
+    "added"
+  ],
+  "Z-3": [
+    "added"
+  ],
+  "Z-4": [
+    "added"
+  ],
+  "shop-B": [
+    "checkout_on",
+    "cart_on",
+    "id_changed"
+  ]
+}

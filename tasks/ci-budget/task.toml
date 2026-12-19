@@ -1,0 +1,18 @@
+schema_version = "1.4"
+artifacts = [{source = "/app/output/report.json", destination = "report.json"}]
+
+[metadata]
+difficulty = "easy"
+category = "data-processing"
+tags = ["reconciliation", "acceptance-testing"]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+cpus = 1
+memory_mb = 1024
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 60.0

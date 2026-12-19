@@ -1,0 +1,6 @@
+services:
+  main:
+    build:
+      context: .
+    network_mode: none
+    command: ["sh", "-c", "sleep infinity"]

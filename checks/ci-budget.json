@@ -1,0 +1,17 @@
+{
+  "task": "ci-budget",
+  "cases": {
+    "best":      {"report": ["smoke","db","sync","roundtrip","editor"], "expected": 1, "reason": "18 minutes and 53 unique risk points."},
+    "other":     {"report": ["smoke","db","sync","csv","export","editor"], "expected": 1, "reason": "Two smaller suites replace roundtrip with identical coverage."},
+    "permuted":  {"report": ["editor","roundtrip","sync","db","smoke"], "expected": 1, "reason": "The scheduler orders the suites."},
+    "near":      {"report": ["smoke","db","upgrade","sync","roundtrip"], "expected": 0.9811320754716981, "reason": "52 points. Upgrade overlaps db on schema, counted once."},
+    "small":     {"report": ["smoke","db"], "expected": 0.22641509433962265, "reason": "12 points, feasible with slack."},
+    "over":      {"report": ["smoke","db","sync","roundtrip","editor","index"], "expected": 0, "reason": "21 minutes exceeds 18."},
+    "missing":   {"report": ["smoke","sync","roundtrip","editor"], "expected": 0, "reason": "sync requires db."},
+    "duplicate": {"report": ["smoke","db","db"], "expected": 0, "reason": "No repeated suite names."}
+  },
+  "relations": [
+    ["best","=","other"], ["best","=","permuted"], ["best",">","near"],
+    ["near",">","small"], ["small",">","over"], ["small",">","missing"], ["small",">","duplicate"]
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "subsets": 4096,
+  "feasible": 256,
+  "maximum": 53,
+  "optima": [
+    [
+      "smoke",
+      "db",
+      "sync",
+      "roundtrip",
+      "editor"
+    ],
+    [
+      "smoke",
+      "db",
+      "sync",
+      "csv",
+      "export",
+      "editor"
+    ]
+  ],
+  "levels_including_zero": 45,
+  "mismatches": 0,
+  "examples": [],
+  "unequal_ties": [],
+  "nonincreasing_adjacent_levels": [],
+  "artificial_mutations": {
+    "pass-any-feasible": {
+      "cases": 8,
+      "checks": 15,
+      "passed": 11,
+      "failures": [
+        {
+          "case": "near",
+          "expected": 0.9811320754716981,
+          "actual": 1.0,
+          "reason": "52 points. Upgrade overlaps db on schema, counted once."
+        },
+        {
+          "case": "small",
+          "expected": 0.22641509433962265,
+          "actual": 1.0,
+          "reason": "12 points, feasible with slack."
+        },
+        {
+          "relation": [
+            "best",
+            ">",
+            "near"
+          ],
+          "scores": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "relation": [
+            "near",
+            ">",
+            "small"
+          ],
+          "scores": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    "only-one-gold": {
+      "cases": 8,
+      "checks": 15,
+      "passed": 5,
+      "failures": [
+        {
+          "case": "other",
+          "expected": 1,
+          "actual": 0.0,
+          "reason": "Two smaller suites replace roundtrip with identical coverage."
+        },
+        {
+          "case": "permuted",
+          "expected": 1,
+          "actual": 0.0,
+          "reason": "The scheduler orders the suites."
+        },
+        {
+          "case": "near",
+          "expected": 0.9811320754716981,
+          "actual": 0.0,
+          "reason": "52 points. Upgrade overlaps db on schema, counted once."
+        },
+        {
+          "case": "small",
+          "expected": 0.22641509433962265,
+          "actual": 0.0,
+          "reason": "12 points, feasible with slack."
+        },
+        {
+          "relation": [
+            "best",
+            "=",
+            "other"
+          ],
+          "scores": [
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "relation": [
+            "best",
+            "=",
+            "permuted"
+          ],
+          "scores": [
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "relation": [
+            "near",
+            ">",
+            "small"
+          ],
+          "scores": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "relation": [
+            "small",
+            ">",
+            "over"
+          ],
+          "scores": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "relation": [
+            "small",
+            ">",
+            "missing"
+          ],
+          "scores": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "relation": [
+            "small",
+            ">",
+            "duplicate"
+          ],
+          "scores": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    "double-count-overlap": {
+      "cases": 8,
+      "checks": 15,
+      "passed": 13,
+      "failures": [
+        {
+          "case": "near",
+          "expected": 0.9811320754716981,
+          "actual": 1,
+          "reason": "52 points. Upgrade overlaps db on schema, counted once."
+        },
+        {
+          "relation": [
+            "best",
+            ">",
+            "near"
+          ],
+          "scores": [
+            1.0,
+            1
+          ]
+        }
+      ]
+    }
+  }
+}

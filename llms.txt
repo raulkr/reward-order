@@ -1,0 +1,15 @@
+# Reward Order
+
+Check ties, strict improvements, infeasible plans and exact rewards for graded agent tasks.
+
+- [Instructions](https://github.com/raulkr/reward-order#readme)
+- [Python CLI](https://raw.githubusercontent.com/raulkr/reward-order/main/reward_order.py)
+- [Labeled JSON contract](https://raw.githubusercontent.com/raulkr/reward-order/main/checks/ci-budget.json)
+- [Observed Harbor scores](https://raw.githubusercontent.com/raulkr/reward-order/main/results/observed.json)
+- [Agent trials](https://raw.githubusercontent.com/raulkr/reward-order/main/results/pilot.json)
+- [Local subset audit](https://raw.githubusercontent.com/raulkr/reward-order/main/results/exhaustive.json)
+- [Docker tasks](https://github.com/raulkr/reward-order/tree/main/tasks)
+
+Run python3 reward_order.py checks/ci-budget.json results/observed.json in a checkout.
+Exit 0 means pass. Exit 1 means assertion failure. Exit 2 means invalid input.
+All examples have public solutions. Do not use these scores to rank agents.

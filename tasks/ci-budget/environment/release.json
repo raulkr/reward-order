@@ -1,0 +1,19 @@
+{
+  "minutes": 18,
+  "mandatory": ["smoke"],
+  "weights": {"startup": 4, "schema": 8, "sync": 9, "import": 6, "export": 5, "retry": 7, "locale": 3, "upgrade": 10, "cache": 4, "search": 3, "undo": 6, "history": 5},
+  "suites": {
+    "smoke":        {"minutes": 2, "covers": ["startup"]},
+    "db":           {"minutes": 3, "covers": ["schema"]},
+    "upgrade":      {"minutes": 4, "covers": ["upgrade", "schema"], "requires": ["db"]},
+    "sync":         {"minutes": 4, "covers": ["sync", "retry"], "requires": ["db"]},
+    "roundtrip":    {"minutes": 5, "covers": ["import", "export", "locale"]},
+    "csv":          {"minutes": 3, "covers": ["import", "locale"]},
+    "export":       {"minutes": 2, "covers": ["export"]},
+    "editor":       {"minutes": 4, "covers": ["undo", "history"]},
+    "replica":      {"minutes": 5, "covers": ["sync", "history"], "requires": ["db"]},
+    "resume":       {"minutes": 4, "covers": ["retry", "cache"]},
+    "index":        {"minutes": 3, "covers": ["cache", "search"]},
+    "rollback":     {"minutes": 4, "covers": ["undo", "schema"], "requires": ["db"]}
+  }
+}

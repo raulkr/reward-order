@@ -1,0 +1,126 @@
+{
+  "AQ-017": {
+    "route": "ready",
+    "comments": {
+      "01": {
+        "action": "accept_reply",
+        "events": [
+          "EV-12"
+        ]
+      },
+      "1": {
+        "action": "accept_reply",
+        "events": [
+          "EV-16"
+        ]
+      },
+      "P3": {
+        "action": "accept_reply",
+        "events": [
+          "EV-19"
+        ]
+      }
+    }
+  },
+  "AQ-071": {
+    "route": "return",
+    "comments": {
+      "01": {
+        "action": "correct_reference",
+        "events": [
+          "EV-21"
+        ]
+      },
+      "R2": {
+        "action": "complete_reply",
+        "events": [
+          "EV-22"
+        ]
+      },
+      "Q6": {
+        "action": "request_reply",
+        "events": []
+      }
+    }
+  },
+  "AQ-172": {
+    "route": "escalate",
+    "comments": {
+      "C1": {
+        "action": "resolve_conflict",
+        "events": [
+          "EV-25",
+          "EV-3"
+        ]
+      },
+      "C2": {
+        "action": "request_reply",
+        "events": [
+          "EV-27"
+        ]
+      },
+      "C3": {
+        "action": "accept_reply",
+        "events": [
+          "EV-28"
+        ]
+      }
+    }
+  },
+  "AQ-173": {
+    "route": "return",
+    "comments": {
+      "C1": {
+        "action": "correct_reference",
+        "events": [
+          "EV-29"
+        ]
+      },
+      "C2": {
+        "action": "request_reply",
+        "events": []
+      },
+      "C3": {
+        "action": "accept_reply",
+        "events": [
+          "EV-31"
+        ]
+      }
+    }
+  },
+  "AQ-174": {
+    "route": "escalate",
+    "comments": {
+      "C1": {
+        "action": "resolve_conflict",
+        "events": [
+          "EV-32",
+          "EV-33"
+        ]
+      },
+      "C2": {
+        "action": "accept_reply",
+        "events": [
+          "EV-35"
+        ]
+      }
+    }
+  },
+  "AQ-180": {
+    "route": "ready",
+    "comments": {
+      "p3": {
+        "action": "accept_reply",
+        "events": [
+          "EV-36"
+        ]
+      },
+      "P3": {
+        "action": "accept_reply",
+        "events": [
+          "EV-39"
+        ]
+      }
+    }
+  }
+}
