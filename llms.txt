@@ -2,6 +2,9 @@
 
 Check ties, strict improvements, infeasible plans and exact rewards for graded agent tasks.
 
+- [Ten real Terminal-Bench graders](https://raulkr.github.io/reward-order/)
+- [Task results and source links](https://raulkr.github.io/reward-order/results.json)
+- [Reproduce the Terminal-Bench 4.1 audit](https://github.com/raulkr/reward-order/tree/v0.2.0/audits/terminal-bench-4.1)
 - [Instructions](https://github.com/raulkr/reward-order#readme)
 - [Python CLI](https://raw.githubusercontent.com/raulkr/reward-order/main/reward_order.py)
 - [Labeled JSON contract](https://raw.githubusercontent.com/raulkr/reward-order/main/checks/ci-budget.json)

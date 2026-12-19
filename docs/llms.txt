@@ -1,0 +1,8 @@
+# Reward Order — Ten Terminal-Bench 4.1 graders
+Independent functional checks of the pinned v4.1.0 release, 19 December 2026.
+Six upstream grading scripts, four focused rule checks. The sample is purposive.
+- [Full report](https://raulkr.github.io/reward-order/)
+- [Raw evidence](https://raulkr.github.io/reward-order/results.json)
+- [Reproduction and scope](https://github.com/raulkr/reward-order/tree/v0.2.0/audits/terminal-bench-4.1)
+- [Pinned upstream](https://github.com/harbor-framework/terminal-bench/tree/4070d6cef56a7d20cb5dc98d5e10ada88a6b9440)
+- [Machine-readable release assets](https://github.com/raulkr/reward-order/releases/tag/v0.2.0)

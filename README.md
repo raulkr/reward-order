@@ -4,6 +4,12 @@ Does an agent grader give a better plan more credit? This small Python tool chec
 
 Try the [test scheduling problem](tasks/ci-budget/instruction.md). Two different plans cover 53 risk points in 18 minutes. A third plan covers 52. A grader that rewards every feasible plan gives them the same score. A grader that accepts just one reference plan rejects a second optimum. Both would pass a reference solution and an empty submission.
 
+## Ten real Terminal-Bench graders
+
+[Interactive audit](https://raulkr.github.io/reward-order/) · [Full report and source links](audits/terminal-bench-4.1/) · [Observations](audits/terminal-bench-4.1/results.json)
+
+The same MusicXML score passed, failed and passed again under different internal filenames. A workbook lost credit after a cosmetic tab rename. We checked ten tasks at Terminal-Bench v4.1.0 using six complete grader scripts and four focused tests. The independent study includes all controls and limits. Run `python3 audits/terminal-bench-4.1/scorecard.py` for the full-grader comparisons using the published observations.
+
 ## Run in seconds
 
 Python 3.10 or newer is sufficient to check recorded scores. No model credentials or services are required.
