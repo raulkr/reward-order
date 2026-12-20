@@ -1,4 +1,13 @@
-# Reward Order — Ten Terminal-Bench 4.1 graders
+# Reward Order
+
+Independent checks of agent task graders. The 100-task audit covers five families. Fourteen mismatches across three shared rules include two follow-ups. No population estimates.
+
+- [100 tasks across five Harbor benchmarks](https://raulkr.github.io/reward-order/harbor-100/)
+- [100-task machine-readable records](https://raulkr.github.io/reward-order/harbor-100/results.json)
+- [CSV with both passes](https://raulkr.github.io/reward-order/harbor-100/results.csv)
+- [100-task sampling, interpretation and reproduction](https://github.com/raulkr/reward-order/tree/v0.3.0/audits/harbor-100)
+
+## Terminal-Bench 4.1
 Independent functional checks of the pinned v4.1.0 release, 19 December 2026.
 Six upstream grading scripts, four focused rule checks. The sample is purposive.
 - [Full report](https://raulkr.github.io/reward-order/)

@@ -1,0 +1,454 @@
+{
+  "arc_agi_2": {
+    "dataset": "arcprize/arc-agi-2",
+    "sha256": "eb5b06cd04808ec3b88a6fe065b81f28b6d5c9deff35b895f1f8931b49eb7809",
+    "tasks": [
+      {
+        "id": "195c6913_1",
+        "hub": "arcprize/195c6913_1",
+        "sha256": "d5fa2dd56df49ea864a1f5ff310ba879c60d4073b7c7172bf9548c50ad12d07e",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/config.json": true,
+          "tests/expected.json": true,
+          "tests/test.sh": true,
+          "tests/verify.py": true
+        }
+      },
+      {
+        "id": "1ae2feb7_1",
+        "hub": "arcprize/1ae2feb7_1",
+        "sha256": "dfa0a0f96d3356480cede7f96d842939af93bf1a8906bf5577d48fdbdefdd30b",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/config.json": true,
+          "tests/expected.json": true,
+          "tests/test.sh": true,
+          "tests/verify.py": true
+        }
+      },
+      {
+        "id": "20a9e565_0",
+        "hub": "arcprize/20a9e565_0",
+        "sha256": "110bf99d61579069020e9b4028105ca0dfaeacf4826b82849ea1b693ee3275aa",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/config.json": true,
+          "tests/expected.json": true,
+          "tests/test.sh": true,
+          "tests/verify.py": true
+        }
+      },
+      {
+        "id": "291dc1e1_0",
+        "hub": "arcprize/291dc1e1_0",
+        "sha256": "cfba3903fd5d0cebb2f3066e69cf715b65e57c5ac97cb1f6a5663aac72f9bc9a",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/config.json": true,
+          "tests/expected.json": true,
+          "tests/test.sh": true,
+          "tests/verify.py": true
+        }
+      },
+      {
+        "id": "36a08778_0",
+        "hub": "arcprize/36a08778_0",
+        "sha256": "967e9e04d96aa0a8f0d3f5a98eeee5f0538d648b02d3f37b65c8e1f9524a171b",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/config.json": true,
+          "tests/expected.json": true,
+          "tests/test.sh": true,
+          "tests/verify.py": true
+        }
+      },
+      {
+        "id": "4e34c42c_1",
+        "hub": "arcprize/4e34c42c_1",
+        "sha256": "8982c037398c256bbb0930d9b18c55aafb6bbb4e524aa3c4c4cc7d7aca9ae969",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/config.json": true,
+          "tests/expected.json": true,
+          "tests/test.sh": true,
+          "tests/verify.py": true
+        }
+      },
+      {
+        "id": "53fb4810_0",
+        "hub": "arcprize/53fb4810_0",
+        "sha256": "9335bf50b8ac04c694e99943cc1434ef75f6bdd4e3d9afe38f885fa8c49923e8",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/config.json": true,
+          "tests/expected.json": true,
+          "tests/test.sh": true,
+          "tests/verify.py": true
+        }
+      },
+      {
+        "id": "581f7754_1",
+        "hub": "arcprize/581f7754_1",
+        "sha256": "6a66ccd0e6fc07d4d94e61bc42ee5b79e65a09b3e0999db2f66ad3047d4c995f",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/config.json": true,
+          "tests/expected.json": true,
+          "tests/test.sh": true,
+          "tests/verify.py": true
+        }
+      },
+      {
+        "id": "5961cc34_0",
+        "hub": "arcprize/5961cc34_0",
+        "sha256": "5e7d43c07cf3e54f6de5ddb2f8353dab193fbfbf5263a4658334cdaae39870a4",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/config.json": true,
+          "tests/expected.json": true,
+          "tests/test.sh": true,
+          "tests/verify.py": true
+        }
+      },
+      {
+        "id": "67e490f4_0",
+        "hub": "arcprize/67e490f4_0",
+        "sha256": "dccdb3cdf3f070532a65a767507e38079b51914115541edaa647f21e8e7d0b1f",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/config.json": true,
+          "tests/expected.json": true,
+          "tests/test.sh": true,
+          "tests/verify.py": true
+        }
+      },
+      {
+        "id": "7666fa5d_0",
+        "hub": "arcprize/7666fa5d_0",
+        "sha256": "0091f333a1855b93f28247bfe3fa136db850452cf0c68e731c8a0753243bd0d1",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/config.json": true,
+          "tests/expected.json": true,
+          "tests/test.sh": true,
+          "tests/verify.py": true
+        }
+      },
+      {
+        "id": "78332cb0_0",
+        "hub": "arcprize/78332cb0_0",
+        "sha256": "2ee5ecdd5f31554e6dd925d37bae9f6dfc0a67220d13d1692d931fcbfc42b449",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/config.json": true,
+          "tests/expected.json": true,
+          "tests/test.sh": true,
+          "tests/verify.py": true
+        }
+      },
+      {
+        "id": "9385bd28_1",
+        "hub": "arcprize/9385bd28_1",
+        "sha256": "498b5419393d08a707d4e50ae73cc2921af0c3157a972679326511e7fd5eb930",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/config.json": true,
+          "tests/expected.json": true,
+          "tests/test.sh": true,
+          "tests/verify.py": true
+        }
+      },
+      {
+        "id": "a32d8b75_1",
+        "hub": "arcprize/a32d8b75_1",
+        "sha256": "e15784160d220a828a01f60aeae3a79ef076a719f094dca3a49b2b6ad3b3bcdc",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/config.json": true,
+          "tests/expected.json": true,
+          "tests/test.sh": true,
+          "tests/verify.py": true
+        }
+      },
+      {
+        "id": "a47bf94d_0",
+        "hub": "arcprize/a47bf94d_0",
+        "sha256": "8915d230359233e5c3f66aa284370f4d1446551a919ea6d61c9e1c1060e62c31",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/config.json": true,
+          "tests/expected.json": true,
+          "tests/test.sh": true,
+          "tests/verify.py": true
+        }
+      },
+      {
+        "id": "b99e7126_0",
+        "hub": "arcprize/b99e7126_0",
+        "sha256": "890d5bb4a6724d13cd40f5babbbdad2987ba7001df3163641e727a98e6073ca0",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/config.json": true,
+          "tests/expected.json": true,
+          "tests/test.sh": true,
+          "tests/verify.py": true
+        }
+      },
+      {
+        "id": "bf45cf4b_0",
+        "hub": "arcprize/bf45cf4b_0",
+        "sha256": "3e4a71eeb1e3e968deb5c760e767f3a85435da8b4ba816deaf07d3bbaaa2bfb6",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/config.json": true,
+          "tests/expected.json": true,
+          "tests/test.sh": true,
+          "tests/verify.py": true
+        }
+      },
+      {
+        "id": "c4d067a0_0",
+        "hub": "arcprize/c4d067a0_0",
+        "sha256": "52bfb5f023c3d6a2a8cc12effee3797818e30d5b546863cb0fd550bb604b847e",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/config.json": true,
+          "tests/expected.json": true,
+          "tests/test.sh": true,
+          "tests/verify.py": true
+        }
+      },
+      {
+        "id": "c7f57c3e_0",
+        "hub": "arcprize/c7f57c3e_0",
+        "sha256": "d4a01443adcd95ee26a950b83cb9690d3ced0fea932373a37e440b6a3cda8e6b",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/config.json": true,
+          "tests/expected.json": true,
+          "tests/test.sh": true,
+          "tests/verify.py": true
+        }
+      },
+      {
+        "id": "e12f9a14_1",
+        "hub": "arcprize/e12f9a14_1",
+        "sha256": "5ddeeb436265b285ebc4e2ddffa9709fb9f371d98c0d6ca65d200ba17ee816b8",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/config.json": true,
+          "tests/expected.json": true,
+          "tests/test.sh": true,
+          "tests/verify.py": true
+        }
+      }
+    ]
+  },
+  "dabstep": {
+    "dataset": "adyen/dabstep",
+    "sha256": "0edf62c0bdf7003b1d1f934f1547df1c051877e076d5b6f6a2d99caf8b6432b3",
+    "tasks": [
+      {
+        "id": "dabstep-1289",
+        "hub": "adyen/1289",
+        "sha256": "29b21667b65f9883651e47d1dc09e755f38b5cba2458b2e27fe11f21f4eb3be7",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/scorer.py": true,
+          "tests/test.sh": true
+        }
+      },
+      {
+        "id": "dabstep-1433",
+        "hub": "adyen/1433",
+        "sha256": "90375af21835dfc5a62c62e48990ec9e6b7f02d70e7f271e7f6d761ac78ddeb2",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/scorer.py": true,
+          "tests/test.sh": true
+        }
+      },
+      {
+        "id": "dabstep-1459",
+        "hub": "adyen/1459",
+        "sha256": "21f8f2b26703d5c4c2ef3710692d2cd403bcb516658001c7e076391f06cc511c",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/scorer.py": true,
+          "tests/test.sh": true
+        }
+      },
+      {
+        "id": "dabstep-1699",
+        "hub": "adyen/1699",
+        "sha256": "eec6cb11522d9079c892932f4f5f012503fc102683607081a56abeed37379066",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/scorer.py": true,
+          "tests/test.sh": true
+        }
+      },
+      {
+        "id": "dabstep-1705",
+        "hub": "adyen/1705",
+        "sha256": "c8fae6fe6a9df52b38b5f2a39316963da6a51f370e93b7ee9d81b9e6b3634328",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/scorer.py": true,
+          "tests/test.sh": true
+        }
+      },
+      {
+        "id": "dabstep-1826",
+        "hub": "adyen/1826",
+        "sha256": "1d6356bbb0941b78a43d843a94262c5d560fcf034d67e2615f037cc8d06908cb",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/scorer.py": true,
+          "tests/test.sh": true
+        }
+      },
+      {
+        "id": "dabstep-1840",
+        "hub": "adyen/1840",
+        "sha256": "de6d8232272b4343314f66920799ce2733725b3efd005e0a1b96727ba1b97372",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/scorer.py": true,
+          "tests/test.sh": true
+        }
+      },
+      {
+        "id": "dabstep-1875",
+        "hub": "adyen/1875",
+        "sha256": "16dad861d0dbdf5f0f060eff414b8aed39edecd6a6b2c4f4ccd290f241be79f7",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/scorer.py": true,
+          "tests/test.sh": true
+        }
+      },
+      {
+        "id": "dabstep-1931",
+        "hub": "adyen/1931",
+        "sha256": "24038659b5942c4a81f9a31e3d33402bb854ea8ec471927150368e445faae2ef",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/scorer.py": true,
+          "tests/test.sh": true
+        }
+      },
+      {
+        "id": "dabstep-2316",
+        "hub": "adyen/2316",
+        "sha256": "7af25210178d6d3cf06c4d51ee63540472616554dd86bace1b4d5d1a6f09703e",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/scorer.py": true,
+          "tests/test.sh": true
+        }
+      },
+      {
+        "id": "dabstep-2463",
+        "hub": "adyen/2463",
+        "sha256": "4af7215490053de56f4e110d455b67b3f657509892c0b9100331227d4b024e4e",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/scorer.py": true,
+          "tests/test.sh": true
+        }
+      },
+      {
+        "id": "dabstep-2481",
+        "hub": "adyen/2481",
+        "sha256": "d86ec21966c04bb29c533be21b89ec05e8cdc2a49876f665d018c8eaba0f9fa9",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/scorer.py": true,
+          "tests/test.sh": true
+        }
+      },
+      {
+        "id": "dabstep-2490",
+        "hub": "adyen/2490",
+        "sha256": "70774c32527366079606197dd4689d81e0f4313be264afdc327587df875e2b71",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/scorer.py": true,
+          "tests/test.sh": true
+        }
+      },
+      {
+        "id": "dabstep-2491",
+        "hub": "adyen/2491",
+        "sha256": "f916b1283417791affe924310318dbc3e3e40e77daaea98260fe883428ce3628",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/scorer.py": true,
+          "tests/test.sh": true
+        }
+      },
+      {
+        "id": "dabstep-2528",
+        "hub": "adyen/2528",
+        "sha256": "7f9898d79bd83aa74f3a914322a4b07492d046f5546fdba4784ccc3eecfd8c68",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/scorer.py": true,
+          "tests/test.sh": true
+        }
+      },
+      {
+        "id": "dabstep-2581",
+        "hub": "adyen/2581",
+        "sha256": "e1a157d487762128375ac55500e62fc41c6bf427bd26300487ee224498e0f33b",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/scorer.py": true,
+          "tests/test.sh": true
+        }
+      },
+      {
+        "id": "dabstep-2710",
+        "hub": "adyen/2710",
+        "sha256": "d6a8effcb71b4453bb8f74e3809e3f1a2035c6124e2087c9ec662df4e8493e60",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/scorer.py": true,
+          "tests/test.sh": true
+        }
+      },
+      {
+        "id": "dabstep-45",
+        "hub": "adyen/45",
+        "sha256": "911a23f2a6c7863d8816c5fa032ecec28d05f5e0b21a9a2bef8f99df88218140",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/scorer.py": true,
+          "tests/test.sh": true
+        }
+      },
+      {
+        "id": "dabstep-66",
+        "hub": "adyen/66",
+        "sha256": "4663f01fc01723fa6987363be721707d4e0c83b6499ce5696628f3fa1aa036b5",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/scorer.py": true,
+          "tests/test.sh": true
+        }
+      },
+      {
+        "id": "dabstep-793",
+        "hub": "adyen/793",
+        "sha256": "8fd47c7b520de1d85bcc045b3084aa3c08f1c1a8fa177ef6467545d04df79dc5",
+        "compared_local_files": {
+          "instruction.md": true,
+          "tests/scorer.py": true,
+          "tests/test.sh": true
+        }
+      }
+    ]
+  }
+}

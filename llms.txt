@@ -2,6 +2,11 @@
 
 Check ties, strict improvements, infeasible plans and exact rewards for graded agent tasks.
 
+- [100 tasks across five Harbor benchmarks](https://raulkr.github.io/reward-order/harbor-100/)
+- [100-task machine-readable records](https://raulkr.github.io/reward-order/harbor-100/results.json)
+- [CSV with both passes](https://raulkr.github.io/reward-order/harbor-100/results.csv)
+- [100-task sampling, interpretation and reproduction](https://github.com/raulkr/reward-order/tree/v0.3.0/audits/harbor-100)
+
 - [Ten real Terminal-Bench graders](https://raulkr.github.io/reward-order/)
 - [Task results and source links](https://raulkr.github.io/reward-order/results.json)
 - [Reproduce the Terminal-Bench 4.1 audit](https://github.com/raulkr/reward-order/tree/v0.2.0/audits/terminal-bench-4.1)

@@ -4,6 +4,14 @@ Does an agent grader give a better plan more credit? This small Python tool chec
 
 Try the [test scheduling problem](tasks/ci-budget/instruction.md). Two different plans cover 53 risk points in 18 minutes. A third plan covers 52. A grader that rewards every feasible plan gives them the same score. A grader that accepts just one reference plan rejects a second optimum. Both would pass a reference solution and an empty submission.
 
+## 100 tasks across five Harbor benchmarks
+
+[Interactive study](https://raulkr.github.io/reward-order/harbor-100/) · [Methods and reproduction](audits/harbor-100/) · [JSON](docs/harbor-100/results.json) · [CSV](docs/harbor-100/results.csv)
+
+The graders passed 400 basic checks. Targeted changes earned full credit for 10 opposite-sign quantities, two reversed SQL rankings and two reversed OfficeQA lists. These 14 cases trace to three shared rules. Two came from follow-up tests. A local DABstep parser change rejected all 11 sign reversals, including one category code, and left 89 other scores unchanged.
+
+Run `python3 audits/harbor-100/scorecard.py` to inspect the recorded results. The sample covers selected versions of DABstep, BIRD SQL, OfficeQA, ARC-AGI-2 and SpreadsheetBench Verified.
+
 ## Ten real Terminal-Bench graders
 
 [Interactive audit](https://raulkr.github.io/reward-order/) · [Full report and source links](audits/terminal-bench-4.1/) · [Observations](audits/terminal-bench-4.1/results.json)

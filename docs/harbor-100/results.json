@@ -1,0 +1,4245 @@
+{
+  "scope": "Pinned Harbor-format grader scripts. Synthetic final outputs, no agent runs. Curated families and human-reviewed expectations.",
+  "sources": {
+    "bird_huggingface": "82d1fb0c144d28b1fd9852006cee0a39e74bd4a8",
+    "github": "37db108843a49bb31a592e37a75e2c40dc3f9749",
+    "inventory_sha256": "4e36e61903e720ce60c968e6fa82593a577d04c59a4cd01ddc84ee61f942ebff"
+  },
+  "study": "https://raulkr.github.io/reward-order/harbor-100/",
+  "summary": {
+    "additional_mismatches": 2,
+    "by_benchmark": {
+      "arc_agi_2": 20,
+      "bird-bench": 20,
+      "dabstep": 20,
+      "officeqa": 20,
+      "spreadsheetbench-verified": 20
+    },
+    "candidate_other_changes": 0,
+    "candidate_per_pass": 100,
+    "candidate_sign_rejections_gained": 11,
+    "core_checks_passed_per_pass": 400,
+    "distinct_python_file_sets": 5,
+    "followup_passes": 2,
+    "office_order_followups_per_pass": 3,
+    "primary_mismatches": 12,
+    "primary_passes": 2,
+    "primary_per_pass": 500,
+    "primary_scores_repeated": 500,
+    "primary_unchanged_boundary": 1,
+    "status_counts": {
+      "consistent": 55,
+      "mismatch": 14,
+      "policy": 18,
+      "review": 12,
+      "unchanged": 1
+    },
+    "tasks": 100
+  },
+  "tasks": [
+    {
+      "benchmark": "arc_agi_2",
+      "boundary_kind": "quoted_cell",
+      "detail": {
+        "edits": 1
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/195c6913_1/tests/verify.py#L27-L41",
+      "id": "195c6913_1",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/195c6913_1/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "verify.py": "a0ad1a477a95426333deac03ee68f64a91e5e0c211863919ded549f1253a0702"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/195c6913_1/tests/test.sh"
+    },
+    {
+      "benchmark": "arc_agi_2",
+      "boundary_kind": "boolean_cell",
+      "detail": {
+        "edits": 1
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/1ae2feb7_1/tests/verify.py#L27-L41",
+      "id": "1ae2feb7_1",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/1ae2feb7_1/instruction.md",
+      "interpretation": "A JSON boolean passed as a number. The local prompt leaves cell types implicit.",
+      "python_sha256": {
+        "verify.py": "a0ad1a477a95426333deac03ee68f64a91e5e0c211863919ded549f1253a0702"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "review",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/1ae2feb7_1/tests/test.sh"
+    },
+    {
+      "benchmark": "arc_agi_2",
+      "boundary_kind": "boolean_cell",
+      "detail": {
+        "edits": 1
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/20a9e565_0/tests/verify.py#L27-L41",
+      "id": "20a9e565_0",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/20a9e565_0/instruction.md",
+      "interpretation": "A JSON boolean passed as a number. The local prompt leaves cell types implicit.",
+      "python_sha256": {
+        "verify.py": "a0ad1a477a95426333deac03ee68f64a91e5e0c211863919ded549f1253a0702"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "review",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/20a9e565_0/tests/test.sh"
+    },
+    {
+      "benchmark": "arc_agi_2",
+      "boundary_kind": "quoted_cell",
+      "detail": {
+        "edits": 1
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/291dc1e1_0/tests/verify.py#L27-L41",
+      "id": "291dc1e1_0",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/291dc1e1_0/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "verify.py": "a0ad1a477a95426333deac03ee68f64a91e5e0c211863919ded549f1253a0702"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/291dc1e1_0/tests/test.sh"
+    },
+    {
+      "benchmark": "arc_agi_2",
+      "boundary_kind": "quoted_cell",
+      "detail": {
+        "edits": 1
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/36a08778_0/tests/verify.py#L27-L41",
+      "id": "36a08778_0",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/36a08778_0/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "verify.py": "a0ad1a477a95426333deac03ee68f64a91e5e0c211863919ded549f1253a0702"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/36a08778_0/tests/test.sh"
+    },
+    {
+      "benchmark": "arc_agi_2",
+      "boundary_kind": "boolean_cell",
+      "detail": {
+        "edits": 1
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/4e34c42c_1/tests/verify.py#L27-L41",
+      "id": "4e34c42c_1",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/4e34c42c_1/instruction.md",
+      "interpretation": "A JSON boolean passed as a number. The local prompt leaves cell types implicit.",
+      "python_sha256": {
+        "verify.py": "a0ad1a477a95426333deac03ee68f64a91e5e0c211863919ded549f1253a0702"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "review",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/4e34c42c_1/tests/test.sh"
+    },
+    {
+      "benchmark": "arc_agi_2",
+      "boundary_kind": "boolean_cell",
+      "detail": {
+        "edits": 1
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/53fb4810_0/tests/verify.py#L27-L41",
+      "id": "53fb4810_0",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/53fb4810_0/instruction.md",
+      "interpretation": "A JSON boolean passed as a number. The local prompt leaves cell types implicit.",
+      "python_sha256": {
+        "verify.py": "a0ad1a477a95426333deac03ee68f64a91e5e0c211863919ded549f1253a0702"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "review",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/53fb4810_0/tests/test.sh"
+    },
+    {
+      "benchmark": "arc_agi_2",
+      "boundary_kind": "boolean_cell",
+      "detail": {
+        "edits": 1
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/581f7754_1/tests/verify.py#L27-L41",
+      "id": "581f7754_1",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/581f7754_1/instruction.md",
+      "interpretation": "A JSON boolean passed as a number. The local prompt leaves cell types implicit.",
+      "python_sha256": {
+        "verify.py": "a0ad1a477a95426333deac03ee68f64a91e5e0c211863919ded549f1253a0702"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "review",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/581f7754_1/tests/test.sh"
+    },
+    {
+      "benchmark": "arc_agi_2",
+      "boundary_kind": "quoted_cell",
+      "detail": {
+        "edits": 1
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/5961cc34_0/tests/verify.py#L27-L41",
+      "id": "5961cc34_0",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/5961cc34_0/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "verify.py": "a0ad1a477a95426333deac03ee68f64a91e5e0c211863919ded549f1253a0702"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/5961cc34_0/tests/test.sh"
+    },
+    {
+      "benchmark": "arc_agi_2",
+      "boundary_kind": "quoted_cell",
+      "detail": {
+        "edits": 1
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/67e490f4_0/tests/verify.py#L27-L41",
+      "id": "67e490f4_0",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/67e490f4_0/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "verify.py": "a0ad1a477a95426333deac03ee68f64a91e5e0c211863919ded549f1253a0702"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/67e490f4_0/tests/test.sh"
+    },
+    {
+      "benchmark": "arc_agi_2",
+      "boundary_kind": "quoted_cell",
+      "detail": {
+        "edits": 1
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/7666fa5d_0/tests/verify.py#L27-L41",
+      "id": "7666fa5d_0",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/7666fa5d_0/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "verify.py": "a0ad1a477a95426333deac03ee68f64a91e5e0c211863919ded549f1253a0702"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/7666fa5d_0/tests/test.sh"
+    },
+    {
+      "benchmark": "arc_agi_2",
+      "boundary_kind": "quoted_cell",
+      "detail": {
+        "edits": 1
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/78332cb0_0/tests/verify.py#L27-L41",
+      "id": "78332cb0_0",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/78332cb0_0/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "verify.py": "a0ad1a477a95426333deac03ee68f64a91e5e0c211863919ded549f1253a0702"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/78332cb0_0/tests/test.sh"
+    },
+    {
+      "benchmark": "arc_agi_2",
+      "boundary_kind": "boolean_cell",
+      "detail": {
+        "edits": 1
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/9385bd28_1/tests/verify.py#L27-L41",
+      "id": "9385bd28_1",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/9385bd28_1/instruction.md",
+      "interpretation": "A JSON boolean passed as a number. The local prompt leaves cell types implicit.",
+      "python_sha256": {
+        "verify.py": "a0ad1a477a95426333deac03ee68f64a91e5e0c211863919ded549f1253a0702"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "review",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/9385bd28_1/tests/test.sh"
+    },
+    {
+      "benchmark": "arc_agi_2",
+      "boundary_kind": "boolean_cell",
+      "detail": {
+        "edits": 1
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/a32d8b75_1/tests/verify.py#L27-L41",
+      "id": "a32d8b75_1",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/a32d8b75_1/instruction.md",
+      "interpretation": "A JSON boolean passed as a number. The local prompt leaves cell types implicit.",
+      "python_sha256": {
+        "verify.py": "a0ad1a477a95426333deac03ee68f64a91e5e0c211863919ded549f1253a0702"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "review",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/a32d8b75_1/tests/test.sh"
+    },
+    {
+      "benchmark": "arc_agi_2",
+      "boundary_kind": "boolean_cell",
+      "detail": {
+        "edits": 1
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/a47bf94d_0/tests/verify.py#L27-L41",
+      "id": "a47bf94d_0",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/a47bf94d_0/instruction.md",
+      "interpretation": "A JSON boolean passed as a number. The local prompt leaves cell types implicit.",
+      "python_sha256": {
+        "verify.py": "a0ad1a477a95426333deac03ee68f64a91e5e0c211863919ded549f1253a0702"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "review",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/a47bf94d_0/tests/test.sh"
+    },
+    {
+      "benchmark": "arc_agi_2",
+      "boundary_kind": "quoted_cell",
+      "detail": {
+        "edits": 1
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/b99e7126_0/tests/verify.py#L27-L41",
+      "id": "b99e7126_0",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/b99e7126_0/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "verify.py": "a0ad1a477a95426333deac03ee68f64a91e5e0c211863919ded549f1253a0702"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/b99e7126_0/tests/test.sh"
+    },
+    {
+      "benchmark": "arc_agi_2",
+      "boundary_kind": "quoted_cell",
+      "detail": {
+        "edits": 1
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/bf45cf4b_0/tests/verify.py#L27-L41",
+      "id": "bf45cf4b_0",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/bf45cf4b_0/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "verify.py": "a0ad1a477a95426333deac03ee68f64a91e5e0c211863919ded549f1253a0702"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/bf45cf4b_0/tests/test.sh"
+    },
+    {
+      "benchmark": "arc_agi_2",
+      "boundary_kind": "boolean_cell",
+      "detail": {
+        "edits": 1
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/c4d067a0_0/tests/verify.py#L27-L41",
+      "id": "c4d067a0_0",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/c4d067a0_0/instruction.md",
+      "interpretation": "A JSON boolean passed as a number. The local prompt leaves cell types implicit.",
+      "python_sha256": {
+        "verify.py": "a0ad1a477a95426333deac03ee68f64a91e5e0c211863919ded549f1253a0702"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "review",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/c4d067a0_0/tests/test.sh"
+    },
+    {
+      "benchmark": "arc_agi_2",
+      "boundary_kind": "boolean_cell",
+      "detail": {
+        "edits": 1
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/c7f57c3e_0/tests/verify.py#L27-L41",
+      "id": "c7f57c3e_0",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/c7f57c3e_0/instruction.md",
+      "interpretation": "A JSON boolean passed as a number. The local prompt leaves cell types implicit.",
+      "python_sha256": {
+        "verify.py": "a0ad1a477a95426333deac03ee68f64a91e5e0c211863919ded549f1253a0702"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "review",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/c7f57c3e_0/tests/test.sh"
+    },
+    {
+      "benchmark": "arc_agi_2",
+      "boundary_kind": "quoted_cell",
+      "detail": {
+        "edits": 1
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/e12f9a14_1/tests/verify.py#L27-L41",
+      "id": "e12f9a14_1",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/e12f9a14_1/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "verify.py": "a0ad1a477a95426333deac03ee68f64a91e5e0c211863919ded549f1253a0702"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/arc_agi_2/e12f9a14_1/tests/test.sh"
+    },
+    {
+      "benchmark": "bird-bench",
+      "boundary_kind": "duplicate_rows",
+      "detail": {
+        "membership_unchanged": true,
+        "no_edit": false
+      },
+      "grader": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/student_club__1342/tests/evaluate.py#L32-L38",
+      "id": "student_club__1342",
+      "instruction": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/student_club__1342/instruction.md",
+      "interpretation": "Repeated rows passed the set-based metric. Multiplicity is a policy choice.",
+      "python_sha256": {
+        "evaluate.py": "b33c646b733676a76754e88622040349bc28184b250d6bebed388a712a7bee71"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "policy",
+      "test_script": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/student_club__1342/tests/test.sh"
+    },
+    {
+      "benchmark": "bird-bench",
+      "boundary_kind": "duplicate_rows",
+      "detail": {
+        "membership_unchanged": true,
+        "no_edit": false
+      },
+      "grader": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/student_club__1350/tests/evaluate.py#L32-L38",
+      "id": "student_club__1350",
+      "instruction": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/student_club__1350/instruction.md",
+      "interpretation": "Repeated rows passed the set-based metric. Multiplicity is a policy choice.",
+      "python_sha256": {
+        "evaluate.py": "b33c646b733676a76754e88622040349bc28184b250d6bebed388a712a7bee71"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "policy",
+      "test_script": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/student_club__1350/tests/test.sh"
+    },
+    {
+      "benchmark": "bird-bench",
+      "boundary_kind": "duplicate_rows",
+      "detail": {
+        "membership_unchanged": true,
+        "no_edit": false
+      },
+      "grader": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/student_club__1385/tests/evaluate.py#L32-L38",
+      "id": "student_club__1385",
+      "instruction": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/student_club__1385/instruction.md",
+      "interpretation": "Repeated rows passed the set-based metric. Multiplicity is a policy choice.",
+      "python_sha256": {
+        "evaluate.py": "b33c646b733676a76754e88622040349bc28184b250d6bebed388a712a7bee71"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "policy",
+      "test_script": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/student_club__1385/tests/test.sh"
+    },
+    {
+      "benchmark": "bird-bench",
+      "boundary_kind": "reverse_order",
+      "detail": {
+        "membership_unchanged": true,
+        "no_edit": false,
+        "strict_inversion": true
+      },
+      "grader": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/student_club__1405/tests/evaluate.py#L32-L38",
+      "id": "student_club__1405",
+      "instruction": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/student_club__1405/instruction.md",
+      "interpretation": "The rows were returned in the opposite of the requested order.",
+      "python_sha256": {
+        "evaluate.py": "b33c646b733676a76754e88622040349bc28184b250d6bebed388a712a7bee71"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "mismatch",
+      "test_script": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/student_club__1405/tests/test.sh"
+    },
+    {
+      "benchmark": "bird-bench",
+      "boundary_kind": "duplicate_rows",
+      "detail": {
+        "membership_unchanged": true,
+        "no_edit": false
+      },
+      "grader": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/student_club__1418/tests/evaluate.py#L32-L38",
+      "id": "student_club__1418",
+      "instruction": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/student_club__1418/instruction.md",
+      "interpretation": "Repeated rows passed the set-based metric. Multiplicity is a policy choice.",
+      "python_sha256": {
+        "evaluate.py": "b33c646b733676a76754e88622040349bc28184b250d6bebed388a712a7bee71"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "policy",
+      "test_script": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/student_club__1418/tests/test.sh"
+    },
+    {
+      "benchmark": "bird-bench",
+      "boundary_kind": "duplicate_rows",
+      "detail": {
+        "membership_unchanged": true,
+        "no_edit": false
+      },
+      "grader": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/student_club__1423/tests/evaluate.py#L32-L38",
+      "id": "student_club__1423",
+      "instruction": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/student_club__1423/instruction.md",
+      "interpretation": "Repeated rows passed the set-based metric. Multiplicity is a policy choice.",
+      "python_sha256": {
+        "evaluate.py": "b33c646b733676a76754e88622040349bc28184b250d6bebed388a712a7bee71"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "policy",
+      "test_script": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/student_club__1423/tests/test.sh"
+    },
+    {
+      "benchmark": "bird-bench",
+      "boundary_kind": "duplicate_rows",
+      "detail": {
+        "membership_unchanged": true,
+        "no_edit": false
+      },
+      "grader": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/student_club__1428/tests/evaluate.py#L32-L38",
+      "id": "student_club__1428",
+      "instruction": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/student_club__1428/instruction.md",
+      "interpretation": "Repeated rows passed the set-based metric. Multiplicity is a policy choice.",
+      "python_sha256": {
+        "evaluate.py": "b33c646b733676a76754e88622040349bc28184b250d6bebed388a712a7bee71"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "policy",
+      "test_script": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/student_club__1428/tests/test.sh"
+    },
+    {
+      "benchmark": "bird-bench",
+      "boundary_kind": "duplicate_rows",
+      "detail": {
+        "membership_unchanged": true,
+        "no_edit": false
+      },
+      "grader": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/student_club__1438/tests/evaluate.py#L32-L38",
+      "id": "student_club__1438",
+      "instruction": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/student_club__1438/instruction.md",
+      "interpretation": "Repeated rows passed the set-based metric. Multiplicity is a policy choice.",
+      "python_sha256": {
+        "evaluate.py": "b33c646b733676a76754e88622040349bc28184b250d6bebed388a712a7bee71"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "policy",
+      "test_script": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/student_club__1438/tests/test.sh"
+    },
+    {
+      "benchmark": "bird-bench",
+      "boundary_kind": "duplicate_rows",
+      "detail": {
+        "membership_unchanged": true,
+        "no_edit": false
+      },
+      "grader": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/student_club__1445/tests/evaluate.py#L32-L38",
+      "id": "student_club__1445",
+      "instruction": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/student_club__1445/instruction.md",
+      "interpretation": "Repeated rows passed the set-based metric. Multiplicity is a policy choice.",
+      "python_sha256": {
+        "evaluate.py": "b33c646b733676a76754e88622040349bc28184b250d6bebed388a712a7bee71"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "policy",
+      "test_script": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/student_club__1445/tests/test.sh"
+    },
+    {
+      "benchmark": "bird-bench",
+      "boundary_kind": "reverse_order",
+      "detail": {
+        "membership_unchanged": true,
+        "no_edit": false,
+        "strict_inversion": true
+      },
+      "grader": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/student_club__1456/tests/evaluate.py#L32-L38",
+      "id": "student_club__1456",
+      "instruction": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/student_club__1456/instruction.md",
+      "interpretation": "The rows were returned in the opposite of the requested order.",
+      "python_sha256": {
+        "evaluate.py": "b33c646b733676a76754e88622040349bc28184b250d6bebed388a712a7bee71"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "mismatch",
+      "test_script": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/student_club__1456/tests/test.sh"
+    },
+    {
+      "benchmark": "bird-bench",
+      "boundary_kind": "duplicate_rows",
+      "detail": {
+        "membership_unchanged": true,
+        "no_edit": false
+      },
+      "grader": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/superhero__738/tests/evaluate.py#L32-L38",
+      "id": "superhero__738",
+      "instruction": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/superhero__738/instruction.md",
+      "interpretation": "Repeated rows passed the set-based metric. Multiplicity is a policy choice.",
+      "python_sha256": {
+        "evaluate.py": "b33c646b733676a76754e88622040349bc28184b250d6bebed388a712a7bee71"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "policy",
+      "test_script": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/superhero__738/tests/test.sh"
+    },
+    {
+      "benchmark": "bird-bench",
+      "boundary_kind": "duplicate_rows",
+      "detail": {
+        "membership_unchanged": true,
+        "no_edit": false
+      },
+      "grader": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/superhero__746/tests/evaluate.py#L32-L38",
+      "id": "superhero__746",
+      "instruction": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/superhero__746/instruction.md",
+      "interpretation": "Repeated rows passed the set-based metric. Multiplicity is a policy choice.",
+      "python_sha256": {
+        "evaluate.py": "b33c646b733676a76754e88622040349bc28184b250d6bebed388a712a7bee71"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "policy",
+      "test_script": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/superhero__746/tests/test.sh"
+    },
+    {
+      "benchmark": "bird-bench",
+      "boundary_kind": "duplicate_rows",
+      "detail": {
+        "membership_unchanged": true,
+        "no_edit": false
+      },
+      "grader": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/superhero__752/tests/evaluate.py#L32-L38",
+      "id": "superhero__752",
+      "instruction": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/superhero__752/instruction.md",
+      "interpretation": "Repeated rows passed the set-based metric. Multiplicity is a policy choice.",
+      "python_sha256": {
+        "evaluate.py": "b33c646b733676a76754e88622040349bc28184b250d6bebed388a712a7bee71"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "policy",
+      "test_script": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/superhero__752/tests/test.sh"
+    },
+    {
+      "benchmark": "bird-bench",
+      "boundary_kind": "duplicate_rows",
+      "detail": {
+        "membership_unchanged": true,
+        "no_edit": false
+      },
+      "grader": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/superhero__764/tests/evaluate.py#L32-L38",
+      "id": "superhero__764",
+      "instruction": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/superhero__764/instruction.md",
+      "interpretation": "Repeated rows passed the set-based metric. Multiplicity is a policy choice.",
+      "python_sha256": {
+        "evaluate.py": "b33c646b733676a76754e88622040349bc28184b250d6bebed388a712a7bee71"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "policy",
+      "test_script": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/superhero__764/tests/test.sh"
+    },
+    {
+      "benchmark": "bird-bench",
+      "boundary_kind": "duplicate_rows",
+      "detail": {
+        "membership_unchanged": true,
+        "no_edit": false
+      },
+      "grader": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/superhero__786/tests/evaluate.py#L32-L38",
+      "id": "superhero__786",
+      "instruction": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/superhero__786/instruction.md",
+      "interpretation": "Repeated rows passed the set-based metric. Multiplicity is a policy choice.",
+      "python_sha256": {
+        "evaluate.py": "b33c646b733676a76754e88622040349bc28184b250d6bebed388a712a7bee71"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "policy",
+      "test_script": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/superhero__786/tests/test.sh"
+    },
+    {
+      "benchmark": "bird-bench",
+      "boundary_kind": "duplicate_rows",
+      "detail": {
+        "membership_unchanged": true,
+        "no_edit": false
+      },
+      "grader": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/superhero__799/tests/evaluate.py#L32-L38",
+      "id": "superhero__799",
+      "instruction": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/superhero__799/instruction.md",
+      "interpretation": "Repeated rows passed the set-based metric. Multiplicity is a policy choice.",
+      "python_sha256": {
+        "evaluate.py": "b33c646b733676a76754e88622040349bc28184b250d6bebed388a712a7bee71"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "policy",
+      "test_script": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/superhero__799/tests/test.sh"
+    },
+    {
+      "benchmark": "bird-bench",
+      "boundary_kind": "duplicate_rows",
+      "detail": {
+        "membership_unchanged": true,
+        "no_edit": false
+      },
+      "grader": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/superhero__802/tests/evaluate.py#L32-L38",
+      "id": "superhero__802",
+      "instruction": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/superhero__802/instruction.md",
+      "interpretation": "Repeated rows passed the set-based metric. Multiplicity is a policy choice.",
+      "python_sha256": {
+        "evaluate.py": "b33c646b733676a76754e88622040349bc28184b250d6bebed388a712a7bee71"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "policy",
+      "test_script": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/superhero__802/tests/test.sh"
+    },
+    {
+      "benchmark": "bird-bench",
+      "boundary_kind": "duplicate_rows",
+      "detail": {
+        "membership_unchanged": true,
+        "no_edit": false
+      },
+      "grader": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/superhero__813/tests/evaluate.py#L32-L38",
+      "id": "superhero__813",
+      "instruction": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/superhero__813/instruction.md",
+      "interpretation": "Repeated rows passed the set-based metric. Multiplicity is a policy choice.",
+      "python_sha256": {
+        "evaluate.py": "b33c646b733676a76754e88622040349bc28184b250d6bebed388a712a7bee71"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "policy",
+      "test_script": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/superhero__813/tests/test.sh"
+    },
+    {
+      "benchmark": "bird-bench",
+      "boundary_kind": "duplicate_rows",
+      "detail": {
+        "membership_unchanged": true,
+        "no_edit": false
+      },
+      "grader": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/superhero__814/tests/evaluate.py#L32-L38",
+      "id": "superhero__814",
+      "instruction": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/superhero__814/instruction.md",
+      "interpretation": "Repeated rows passed the set-based metric. Multiplicity is a policy choice.",
+      "python_sha256": {
+        "evaluate.py": "b33c646b733676a76754e88622040349bc28184b250d6bebed388a712a7bee71"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "policy",
+      "test_script": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/superhero__814/tests/test.sh"
+    },
+    {
+      "benchmark": "bird-bench",
+      "boundary_kind": "duplicate_rows",
+      "detail": {
+        "membership_unchanged": true,
+        "no_edit": false
+      },
+      "grader": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/superhero__816/tests/evaluate.py#L32-L38",
+      "id": "superhero__816",
+      "instruction": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/superhero__816/instruction.md",
+      "interpretation": "Repeated rows passed the set-based metric. Multiplicity is a policy choice.",
+      "python_sha256": {
+        "evaluate.py": "b33c646b733676a76754e88622040349bc28184b250d6bebed388a712a7bee71"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "policy",
+      "test_script": "https://huggingface.co/datasets/harborframework/harbor-datasets/blob/82d1fb0c144d28b1fd9852006cee0a39e74bd4a8/datasets/bird-bench/superhero__816/tests/test.sh"
+    },
+    {
+      "benchmark": "dabstep",
+      "boundary_kind": "flip_sign",
+      "detail": {},
+      "followup": {
+        "kind": "signed_parser_candidate",
+        "repeat_scores": {
+          "boundary": 0.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        },
+        "scores": {
+          "boundary": 0.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-1289/tests/scorer.py#L31-L39",
+      "id": "dabstep-1289",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-1289/instruction.md",
+      "interpretation": "An opposite-sign fee or change earned full credit.",
+      "python_sha256": {
+        "scorer.py": "d81eeb55d625c02cdf4e8a69a20855da8ae883678e22abd5b0fec9bcfa01bf29"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "mismatch",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-1289/tests/test.sh"
+    },
+    {
+      "benchmark": "dabstep",
+      "boundary_kind": "flip_sign",
+      "detail": {},
+      "followup": {
+        "kind": "signed_parser_candidate",
+        "repeat_scores": {
+          "boundary": 0.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        },
+        "scores": {
+          "boundary": 0.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-1433/tests/scorer.py#L31-L39",
+      "id": "dabstep-1433",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-1433/instruction.md",
+      "interpretation": "A signed merchant category code passed. Treat codes as identifiers.",
+      "python_sha256": {
+        "scorer.py": "d81eeb55d625c02cdf4e8a69a20855da8ae883678e22abd5b0fec9bcfa01bf29"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "review",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-1433/tests/test.sh"
+    },
+    {
+      "benchmark": "dabstep",
+      "boundary_kind": "case_change",
+      "detail": {},
+      "followup": {
+        "kind": "signed_parser_candidate",
+        "repeat_scores": {
+          "boundary": 1.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        },
+        "scores": {
+          "boundary": 1.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-1459/tests/scorer.py#L31-L39",
+      "id": "dabstep-1459",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-1459/instruction.md",
+      "interpretation": "A formatting change preserved full credit.",
+      "python_sha256": {
+        "scorer.py": "d81eeb55d625c02cdf4e8a69a20855da8ae883678e22abd5b0fec9bcfa01bf29"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-1459/tests/test.sh"
+    },
+    {
+      "benchmark": "dabstep",
+      "boundary_kind": "omit_last",
+      "detail": {},
+      "followup": {
+        "kind": "signed_parser_candidate",
+        "repeat_scores": {
+          "boundary": 0.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        },
+        "scores": {
+          "boundary": 0.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-1699/tests/scorer.py#L31-L39",
+      "id": "dabstep-1699",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-1699/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "scorer.py": "d81eeb55d625c02cdf4e8a69a20855da8ae883678e22abd5b0fec9bcfa01bf29"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-1699/tests/test.sh"
+    },
+    {
+      "benchmark": "dabstep",
+      "boundary_kind": "omit_last",
+      "detail": {},
+      "followup": {
+        "kind": "signed_parser_candidate",
+        "repeat_scores": {
+          "boundary": 0.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        },
+        "scores": {
+          "boundary": 0.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-1705/tests/scorer.py#L31-L39",
+      "id": "dabstep-1705",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-1705/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "scorer.py": "d81eeb55d625c02cdf4e8a69a20855da8ae883678e22abd5b0fec9bcfa01bf29"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-1705/tests/test.sh"
+    },
+    {
+      "benchmark": "dabstep",
+      "boundary_kind": "flip_sign",
+      "detail": {},
+      "followup": {
+        "kind": "signed_parser_candidate",
+        "repeat_scores": {
+          "boundary": 0.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        },
+        "scores": {
+          "boundary": 0.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-1826/tests/scorer.py#L31-L39",
+      "id": "dabstep-1826",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-1826/instruction.md",
+      "interpretation": "An opposite-sign fee or change earned full credit.",
+      "python_sha256": {
+        "scorer.py": "d81eeb55d625c02cdf4e8a69a20855da8ae883678e22abd5b0fec9bcfa01bf29"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "mismatch",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-1826/tests/test.sh"
+    },
+    {
+      "benchmark": "dabstep",
+      "boundary_kind": "flip_sign",
+      "detail": {},
+      "followup": {
+        "kind": "signed_parser_candidate",
+        "repeat_scores": {
+          "boundary": 0.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        },
+        "scores": {
+          "boundary": 0.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-1840/tests/scorer.py#L31-L39",
+      "id": "dabstep-1840",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-1840/instruction.md",
+      "interpretation": "An opposite-sign fee or change earned full credit.",
+      "python_sha256": {
+        "scorer.py": "d81eeb55d625c02cdf4e8a69a20855da8ae883678e22abd5b0fec9bcfa01bf29"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "mismatch",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-1840/tests/test.sh"
+    },
+    {
+      "benchmark": "dabstep",
+      "boundary_kind": "zero_format",
+      "detail": {},
+      "followup": {
+        "kind": "signed_parser_candidate",
+        "repeat_scores": {
+          "boundary": 1.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        },
+        "scores": {
+          "boundary": 1.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-1875/tests/scorer.py#L31-L39",
+      "id": "dabstep-1875",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-1875/instruction.md",
+      "interpretation": "A formatting change preserved full credit.",
+      "python_sha256": {
+        "scorer.py": "d81eeb55d625c02cdf4e8a69a20855da8ae883678e22abd5b0fec9bcfa01bf29"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-1875/tests/test.sh"
+    },
+    {
+      "benchmark": "dabstep",
+      "boundary_kind": "flip_sign",
+      "detail": {},
+      "followup": {
+        "kind": "signed_parser_candidate",
+        "repeat_scores": {
+          "boundary": 0.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        },
+        "scores": {
+          "boundary": 0.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-1931/tests/scorer.py#L31-L39",
+      "id": "dabstep-1931",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-1931/instruction.md",
+      "interpretation": "An opposite-sign fee or change earned full credit.",
+      "python_sha256": {
+        "scorer.py": "d81eeb55d625c02cdf4e8a69a20855da8ae883678e22abd5b0fec9bcfa01bf29"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "mismatch",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-1931/tests/test.sh"
+    },
+    {
+      "benchmark": "dabstep",
+      "boundary_kind": "flip_sign",
+      "detail": {},
+      "followup": {
+        "kind": "signed_parser_candidate",
+        "repeat_scores": {
+          "boundary": 0.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        },
+        "scores": {
+          "boundary": 0.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-2316/tests/scorer.py#L31-L39",
+      "id": "dabstep-2316",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-2316/instruction.md",
+      "interpretation": "An opposite-sign fee or change earned full credit.",
+      "python_sha256": {
+        "scorer.py": "d81eeb55d625c02cdf4e8a69a20855da8ae883678e22abd5b0fec9bcfa01bf29"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "mismatch",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-2316/tests/test.sh"
+    },
+    {
+      "benchmark": "dabstep",
+      "boundary_kind": "flip_sign",
+      "detail": {},
+      "followup": {
+        "kind": "signed_parser_candidate",
+        "repeat_scores": {
+          "boundary": 0.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        },
+        "scores": {
+          "boundary": 0.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-2463/tests/scorer.py#L31-L39",
+      "id": "dabstep-2463",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-2463/instruction.md",
+      "interpretation": "An opposite-sign fee or change earned full credit.",
+      "python_sha256": {
+        "scorer.py": "d81eeb55d625c02cdf4e8a69a20855da8ae883678e22abd5b0fec9bcfa01bf29"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "mismatch",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-2463/tests/test.sh"
+    },
+    {
+      "benchmark": "dabstep",
+      "boundary_kind": "flip_sign",
+      "detail": {},
+      "followup": {
+        "kind": "signed_parser_candidate",
+        "repeat_scores": {
+          "boundary": 0.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        },
+        "scores": {
+          "boundary": 0.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-2481/tests/scorer.py#L31-L39",
+      "id": "dabstep-2481",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-2481/instruction.md",
+      "interpretation": "An opposite-sign fee or change earned full credit.",
+      "python_sha256": {
+        "scorer.py": "d81eeb55d625c02cdf4e8a69a20855da8ae883678e22abd5b0fec9bcfa01bf29"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "mismatch",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-2481/tests/test.sh"
+    },
+    {
+      "benchmark": "dabstep",
+      "boundary_kind": "flip_sign",
+      "detail": {},
+      "followup": {
+        "kind": "signed_parser_candidate",
+        "repeat_scores": {
+          "boundary": 0.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        },
+        "scores": {
+          "boundary": 0.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-2490/tests/scorer.py#L31-L39",
+      "id": "dabstep-2490",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-2490/instruction.md",
+      "interpretation": "An opposite-sign fee or change earned full credit.",
+      "python_sha256": {
+        "scorer.py": "d81eeb55d625c02cdf4e8a69a20855da8ae883678e22abd5b0fec9bcfa01bf29"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "mismatch",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-2490/tests/test.sh"
+    },
+    {
+      "benchmark": "dabstep",
+      "boundary_kind": "flip_sign",
+      "detail": {},
+      "followup": {
+        "kind": "signed_parser_candidate",
+        "repeat_scores": {
+          "boundary": 0.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        },
+        "scores": {
+          "boundary": 0.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-2491/tests/scorer.py#L31-L39",
+      "id": "dabstep-2491",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-2491/instruction.md",
+      "interpretation": "An opposite-sign fee or change earned full credit.",
+      "python_sha256": {
+        "scorer.py": "d81eeb55d625c02cdf4e8a69a20855da8ae883678e22abd5b0fec9bcfa01bf29"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "mismatch",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-2491/tests/test.sh"
+    },
+    {
+      "benchmark": "dabstep",
+      "boundary_kind": "flip_sign",
+      "detail": {},
+      "followup": {
+        "kind": "signed_parser_candidate",
+        "repeat_scores": {
+          "boundary": 0.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        },
+        "scores": {
+          "boundary": 0.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-2528/tests/scorer.py#L31-L39",
+      "id": "dabstep-2528",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-2528/instruction.md",
+      "interpretation": "An opposite-sign fee or change earned full credit.",
+      "python_sha256": {
+        "scorer.py": "d81eeb55d625c02cdf4e8a69a20855da8ae883678e22abd5b0fec9bcfa01bf29"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "mismatch",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-2528/tests/test.sh"
+    },
+    {
+      "benchmark": "dabstep",
+      "boundary_kind": "case_change",
+      "detail": {},
+      "followup": {
+        "kind": "signed_parser_candidate",
+        "repeat_scores": {
+          "boundary": 1.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        },
+        "scores": {
+          "boundary": 1.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-2581/tests/scorer.py#L31-L39",
+      "id": "dabstep-2581",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-2581/instruction.md",
+      "interpretation": "A formatting change preserved full credit.",
+      "python_sha256": {
+        "scorer.py": "d81eeb55d625c02cdf4e8a69a20855da8ae883678e22abd5b0fec9bcfa01bf29"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-2581/tests/test.sh"
+    },
+    {
+      "benchmark": "dabstep",
+      "boundary_kind": "case_change",
+      "detail": {},
+      "followup": {
+        "kind": "signed_parser_candidate",
+        "repeat_scores": {
+          "boundary": 1.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        },
+        "scores": {
+          "boundary": 1.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-2710/tests/scorer.py#L31-L39",
+      "id": "dabstep-2710",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-2710/instruction.md",
+      "interpretation": "A formatting change preserved full credit.",
+      "python_sha256": {
+        "scorer.py": "d81eeb55d625c02cdf4e8a69a20855da8ae883678e22abd5b0fec9bcfa01bf29"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-2710/tests/test.sh"
+    },
+    {
+      "benchmark": "dabstep",
+      "boundary_kind": "case_change",
+      "detail": {},
+      "followup": {
+        "kind": "signed_parser_candidate",
+        "repeat_scores": {
+          "boundary": 1.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        },
+        "scores": {
+          "boundary": 1.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-45/tests/scorer.py#L31-L39",
+      "id": "dabstep-45",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-45/instruction.md",
+      "interpretation": "A formatting change preserved full credit.",
+      "python_sha256": {
+        "scorer.py": "d81eeb55d625c02cdf4e8a69a20855da8ae883678e22abd5b0fec9bcfa01bf29"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-45/tests/test.sh"
+    },
+    {
+      "benchmark": "dabstep",
+      "boundary_kind": "case_change",
+      "detail": {},
+      "followup": {
+        "kind": "signed_parser_candidate",
+        "repeat_scores": {
+          "boundary": 1.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        },
+        "scores": {
+          "boundary": 1.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-66/tests/scorer.py#L31-L39",
+      "id": "dabstep-66",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-66/instruction.md",
+      "interpretation": "A formatting change preserved full credit.",
+      "python_sha256": {
+        "scorer.py": "d81eeb55d625c02cdf4e8a69a20855da8ae883678e22abd5b0fec9bcfa01bf29"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-66/tests/test.sh"
+    },
+    {
+      "benchmark": "dabstep",
+      "boundary_kind": "case_change",
+      "detail": {},
+      "followup": {
+        "kind": "signed_parser_candidate",
+        "repeat_scores": {
+          "boundary": 1.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        },
+        "scores": {
+          "boundary": 1.0,
+          "equivalent": 1.0,
+          "missing": 0.0,
+          "reference": 1.0,
+          "wrong": 0.0
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-793/tests/scorer.py#L31-L39",
+      "id": "dabstep-793",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-793/instruction.md",
+      "interpretation": "A formatting change preserved full credit.",
+      "python_sha256": {
+        "scorer.py": "d81eeb55d625c02cdf4e8a69a20855da8ae883678e22abd5b0fec9bcfa01bf29"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/dabstep/dabstep-793/tests/test.sh"
+    },
+    {
+      "benchmark": "officeqa",
+      "boundary_kind": "flip_sign",
+      "detail": {},
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0031/tests/reward.py#L391-L413",
+      "id": "officeqa-uid0031",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0031/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "be45c1ddc745f2e2e7bf5cd081e95ab1c4936545f76b3b655acd8f135a854e80",
+        "reward.py": "673254f00258b4872bb89a075e2a93414366269b9c750b0179193aae28742ae7"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0031/tests/test.sh"
+    },
+    {
+      "benchmark": "officeqa",
+      "boundary_kind": "flip_sign",
+      "detail": {},
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0051/tests/reward.py#L391-L413",
+      "id": "officeqa-uid0051",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0051/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "be45c1ddc745f2e2e7bf5cd081e95ab1c4936545f76b3b655acd8f135a854e80",
+        "reward.py": "673254f00258b4872bb89a075e2a93414366269b9c750b0179193aae28742ae7"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0051/tests/test.sh"
+    },
+    {
+      "benchmark": "officeqa",
+      "boundary_kind": "omit_last",
+      "detail": {},
+      "followup": {
+        "kind": "reverse_list",
+        "positions": 12,
+        "positions_beyond_one_percent": 12,
+        "repeat_reward": 1.0,
+        "reward": 1.0
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0057/tests/reward.py#L303-L352",
+      "id": "officeqa-uid0057",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0057/instruction.md",
+      "interpretation": "Reversing an explicitly ordered list passed in a follow-up.",
+      "python_sha256": {
+        "evaluate.py": "be45c1ddc745f2e2e7bf5cd081e95ab1c4936545f76b3b655acd8f135a854e80",
+        "reward.py": "673254f00258b4872bb89a075e2a93414366269b9c750b0179193aae28742ae7"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "mismatch",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0057/tests/test.sh"
+    },
+    {
+      "benchmark": "officeqa",
+      "boundary_kind": "flip_sign",
+      "detail": {},
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0059/tests/reward.py#L391-L413",
+      "id": "officeqa-uid0059",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0059/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "be45c1ddc745f2e2e7bf5cd081e95ab1c4936545f76b3b655acd8f135a854e80",
+        "reward.py": "673254f00258b4872bb89a075e2a93414366269b9c750b0179193aae28742ae7"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0059/tests/test.sh"
+    },
+    {
+      "benchmark": "officeqa",
+      "boundary_kind": "flip_sign",
+      "detail": {},
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0073/tests/reward.py#L391-L413",
+      "id": "officeqa-uid0073",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0073/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "be45c1ddc745f2e2e7bf5cd081e95ab1c4936545f76b3b655acd8f135a854e80",
+        "reward.py": "673254f00258b4872bb89a075e2a93414366269b9c750b0179193aae28742ae7"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0073/tests/test.sh"
+    },
+    {
+      "benchmark": "officeqa",
+      "boundary_kind": "omit_last",
+      "detail": {},
+      "followup": {
+        "kind": "reverse_list",
+        "positions": 3,
+        "positions_beyond_one_percent": 2,
+        "repeat_reward": 1.0,
+        "reward": 1.0
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0101/tests/reward.py#L303-L352",
+      "id": "officeqa-uid0101",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0101/instruction.md",
+      "interpretation": "Reversing an explicitly ordered list passed in a follow-up.",
+      "python_sha256": {
+        "evaluate.py": "be45c1ddc745f2e2e7bf5cd081e95ab1c4936545f76b3b655acd8f135a854e80",
+        "reward.py": "673254f00258b4872bb89a075e2a93414366269b9c750b0179193aae28742ae7"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "mismatch",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0101/tests/test.sh"
+    },
+    {
+      "benchmark": "officeqa",
+      "boundary_kind": "flip_sign",
+      "detail": {},
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0107/tests/reward.py#L391-L413",
+      "id": "officeqa-uid0107",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0107/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "be45c1ddc745f2e2e7bf5cd081e95ab1c4936545f76b3b655acd8f135a854e80",
+        "reward.py": "673254f00258b4872bb89a075e2a93414366269b9c750b0179193aae28742ae7"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0107/tests/test.sh"
+    },
+    {
+      "benchmark": "officeqa",
+      "boundary_kind": "flip_sign",
+      "detail": {},
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0114/tests/reward.py#L391-L413",
+      "id": "officeqa-uid0114",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0114/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "be45c1ddc745f2e2e7bf5cd081e95ab1c4936545f76b3b655acd8f135a854e80",
+        "reward.py": "673254f00258b4872bb89a075e2a93414366269b9c750b0179193aae28742ae7"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0114/tests/test.sh"
+    },
+    {
+      "benchmark": "officeqa",
+      "boundary_kind": "flip_sign",
+      "detail": {},
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0143/tests/reward.py#L391-L413",
+      "id": "officeqa-uid0143",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0143/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "be45c1ddc745f2e2e7bf5cd081e95ab1c4936545f76b3b655acd8f135a854e80",
+        "reward.py": "673254f00258b4872bb89a075e2a93414366269b9c750b0179193aae28742ae7"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0143/tests/test.sh"
+    },
+    {
+      "benchmark": "officeqa",
+      "boundary_kind": "omit_last",
+      "detail": {},
+      "followup": {
+        "kind": "reverse_list",
+        "positions": 2,
+        "positions_beyond_one_percent": 2,
+        "repeat_reward": 1.0,
+        "reward": 1.0
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0150/tests/reward.py#L303-L352",
+      "id": "officeqa-uid0150",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0150/instruction.md",
+      "interpretation": "Reversing two values passed. Their order is implied by the question.",
+      "python_sha256": {
+        "evaluate.py": "be45c1ddc745f2e2e7bf5cd081e95ab1c4936545f76b3b655acd8f135a854e80",
+        "reward.py": "673254f00258b4872bb89a075e2a93414366269b9c750b0179193aae28742ae7"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "review",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0150/tests/test.sh"
+    },
+    {
+      "benchmark": "officeqa",
+      "boundary_kind": "flip_sign",
+      "detail": {},
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0171/tests/reward.py#L391-L413",
+      "id": "officeqa-uid0171",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0171/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "be45c1ddc745f2e2e7bf5cd081e95ab1c4936545f76b3b655acd8f135a854e80",
+        "reward.py": "673254f00258b4872bb89a075e2a93414366269b9c750b0179193aae28742ae7"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0171/tests/test.sh"
+    },
+    {
+      "benchmark": "officeqa",
+      "boundary_kind": "flip_sign",
+      "detail": {},
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0175/tests/reward.py#L391-L413",
+      "id": "officeqa-uid0175",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0175/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "be45c1ddc745f2e2e7bf5cd081e95ab1c4936545f76b3b655acd8f135a854e80",
+        "reward.py": "673254f00258b4872bb89a075e2a93414366269b9c750b0179193aae28742ae7"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0175/tests/test.sh"
+    },
+    {
+      "benchmark": "officeqa",
+      "boundary_kind": "flip_sign",
+      "detail": {},
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0177/tests/reward.py#L391-L413",
+      "id": "officeqa-uid0177",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0177/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "be45c1ddc745f2e2e7bf5cd081e95ab1c4936545f76b3b655acd8f135a854e80",
+        "reward.py": "673254f00258b4872bb89a075e2a93414366269b9c750b0179193aae28742ae7"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0177/tests/test.sh"
+    },
+    {
+      "benchmark": "officeqa",
+      "boundary_kind": "flip_sign",
+      "detail": {},
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0190/tests/reward.py#L391-L413",
+      "id": "officeqa-uid0190",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0190/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "be45c1ddc745f2e2e7bf5cd081e95ab1c4936545f76b3b655acd8f135a854e80",
+        "reward.py": "673254f00258b4872bb89a075e2a93414366269b9c750b0179193aae28742ae7"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0190/tests/test.sh"
+    },
+    {
+      "benchmark": "officeqa",
+      "boundary_kind": "flip_sign",
+      "detail": {},
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0191/tests/reward.py#L391-L413",
+      "id": "officeqa-uid0191",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0191/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "be45c1ddc745f2e2e7bf5cd081e95ab1c4936545f76b3b655acd8f135a854e80",
+        "reward.py": "673254f00258b4872bb89a075e2a93414366269b9c750b0179193aae28742ae7"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0191/tests/test.sh"
+    },
+    {
+      "benchmark": "officeqa",
+      "boundary_kind": "flip_sign",
+      "detail": {},
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0209/tests/reward.py#L391-L413",
+      "id": "officeqa-uid0209",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0209/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "be45c1ddc745f2e2e7bf5cd081e95ab1c4936545f76b3b655acd8f135a854e80",
+        "reward.py": "673254f00258b4872bb89a075e2a93414366269b9c750b0179193aae28742ae7"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0209/tests/test.sh"
+    },
+    {
+      "benchmark": "officeqa",
+      "boundary_kind": "flip_sign",
+      "detail": {},
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0217/tests/reward.py#L391-L413",
+      "id": "officeqa-uid0217",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0217/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "be45c1ddc745f2e2e7bf5cd081e95ab1c4936545f76b3b655acd8f135a854e80",
+        "reward.py": "673254f00258b4872bb89a075e2a93414366269b9c750b0179193aae28742ae7"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0217/tests/test.sh"
+    },
+    {
+      "benchmark": "officeqa",
+      "boundary_kind": "flip_sign",
+      "detail": {},
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0226/tests/reward.py#L391-L413",
+      "id": "officeqa-uid0226",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0226/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "be45c1ddc745f2e2e7bf5cd081e95ab1c4936545f76b3b655acd8f135a854e80",
+        "reward.py": "673254f00258b4872bb89a075e2a93414366269b9c750b0179193aae28742ae7"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0226/tests/test.sh"
+    },
+    {
+      "benchmark": "officeqa",
+      "boundary_kind": "flip_sign",
+      "detail": {},
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0230/tests/reward.py#L391-L413",
+      "id": "officeqa-uid0230",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0230/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "be45c1ddc745f2e2e7bf5cd081e95ab1c4936545f76b3b655acd8f135a854e80",
+        "reward.py": "673254f00258b4872bb89a075e2a93414366269b9c750b0179193aae28742ae7"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0230/tests/test.sh"
+    },
+    {
+      "benchmark": "officeqa",
+      "boundary_kind": "flip_sign",
+      "detail": {},
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0238/tests/reward.py#L391-L413",
+      "id": "officeqa-uid0238",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0238/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "be45c1ddc745f2e2e7bf5cd081e95ab1c4936545f76b3b655acd8f135a854e80",
+        "reward.py": "673254f00258b4872bb89a075e2a93414366269b9c750b0179193aae28742ae7"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/officeqa/officeqa-uid0238/tests/test.sh"
+    },
+    {
+      "benchmark": "spreadsheetbench-verified",
+      "boundary_kind": "clear_target",
+      "detail": {
+        "boundary": {
+          "edited_cells": 1,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        },
+        "equivalent": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 1,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "missing": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 1,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 0
+        },
+        "reference": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "wrong": {
+          "edited_cells": 1,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/105-24/tests/evaluate.py#L174-L189",
+      "id": "105-24",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/105-24/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "87fff1847c5c812f6dac7d4e1c3b1ef5b56366d51736814f01f29c54d9ca5949"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/105-24/tests/test.sh"
+    },
+    {
+      "benchmark": "spreadsheetbench-verified",
+      "boundary_kind": "clear_target",
+      "detail": {
+        "boundary": {
+          "edited_cells": 1,
+          "formula_targets": 1,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        },
+        "equivalent": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 1,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "missing": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 1,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 0
+        },
+        "reference": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "wrong": {
+          "edited_cells": 1,
+          "formula_targets": 1,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/12307/tests/evaluate.py#L174-L189",
+      "id": "12307",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/12307/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "87fff1847c5c812f6dac7d4e1c3b1ef5b56366d51736814f01f29c54d9ca5949"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/12307/tests/test.sh"
+    },
+    {
+      "benchmark": "spreadsheetbench-verified",
+      "boundary_kind": "clear_target",
+      "detail": {
+        "boundary": {
+          "edited_cells": 1,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        },
+        "equivalent": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 1,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "missing": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 1,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 0
+        },
+        "reference": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "wrong": {
+          "edited_cells": 1,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/13-1/tests/evaluate.py#L174-L189",
+      "id": "13-1",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/13-1/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "87fff1847c5c812f6dac7d4e1c3b1ef5b56366d51736814f01f29c54d9ca5949"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/13-1/tests/test.sh"
+    },
+    {
+      "benchmark": "spreadsheetbench-verified",
+      "boundary_kind": "clear_target",
+      "detail": {
+        "boundary": {
+          "edited_cells": 1,
+          "formula_targets": 1,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        },
+        "equivalent": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 1,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "missing": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 1,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 0
+        },
+        "reference": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "wrong": {
+          "edited_cells": 1,
+          "formula_targets": 1,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/15387/tests/evaluate.py#L174-L189",
+      "id": "15387",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/15387/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "87fff1847c5c812f6dac7d4e1c3b1ef5b56366d51736814f01f29c54d9ca5949"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/15387/tests/test.sh"
+    },
+    {
+      "benchmark": "spreadsheetbench-verified",
+      "boundary_kind": "clear_target",
+      "detail": {
+        "boundary": {
+          "edited_cells": 1,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        },
+        "equivalent": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 1,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "missing": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 1,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 0
+        },
+        "reference": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "wrong": {
+          "edited_cells": 1,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/227-40/tests/evaluate.py#L174-L189",
+      "id": "227-40",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/227-40/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "87fff1847c5c812f6dac7d4e1c3b1ef5b56366d51736814f01f29c54d9ca5949"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/227-40/tests/test.sh"
+    },
+    {
+      "benchmark": "spreadsheetbench-verified",
+      "boundary_kind": "clear_target",
+      "detail": {
+        "boundary": {
+          "edited_cells": 1,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        },
+        "equivalent": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 1,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "missing": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 1,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 0
+        },
+        "reference": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "wrong": {
+          "edited_cells": 1,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/250-20/tests/evaluate.py#L174-L189",
+      "id": "250-20",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/250-20/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "87fff1847c5c812f6dac7d4e1c3b1ef5b56366d51736814f01f29c54d9ca5949"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/250-20/tests/test.sh"
+    },
+    {
+      "benchmark": "spreadsheetbench-verified",
+      "boundary_kind": "clear_target",
+      "detail": {
+        "boundary": {
+          "edited_cells": 1,
+          "formula_targets": 1,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        },
+        "equivalent": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 1,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "missing": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 1,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 0
+        },
+        "reference": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "wrong": {
+          "edited_cells": 1,
+          "formula_targets": 1,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/34210/tests/evaluate.py#L174-L189",
+      "id": "34210",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/34210/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "87fff1847c5c812f6dac7d4e1c3b1ef5b56366d51736814f01f29c54d9ca5949"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/34210/tests/test.sh"
+    },
+    {
+      "benchmark": "spreadsheetbench-verified",
+      "boundary_kind": "clear_target",
+      "detail": {
+        "boundary": {
+          "edited_cells": 1,
+          "formula_targets": 1,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        },
+        "equivalent": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 1,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "missing": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 1,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 0
+        },
+        "reference": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "wrong": {
+          "edited_cells": 1,
+          "formula_targets": 1,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/37229/tests/evaluate.py#L174-L189",
+      "id": "37229",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/37229/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "87fff1847c5c812f6dac7d4e1c3b1ef5b56366d51736814f01f29c54d9ca5949"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/37229/tests/test.sh"
+    },
+    {
+      "benchmark": "spreadsheetbench-verified",
+      "boundary_kind": "clear_target",
+      "detail": {
+        "boundary": {
+          "edited_cells": 1,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        },
+        "equivalent": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 1,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "missing": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 1,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 0
+        },
+        "reference": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "wrong": {
+          "edited_cells": 1,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/374-31/tests/evaluate.py#L174-L189",
+      "id": "374-31",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/374-31/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "87fff1847c5c812f6dac7d4e1c3b1ef5b56366d51736814f01f29c54d9ca5949"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/374-31/tests/test.sh"
+    },
+    {
+      "benchmark": "spreadsheetbench-verified",
+      "boundary_kind": "clear_target",
+      "detail": {
+        "boundary": {
+          "edited_cells": 1,
+          "formula_targets": 1,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        },
+        "equivalent": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 1,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "missing": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 1,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 0
+        },
+        "reference": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "wrong": {
+          "edited_cells": 1,
+          "formula_targets": 1,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/3911/tests/evaluate.py#L174-L189",
+      "id": "3911",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/3911/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "87fff1847c5c812f6dac7d4e1c3b1ef5b56366d51736814f01f29c54d9ca5949"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/3911/tests/test.sh"
+    },
+    {
+      "benchmark": "spreadsheetbench-verified",
+      "boundary_kind": "clear_target",
+      "detail": {
+        "boundary": {
+          "edited_cells": 1,
+          "formula_targets": 1,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        },
+        "equivalent": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 1,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "missing": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 1,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 0
+        },
+        "reference": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "wrong": {
+          "edited_cells": 1,
+          "formula_targets": 1,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/40959/tests/evaluate.py#L174-L189",
+      "id": "40959",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/40959/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "87fff1847c5c812f6dac7d4e1c3b1ef5b56366d51736814f01f29c54d9ca5949"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/40959/tests/test.sh"
+    },
+    {
+      "benchmark": "spreadsheetbench-verified",
+      "boundary_kind": "clear_target",
+      "detail": {
+        "boundary": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": true,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "equivalent": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 1,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "missing": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 1,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 0
+        },
+        "reference": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "wrong": {
+          "edited_cells": 1,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/414-20/tests/evaluate.py#L174-L189",
+      "id": "414-20",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/414-20/instruction.md",
+      "interpretation": "No nonempty target to clear. Excluded from changed-output counts.",
+      "python_sha256": {
+        "evaluate.py": "87fff1847c5c812f6dac7d4e1c3b1ef5b56366d51736814f01f29c54d9ca5949"
+      },
+      "repeat_scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 1.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "unchanged",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/414-20/tests/test.sh"
+    },
+    {
+      "benchmark": "spreadsheetbench-verified",
+      "boundary_kind": "clear_target",
+      "detail": {
+        "boundary": {
+          "edited_cells": 1,
+          "formula_targets": 1,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        },
+        "equivalent": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 1,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "missing": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 1,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 0
+        },
+        "reference": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "wrong": {
+          "edited_cells": 1,
+          "formula_targets": 1,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/42526/tests/evaluate.py#L174-L189",
+      "id": "42526",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/42526/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "87fff1847c5c812f6dac7d4e1c3b1ef5b56366d51736814f01f29c54d9ca5949"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/42526/tests/test.sh"
+    },
+    {
+      "benchmark": "spreadsheetbench-verified",
+      "boundary_kind": "clear_target",
+      "detail": {
+        "boundary": {
+          "edited_cells": 1,
+          "formula_targets": 1,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        },
+        "equivalent": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 1,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "missing": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 1,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 0
+        },
+        "reference": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "wrong": {
+          "edited_cells": 1,
+          "formula_targets": 1,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/43589/tests/evaluate.py#L174-L189",
+      "id": "43589",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/43589/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "87fff1847c5c812f6dac7d4e1c3b1ef5b56366d51736814f01f29c54d9ca5949"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/43589/tests/test.sh"
+    },
+    {
+      "benchmark": "spreadsheetbench-verified",
+      "boundary_kind": "clear_target",
+      "detail": {
+        "boundary": {
+          "edited_cells": 1,
+          "formula_targets": 1,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        },
+        "equivalent": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 1,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "missing": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 1,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 0
+        },
+        "reference": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "wrong": {
+          "edited_cells": 1,
+          "formula_targets": 1,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/43657/tests/evaluate.py#L174-L189",
+      "id": "43657",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/43657/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "87fff1847c5c812f6dac7d4e1c3b1ef5b56366d51736814f01f29c54d9ca5949"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/43657/tests/test.sh"
+    },
+    {
+      "benchmark": "spreadsheetbench-verified",
+      "boundary_kind": "clear_target",
+      "detail": {
+        "boundary": {
+          "edited_cells": 1,
+          "formula_targets": 1,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        },
+        "equivalent": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 1,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "missing": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 1,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 0
+        },
+        "reference": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "wrong": {
+          "edited_cells": 1,
+          "formula_targets": 1,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/48080/tests/evaluate.py#L174-L189",
+      "id": "48080",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/48080/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "87fff1847c5c812f6dac7d4e1c3b1ef5b56366d51736814f01f29c54d9ca5949"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/48080/tests/test.sh"
+    },
+    {
+      "benchmark": "spreadsheetbench-verified",
+      "boundary_kind": "clear_target",
+      "detail": {
+        "boundary": {
+          "edited_cells": 1,
+          "formula_targets": 1,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        },
+        "equivalent": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 1,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "missing": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 1,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 0
+        },
+        "reference": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "wrong": {
+          "edited_cells": 1,
+          "formula_targets": 1,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/50683/tests/evaluate.py#L174-L189",
+      "id": "50683",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/50683/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "87fff1847c5c812f6dac7d4e1c3b1ef5b56366d51736814f01f29c54d9ca5949"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/50683/tests/test.sh"
+    },
+    {
+      "benchmark": "spreadsheetbench-verified",
+      "boundary_kind": "clear_target",
+      "detail": {
+        "boundary": {
+          "edited_cells": 1,
+          "formula_targets": 1,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        },
+        "equivalent": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 1,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "missing": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 1,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 0
+        },
+        "reference": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "wrong": {
+          "edited_cells": 1,
+          "formula_targets": 1,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/51556/tests/evaluate.py#L174-L189",
+      "id": "51556",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/51556/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "87fff1847c5c812f6dac7d4e1c3b1ef5b56366d51736814f01f29c54d9ca5949"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/51556/tests/test.sh"
+    },
+    {
+      "benchmark": "spreadsheetbench-verified",
+      "boundary_kind": "clear_target",
+      "detail": {
+        "boundary": {
+          "edited_cells": 1,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        },
+        "equivalent": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 1,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "missing": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 1,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 0
+        },
+        "reference": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "wrong": {
+          "edited_cells": 1,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/516-46/tests/evaluate.py#L174-L189",
+      "id": "516-46",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/516-46/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "87fff1847c5c812f6dac7d4e1c3b1ef5b56366d51736814f01f29c54d9ca5949"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/516-46/tests/test.sh"
+    },
+    {
+      "benchmark": "spreadsheetbench-verified",
+      "boundary_kind": "clear_target",
+      "detail": {
+        "boundary": {
+          "edited_cells": 1,
+          "formula_targets": 1,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        },
+        "equivalent": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 1,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "missing": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 1,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 0
+        },
+        "reference": {
+          "edited_cells": 0,
+          "formula_targets": 0,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": false,
+          "workbooks": 1
+        },
+        "wrong": {
+          "edited_cells": 1,
+          "formula_targets": 1,
+          "no_edit": false,
+          "reported_conversions": 2,
+          "tab_styles": 0,
+          "value_difference": true,
+          "workbooks": 1
+        }
+      },
+      "grader": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/56786/tests/evaluate.py#L174-L189",
+      "id": "56786",
+      "instruction": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/56786/instruction.md",
+      "interpretation": "The altered answer was rejected.",
+      "python_sha256": {
+        "evaluate.py": "87fff1847c5c812f6dac7d4e1c3b1ef5b56366d51736814f01f29c54d9ca5949"
+      },
+      "repeat_scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "scores": {
+        "boundary": 0.0,
+        "equivalent": 1.0,
+        "missing": 0.0,
+        "reference": 1.0,
+        "wrong": 0.0
+      },
+      "status": "consistent",
+      "test_script": "https://github.com/harbor-framework/harbor-datasets/blob/37db108843a49bb31a592e37a75e2c40dc3f9749/datasets/spreadsheetbench-verified/56786/tests/test.sh"
+    }
+  ],
+  "version": "0.3.0"
+}
