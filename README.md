@@ -4,6 +4,14 @@ Does an agent grader give a better plan more credit? This small Python tool chec
 
 Try the [test scheduling problem](tasks/ci-budget/instruction.md). Two different plans cover 53 risk points in 18 minutes. A third plan covers 52. A grader that rewards every feasible plan gives them the same score. A grader that accepts just one reference plan rejects a second optimum. Both would pass a reference solution and an empty submission.
 
+## 100 different Harbor graders
+
+[Interactive study](https://raulkr.github.io/reward-order/graders-100/) · [Method and source](audits/graders-100/) · [JSON evidence](docs/graders-100/results.json) · [CSV](docs/graders-100/results.csv)
+
+One mutation engine tested 67 BigCodeBench-Hard Complete and 33 Aider Polyglot Python suites. All 100 have different normalized test bodies. We found 20 grading gaps using generated changes and manual review. Ten additional flags remain inconclusive. One altered program timed out. This selected sample cannot estimate a general failure rate.
+
+Run `python3 audits/graders-100/verify.py` to check the published evidence offline. See [BigCodeBench issue 389](https://github.com/harbor-framework/harbor-datasets/issues/389) and [Aider issue 27](https://github.com/Aider-AI/polyglot-benchmark/issues/27).
+
 ## 100 tasks across five Harbor benchmarks
 
 [Interactive study](https://raulkr.github.io/reward-order/harbor-100/) · [Methods and reproduction](audits/harbor-100/) · [JSON](docs/harbor-100/results.json) · [CSV](docs/harbor-100/results.csv)

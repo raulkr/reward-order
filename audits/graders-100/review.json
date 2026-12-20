@@ -1,0 +1,22 @@
+{
+  "bigcodebench_99": ["chart","A pair plot needs visible distributions and relationships. All 80 previously populated axes lost their data."],
+  "bigcodebench_124": ["chart","The histogram lost every attached bar. Stored bar heights still exist in the container, which the tests inspect."],
+  "bigcodebench_162": ["chart","The word-length histogram could be replaced with a fresh, empty set of axes."],
+  "bigcodebench_477": ["chart","A fresh blank plot passed in place of the requested scatter plot."],
+  "bigcodebench_492": ["numeric","A sales table with every numeric value missing passed. Removing the final row also passed, leaving one product missing for a day."],
+  "bigcodebench_502": ["chart","The returned activity graph showed no activity series after the plotted data was removed."],
+  "bigcodebench_503": ["range","Adding one to all generated stock prices placed every price outside the required interval [0, 1)."],
+  "bigcodebench_528": ["chart","The duplicate-row bar chart lost its bars on populated inputs and still passed."],
+  "bigcodebench_567": ["chart","The requested frequency histogram lost its plotted data on populated inputs."],
+  "bigcodebench_594": ["path","The CSV was still written, but returning None in place of the required path passed."],
+  "bigcodebench_618": ["chart","The returned plots for goals and penalty costs could both be replaced with empty axes."],
+  "bigcodebench_637": ["chart","The course-grade bars could be removed. In a separate check the numeric table also passed with all numeric values missing."],
+  "bigcodebench_654": ["numeric","All three fitted parameters could be NaN. The plot requirement is less specific here, so we count only the missing numerical fit."],
+  "bigcodebench_897": ["chart","The histogram could lose its bars while the frequency array stayed intact."],
+  "bigcodebench_914": ["chart","The requested plot could be returned as None while the forecast stayed intact."],
+  "bigcodebench_915": ["chart","The outlier plot lost its plotted data on populated inputs while the outlier table remained."],
+  "bigcodebench_945": ["numeric","An array of NaNs with the right shape passed as a sales forecast, even with specified sales data."],
+  "bigcodebench_1085": ["chart","The word counts passed with None in place of the requested bar chart."],
+  "polyglot_python_connect": ["newer","A change to one allowed move passed 10 tests, then missed a winner on an Exercism dead-end fork."],
+  "polyglot_python_two-bucket": ["newer","A change to the empty-bucket condition passed nine tests, then raised an error on a valid repeated-pouring case."]
+}

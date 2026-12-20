@@ -1,5 +1,14 @@
 # Reward Order
 
+The mutation audit covers 100 distinct Python test suites from two benchmarks. 20 reviewed findings. This sample does not measure model accuracy or an overall failure rate.
+
+- [100 distinct Harbor grading suites](https://raulkr.github.io/reward-order/graders-100/)
+- [All generated probes, events, reviewed classifications and links](https://raulkr.github.io/reward-order/graders-100/results.json)
+- [CSV score summary](https://raulkr.github.io/reward-order/graders-100/results.csv)
+- [Mutation engine, scope, verification and replays](https://github.com/raulkr/reward-order/tree/v0.4.0/audits/graders-100)
+
+## Earlier studies
+
 Independent checks of agent task graders. The 100-task audit covers five families. Fourteen mismatches across three shared rules include two follow-ups. No population estimates.
 
 - [100 tasks across five Harbor benchmarks](https://raulkr.github.io/reward-order/harbor-100/)

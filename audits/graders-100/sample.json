@@ -1,0 +1,502 @@
+{
+  "aider_polyglot/polyglot_python_beer-song": {
+    "shape": "985f51879926f3bdced96030e483d832cb07e9bcdaf8f434283352664498ef07",
+    "test_methods": 8,
+    "test_sha256": "91c87daae769e12821ba3526858ca3fd45c3501033669edb6101e486d74eff1f"
+  },
+  "aider_polyglot/polyglot_python_book-store": {
+    "shape": "8190a2260b86ef464e6a30c188c1016e9aa983992ed55a84318886b3a8fb660b",
+    "test_methods": 20,
+    "test_sha256": "fa4109f3378cceaff8bdc389b333bc23c65f8b1345bc907be5c09593be0ee1eb"
+  },
+  "aider_polyglot/polyglot_python_bottle-song": {
+    "shape": "c11779ed0568230f753c6e30cf9ec7b771e79c263040fcf3d5dc0e8a50097135",
+    "test_methods": 7,
+    "test_sha256": "c27aadffe3a14df3f04dfa65de1798d1ab7b4bf07126f8978808fbd25302b700"
+  },
+  "aider_polyglot/polyglot_python_bowling": {
+    "shape": "e967e462b4b9e56a1c7eb8e7ace7e114d255c38736d4365722a03463a5c19dea",
+    "test_methods": 31,
+    "test_sha256": "6b9a80b6835828f575ce0aba66876850f75c59f764014ac509fe1df7e3a9ee20"
+  },
+  "aider_polyglot/polyglot_python_connect": {
+    "shape": "5f2d33ab62e05b84cd91af3165e8a72265e87178c721b187196f0dc9e93fb92f",
+    "test_methods": 10,
+    "test_sha256": "4de5c414b9a5023754ebdbb9a192b72ad19fdf402179a3020d87727e9946ce2b"
+  },
+  "aider_polyglot/polyglot_python_dominoes": {
+    "shape": "d23f393e02fc549689de0843fcd630528f6de5382fed9dfacdd9101e74e4aaf0",
+    "test_methods": 13,
+    "test_sha256": "9645efc873738b9247ced09ccdce782fe2124646d24588d52c23df59e23ab140"
+  },
+  "aider_polyglot/polyglot_python_dot-dsl": {
+    "shape": "0cde25a0f7dc76a17b36440181f8032c3d38e1ca3c7ef00a6f465417a0bd19e3",
+    "test_methods": 12,
+    "test_sha256": "02f801ecff9b041978af4ea77b127bb74dc419edd0e0e420c912bb421db92627"
+  },
+  "aider_polyglot/polyglot_python_food-chain": {
+    "shape": "b158fe91ba07bec276454df17820ffc65e7eb5590be25c80062db8ed1b76f60b",
+    "test_methods": 10,
+    "test_sha256": "8ff5c6c45bbcdee64f0e3c9d879d2a08e97c90594d00d15ee0f228b4e7eac548"
+  },
+  "aider_polyglot/polyglot_python_forth": {
+    "shape": "80b2e39977ce9f7928fc6697cb071214ceec05d12c2e245ef8efa79a1e13c4f8",
+    "test_methods": 54,
+    "test_sha256": "05f78a51ce5b3e18439088442925c7cea5b1fb1703bc10832dd048c057b7639c"
+  },
+  "aider_polyglot/polyglot_python_go-counting": {
+    "shape": "1cf8eae282363da5cad42da6ea59957ffc36ee596e4cbb423098ce660c68c815",
+    "test_methods": 11,
+    "test_sha256": "66b355989d67c4120e49bf5e7e1d224f0af21dd1eeb30b884c204640e73fe358"
+  },
+  "aider_polyglot/polyglot_python_grade-school": {
+    "shape": "3d0f746c2976e8544562bebea7d5cc2d0077ae64d3182b5086907175a1015d13",
+    "test_methods": 20,
+    "test_sha256": "72827c03772b6cf4256fd2f378ae6ddff2703ccacb6053ba647e973b415e27b9"
+  },
+  "aider_polyglot/polyglot_python_grep": {
+    "shape": "f53960e4fd9e86bee1224249b5d984a059ec606d85196c01d5d1aa56fa0eb11a",
+    "test_methods": 25,
+    "test_sha256": "30721903a1dea840b7ab33374bb08cb0db84f63f4c80fc0a5515cff3071c0506"
+  },
+  "aider_polyglot/polyglot_python_hangman": {
+    "shape": "d149ed3e28eb7c75f796ca4828ed44602b3d1cbde9e4ac78b4b0d10132bb2e81",
+    "test_methods": 7,
+    "test_sha256": "0eece50307284a914eca79d25ea623d023029f1b173bfbc60293578d3570a11a"
+  },
+  "aider_polyglot/polyglot_python_list-ops": {
+    "shape": "77c582439468414c3127c31ff9e24d64c7f6c851e1befe60825d268f11c72297",
+    "test_methods": 24,
+    "test_sha256": "373082dc316d8c4cb1f1c40d9b238e7312d41dcd507aa0d745880670089cde9a"
+  },
+  "aider_polyglot/polyglot_python_paasio": {
+    "shape": "29a1cb7638d13a3b5204e6f9041c1dc8233d38adedb92e6878b95efeaa2de923",
+    "test_methods": 25,
+    "test_sha256": "4c9aa14b0fdfea01221d5bdff32b9a5569bbfaf412e0985d82502776c41eb569"
+  },
+  "aider_polyglot/polyglot_python_phone-number": {
+    "shape": "374b98974c4a513bee28c50813dc66cf83cdc08761679c0796fc67819878dff2",
+    "test_methods": 21,
+    "test_sha256": "68c6fc5c281f12eb0a0d5f4e9c963e33b5f1a69576cccce2c712bec9788b6c8e"
+  },
+  "aider_polyglot/polyglot_python_pig-latin": {
+    "shape": "4a1a633c9ae727f02f7f35764a4f7ddc57f95c6670121ce79e1bb8c2cd15e5a9",
+    "test_methods": 22,
+    "test_sha256": "2a2bec06a0389dad5636c83cc604a418e6f0ed79fbf8768f620c7d1101ec65c2"
+  },
+  "aider_polyglot/polyglot_python_poker": {
+    "shape": "69f9ffd2faaa0309d587efc75c0209f2053c086e5251dcfeddb8d662b64d4e81",
+    "test_methods": 37,
+    "test_sha256": "b39f023208318973e18a341449aa076f7595ff98f07174082a2a1b05c84ad8fd"
+  },
+  "aider_polyglot/polyglot_python_pov": {
+    "shape": "839947de3e9e45f31efe682c8c24eff0da55a20580481fa256389b46d120b589",
+    "test_methods": 15,
+    "test_sha256": "a5127ac17db6ad1563a08ba8ee2bbfc25ed8ab81ee56b92a355eb4a4dc2559fe"
+  },
+  "aider_polyglot/polyglot_python_proverb": {
+    "shape": "8b454f4435749646afac9ba7333faa09a2febd9ce6465a9af401e022d9448555",
+    "test_methods": 8,
+    "test_sha256": "6792db661176bc5dfd4447b8f68209d441797631a3896b880421ceba98895682"
+  },
+  "aider_polyglot/polyglot_python_react": {
+    "shape": "3fa9d62db54161567adde09fdb977f6cf682ae53689f4736b21b7aa4ddcd1367",
+    "test_methods": 14,
+    "test_sha256": "3017017c1f0830d96ddedac16fb6945a6e7769c62fdc89d8b251082cf9d495aa"
+  },
+  "aider_polyglot/polyglot_python_rest-api": {
+    "shape": "9c5aa6d628d51e29abaf380362405b20f53fc711a646a4797cca3467bc7853e8",
+    "test_methods": 9,
+    "test_sha256": "3fae966db6e7935a9338a72f017f764d36c6cbff6c6f9c812d4fe6d9b49af47e"
+  },
+  "aider_polyglot/polyglot_python_robot-name": {
+    "shape": "33733798c2a53d07da7d05453bda090972e95fb019e95c5335cdef695367aa9d",
+    "test_methods": 4,
+    "test_sha256": "c9d7b8ad737fe2d13d3053fe8859ac7d8a4493689b26e788ca99374438b91f9a"
+  },
+  "aider_polyglot/polyglot_python_scale-generator": {
+    "shape": "168b8ce56a9079e73edf0e4a3baf73af3a0ff2ed811dec2989032cb5f75c55c6",
+    "test_methods": 17,
+    "test_sha256": "a3252f32d07001e695db35466ec00d8e713063aed8b9da8e20103c9681b90a41"
+  },
+  "aider_polyglot/polyglot_python_sgf-parsing": {
+    "shape": "8ecf9bf4831876d651946f86d4dff3cce88ac0b2aaa5198f3346fb896f3604c7",
+    "test_methods": 23,
+    "test_sha256": "c8274cd12d6432b18d5f4fd6b15e64bdba6745007ae6c0d275a4fe048d4dba6e"
+  },
+  "aider_polyglot/polyglot_python_simple-linked-list": {
+    "shape": "0f66187b11de334069784528303a6a4b6f02fdc611336d0f27a565b7e53ff8c1",
+    "test_methods": 20,
+    "test_sha256": "2ac2c242c2348058a7ce1319b2d8dd653a33f1cc39a7df4d1a6552bdff3b4229"
+  },
+  "aider_polyglot/polyglot_python_transpose": {
+    "shape": "61aa87d675af70b0f81122e2e007af19898cee87bb7b807cfa08db670a76653d",
+    "test_methods": 12,
+    "test_sha256": "7ac879485ac2de3e925a39b0ebe65788543491625b0931bd08b450293e1f681b"
+  },
+  "aider_polyglot/polyglot_python_tree-building": {
+    "shape": "9ad128f21b5512a1922d576d33dbe658fd0ff31292de81b27a19fc34242e652e",
+    "test_methods": 13,
+    "test_sha256": "074179d36fb946588411674c0441328c123c2107737ff419ff3aca8c230744b7"
+  },
+  "aider_polyglot/polyglot_python_two-bucket": {
+    "shape": "7159bb175705824ed36ad7bee4baf197210bfe1732c514f42aea4418c818feb0",
+    "test_methods": 9,
+    "test_sha256": "3dedaa5c25ff1b94112807ee25a488c66fc5f7241e1fd86c19a8be07c7597466"
+  },
+  "aider_polyglot/polyglot_python_variable-length-quantity": {
+    "shape": "57f8d2f4c0d4f2ec4cc5377e4a0c0842324e83c1ba8973665340e00874d28e65",
+    "test_methods": 26,
+    "test_sha256": "e9ecd83a153958e4ef268faa83df2441ef7deb509e01040dc042af53b7aaf7ef"
+  },
+  "aider_polyglot/polyglot_python_wordy": {
+    "shape": "d1dd4193c68c17a2ca6ac5854f92611e77d3e5d20f453a671f50dd18c4073e0a",
+    "test_methods": 25,
+    "test_sha256": "3c8bf5b17e14c8f8953107c0ae9600be0c0d96e578cf442526dbedf0c57889da"
+  },
+  "aider_polyglot/polyglot_python_zebra-puzzle": {
+    "shape": "f232aceb0801d97d9e04f318fb2620bce96be1e5a9e552ad7cc736e7b2f6b259",
+    "test_methods": 2,
+    "test_sha256": "079d65e614c911f7e21ef19a1aa5d0d4bb2c69fba1bd86cb84e0f1f4e39efb90"
+  },
+  "aider_polyglot/polyglot_python_zipper": {
+    "shape": "f6d332caea5ff269e98703632efa27daaf527e103faa72a2811173ac6f5c9913",
+    "test_methods": 14,
+    "test_sha256": "a3cf6e5ebcf6b2171bcc80fa0ce81b425af23b522f222e841fa2abd3119e95b2"
+  },
+  "bigcodebench_hard_complete/bigcodebench_100": {
+    "shape": "5b27d10e56c46532b6e8e502bf24ce1fd6f8d26fc9676ff510155922f285f221",
+    "test_methods": 6,
+    "test_sha256": "683b6c658148c258233433ed0aa1f7fceb36bc2fb99879190cc0950cfc35d78d"
+  },
+  "bigcodebench_hard_complete/bigcodebench_1057": {
+    "shape": "5b93d3bbb55af93774bbccf38cd7e11e9c326c7104a359ff8b96170e57b13f3b",
+    "test_methods": 5,
+    "test_sha256": "5c350c4d96b7c877ce73ac724e59a2bdd62a71b2fdc9f093826d832014dba652"
+  },
+  "bigcodebench_hard_complete/bigcodebench_1077": {
+    "shape": "0113d966cb32548dcbcbbc14215a1b2853a822b31f4174b0d75182ba54e880d2",
+    "test_methods": 6,
+    "test_sha256": "ce347dda7c76b0bfb4f9adc5996c3b614261cbd2d04d4a6cada473f1f8e5729b"
+  },
+  "bigcodebench_hard_complete/bigcodebench_1085": {
+    "shape": "87cfab5278ac14143be27b2ee5609bfaad9e1be469f6abab6b3dea05c5798087",
+    "test_methods": 5,
+    "test_sha256": "51ac21f1626d738668401b8f70d222bc3014f4a9da567ee0d56f7ed793d25ffd"
+  },
+  "bigcodebench_hard_complete/bigcodebench_120": {
+    "shape": "c20daa431d0663050c8f68e185f108e7a4f5cb45328fee7a1caad1e2c65181f0",
+    "test_methods": 6,
+    "test_sha256": "68418a262213035b3a23b91924bdd6212a9062b14a1c3be8fed5b1adccea3dea"
+  },
+  "bigcodebench_hard_complete/bigcodebench_123": {
+    "shape": "20397b0c17ef69d9524edb388fe75937f59330a9f074a21fe8b9b2fa402bbcd4",
+    "test_methods": 5,
+    "test_sha256": "ba1495faf00cb78af8ba424b6eeddc44e8d3f4e00296d3785826c5a7f2ce5896"
+  },
+  "bigcodebench_hard_complete/bigcodebench_124": {
+    "shape": "9c5bf02ea965933467f16ec2414261addf239a742816bc42212b801b5b61bd8d",
+    "test_methods": 6,
+    "test_sha256": "f8fdda66b94217c4339cd53d9b08824b4b7f8bebe934f2119264ca325e379313"
+  },
+  "bigcodebench_hard_complete/bigcodebench_139": {
+    "shape": "580dc18491106528568f7e5d370d221a50d46f0d87bae4b0a05f6c7bc4cdc71d",
+    "test_methods": 7,
+    "test_sha256": "59d78bf1869bec5354b49a9c6749f1a6814ee43385b4d45e00166b6003218c70"
+  },
+  "bigcodebench_hard_complete/bigcodebench_161": {
+    "shape": "2939804b465c7651478fcf31d0fde485285a3174967c10c7510caf4eb9378872",
+    "test_methods": 5,
+    "test_sha256": "689fb2f42a9e6519be9db9c99f5f9ff76f2afed9eee6171ebac3a69755fc3ed8"
+  },
+  "bigcodebench_hard_complete/bigcodebench_162": {
+    "shape": "7cc0830b15dd8dbdc114adc545f1711c0862aa48860a09f8bdbe4c5740173210",
+    "test_methods": 5,
+    "test_sha256": "1c92e57ad3b01032b10dfa88b3f5cfdce3d2fdc90daede9d8744e8b184bf3377"
+  },
+  "bigcodebench_hard_complete/bigcodebench_184": {
+    "shape": "c2382e685cb52f1ad375b51aaf6969d11667f2748f0aaae58ab1e4a3f633089d",
+    "test_methods": 5,
+    "test_sha256": "33a9517cf60cc287bef547683063b055a762fa3f29a95add86d52bd90a836e20"
+  },
+  "bigcodebench_hard_complete/bigcodebench_19": {
+    "shape": "4cb39b0c52233aaa97caccc9f99c20ad2d89ffefef97075fd64ec510a5154076",
+    "test_methods": 6,
+    "test_sha256": "8eef6b8f532eab8f86c6c51f6513abbedf550a5d8bb72af6a9a9c0c7179bb64a"
+  },
+  "bigcodebench_hard_complete/bigcodebench_199": {
+    "shape": "5fc1a9b7a4e00f2de64de296070eada0397a4b2933a4532ec038ae015f980772",
+    "test_methods": 5,
+    "test_sha256": "dd36291fa60f2bcc1d108de121df1e79bfd63acdab1ec6127d573234da1afef1"
+  },
+  "bigcodebench_hard_complete/bigcodebench_310": {
+    "shape": "9af31daec4625098458748bc6826ebc9fa8c76746e34bc10ac1fba8217b5cbaf",
+    "test_methods": 5,
+    "test_sha256": "b0033ee69121e7cc48e929d196da7ec5824f28af70bbe4eaa1341d1b82e8bd9b"
+  },
+  "bigcodebench_hard_complete/bigcodebench_341": {
+    "shape": "3534890efc3dc0fa0f6042d8b6fcf1c497e509344f5d8cb7011610f29da103e8",
+    "test_methods": 5,
+    "test_sha256": "e5f12011308aa50ad1877f81a0e80cb75d7838846a3674ab40155928f2e5eca1"
+  },
+  "bigcodebench_hard_complete/bigcodebench_360": {
+    "shape": "f2fcc2178acf9ac9aaa658f653deccdd42799066387d27a01b0e9c015df17ab0",
+    "test_methods": 6,
+    "test_sha256": "4e02e2605aa521eed2ba2d5951295a00ed4431e8819047240788de9a6357e5fc"
+  },
+  "bigcodebench_hard_complete/bigcodebench_37": {
+    "shape": "b8d8be186b55d18429763b6d56fe57c1d310a1d24c62c41826aa1ea3aa28a601",
+    "test_methods": 5,
+    "test_sha256": "d1bf9f7244280a55e474a0b13200325c435036391a8345a845ab08283d55963a"
+  },
+  "bigcodebench_hard_complete/bigcodebench_409": {
+    "shape": "bbeb682f57eaf76c6b3a351e0d91fb02981f22a6d9f893942fb8367fe12e32c0",
+    "test_methods": 5,
+    "test_sha256": "4f550d514b1e228fb6658c05df4b8fa014b8704bee5fc0a0491281df254f76dc"
+  },
+  "bigcodebench_hard_complete/bigcodebench_443": {
+    "shape": "38276aa492851c787067811038db3baa632f0ac54d9d51b844ebc6310e2d9997",
+    "test_methods": 7,
+    "test_sha256": "e889113e73535f464e86112d9e6444cc127c66d4bcf0814e90269e7abd09f2af"
+  },
+  "bigcodebench_hard_complete/bigcodebench_454": {
+    "shape": "8c99f754bc7bb1ade7ad1da75d85a785b55c2a09a8e552441c12ecab72820039",
+    "test_methods": 5,
+    "test_sha256": "f9a856c0c8da86439968396a929f4f8454587a4ae7cfb631c923b353d2b0f6a4"
+  },
+  "bigcodebench_hard_complete/bigcodebench_477": {
+    "shape": "9dbda7368253004a936fa2b67157460796d15c02fcd427b62bdb9f965cba7b93",
+    "test_methods": 9,
+    "test_sha256": "ae83ba2e1f4c5b11d82c519fc6e71e28d1427b79620aadd6e0eda4a65dceb9e8"
+  },
+  "bigcodebench_hard_complete/bigcodebench_486": {
+    "shape": "dbd7eb0c5b6b412a1f1eb0b59c4bc31021d8336b9b70cbcde1a89aef9654572a",
+    "test_methods": 8,
+    "test_sha256": "27c3411aacd25ca71051fb17413126fd7b4888f2f4c2c4c12621ddb10dcbb7c3"
+  },
+  "bigcodebench_hard_complete/bigcodebench_492": {
+    "shape": "686f9d3f506591815a92c94e967bbdd7b07b77aeb89c4ada9e01414d8c236fc2",
+    "test_methods": 7,
+    "test_sha256": "76d277cfc0315e6c04f4e27917eb2785d385cfb3373d9e88d49bb995f7790494"
+  },
+  "bigcodebench_hard_complete/bigcodebench_502": {
+    "shape": "26de3d9c07a707d800d018626438afa40d8906557f1753aa2d96cde019591670",
+    "test_methods": 5,
+    "test_sha256": "32f3d3e473001e4a947bc20e094ad1e6e88a29ed68d031bcaac1cbfef7909acf"
+  },
+  "bigcodebench_hard_complete/bigcodebench_503": {
+    "shape": "c6ae53f2c36ff5775fede46094a41c85064cda1dc5f0eb257984c766cc54479f",
+    "test_methods": 8,
+    "test_sha256": "b4dce6c18afa3574e5337c4799e4c11634bd1927b8f4a76b94ce5bb82bc4ea02"
+  },
+  "bigcodebench_hard_complete/bigcodebench_509": {
+    "shape": "bd20a4b409c518d8cba548a5c45f0fc02d40d0947aadb75b229cb56a7dd34110",
+    "test_methods": 5,
+    "test_sha256": "da96682867580b8d0378a7566835ab2f08100e799b5af9fd1b55ccead147b625"
+  },
+  "bigcodebench_hard_complete/bigcodebench_511": {
+    "shape": "7d0975ede3fb6f3bf0bf1296eb327f1912a835c2dd531d213e022077254ac9e0",
+    "test_methods": 7,
+    "test_sha256": "333d6fe88a53c1f48bb7a628cfbce0c534a8b02c39348bd6c47b88092c639f91"
+  },
+  "bigcodebench_hard_complete/bigcodebench_513": {
+    "shape": "90fccd0d2b316420207f636b29413cb1905b14641e5ea74c037d9ced4b4a9a5a",
+    "test_methods": 12,
+    "test_sha256": "da1395a5e2def06a6c930de82676897cc113e527fdb65ee069353eeb58671dc9"
+  },
+  "bigcodebench_hard_complete/bigcodebench_526": {
+    "shape": "b07e9694f3650a979760e864cefb3f918a59686a13690f5ec6d88b13f91cef27",
+    "test_methods": 9,
+    "test_sha256": "99f23d42d5bb24a7ebc6c0ba2ac7951f42845cfa62d332d884521c7d4722d5c1"
+  },
+  "bigcodebench_hard_complete/bigcodebench_528": {
+    "shape": "256578b0816e9722765b3782ce29db1b9f270a65653f7a93bd316a427fb0b864",
+    "test_methods": 5,
+    "test_sha256": "d151ce7de20a34d56aff5ad3f237aa99e279ec668d5b4467783351be8a1f0a99"
+  },
+  "bigcodebench_hard_complete/bigcodebench_532": {
+    "shape": "2ba08dfe79b4293dd54e0e56e379a07f17ff50f472c0f610aaafbe5d8187fc93",
+    "test_methods": 6,
+    "test_sha256": "2c7826e1c56d903e4c774c4d90b1ad11c9663be10bc738188d1000f1df3a26b7"
+  },
+  "bigcodebench_hard_complete/bigcodebench_560": {
+    "shape": "e5ad07f7e687c9e543bd899d65a9e4f4779a243acadb8fb817320de775985391",
+    "test_methods": 5,
+    "test_sha256": "b29f1804c0ecca2662b38ecbfc8771cccab524b19ffcca390e9060ee0c7bbc51"
+  },
+  "bigcodebench_hard_complete/bigcodebench_567": {
+    "shape": "62c28c91d4b19c4e4bf6284d12165760f28e6f0b641e56a2953ce8393f9c797e",
+    "test_methods": 5,
+    "test_sha256": "5953d2dc3241195aa626fe0ce6e1d3150ae11820ddf3eded1838021f845b2b19"
+  },
+  "bigcodebench_hard_complete/bigcodebench_574": {
+    "shape": "be1e3152a875e4911cbfc9c0b24e6ab51a6f52825fe09739701c0c243ffba751",
+    "test_methods": 5,
+    "test_sha256": "5e826715b55faf667215f252b66f2381d18ed7de390efae0799867fc55cd6723"
+  },
+  "bigcodebench_hard_complete/bigcodebench_579": {
+    "shape": "d7c5442958726a424d2b5cb5a25ddda318baf8a62751a5df925b01a2532de48f",
+    "test_methods": 5,
+    "test_sha256": "b5640ef37a6f78ab8231f2d2eb6b415c6a3a23edf4c7f4c241f74f154979d6f3"
+  },
+  "bigcodebench_hard_complete/bigcodebench_582": {
+    "shape": "32861fc063b9f6d6bdad792a3f8561140b7df02cc268149711f534837add5730",
+    "test_methods": 5,
+    "test_sha256": "80c10cbbd543b24aba525670678c662a182dbfc3db68e71e87b8f6857f08e2a9"
+  },
+  "bigcodebench_hard_complete/bigcodebench_592": {
+    "shape": "9752d1c42806a72ceba9ba80f6a023e44d1eb07a1dbb0fec1127692163629dba",
+    "test_methods": 5,
+    "test_sha256": "608670874d048bbe71b7331af587de7f38e38a066c72399bf2b950af8a6e39bd"
+  },
+  "bigcodebench_hard_complete/bigcodebench_594": {
+    "shape": "c7b2a76207133da9333900fccb3d316badcde463529a6afc81222fec9c23d6b5",
+    "test_methods": 5,
+    "test_sha256": "4fb3a167563cb0429452522e157600d7ca082a2279df1dd199f54937f3032850"
+  },
+  "bigcodebench_hard_complete/bigcodebench_618": {
+    "shape": "15c9f16e366c64ea2ad7a094ad3f19e38f8e396df7e450a3fdd37faaa633b835",
+    "test_methods": 5,
+    "test_sha256": "831f1bb3ba3843993167f391e17858e9a924db111088a8b9d52d5a3d9747be83"
+  },
+  "bigcodebench_hard_complete/bigcodebench_637": {
+    "shape": "095bda81b3b99106ba86396176feb557d41bc10923994ead65170ae497273778",
+    "test_methods": 5,
+    "test_sha256": "46865c71b3d3cb7c2743bb69e6502985867655895cdf5b10e35224eb336d7fe3"
+  },
+  "bigcodebench_hard_complete/bigcodebench_654": {
+    "shape": "10ef1b4c2189127f9f4012fc562de58dbab9491125fb26a056a8a6cfedd84667",
+    "test_methods": 5,
+    "test_sha256": "62426aa2f3c4a2bbb2756db394ac9f9f32484e421e4356d5dcc4ec2871339bee"
+  },
+  "bigcodebench_hard_complete/bigcodebench_720": {
+    "shape": "be52a193e1dcf92d16b7dda592dbeceec311dd9a161a962d26452987aee17c9d",
+    "test_methods": 5,
+    "test_sha256": "f267bb379016974cb9a566a417645e02fb4243c753a4373799dd8a971fb9ce7f"
+  },
+  "bigcodebench_hard_complete/bigcodebench_752": {
+    "shape": "bbf8dd2b1f4acfd01241900b8e6ac0ccebe2c38afe8dd179e1ecc68ab4868ebe",
+    "test_methods": 10,
+    "test_sha256": "c6b4ce6ac1d9d010e38da68304d4a4eb73bc0e5b8a2febbfaa9138888fedb281"
+  },
+  "bigcodebench_hard_complete/bigcodebench_765": {
+    "shape": "cafb64004b2fa495936374a5a1d25ae1d8813c034ddd5cf21eb009c1fca8e120",
+    "test_methods": 5,
+    "test_sha256": "81661ec2e3bb482b518d850865b8b346780052070d07b3bcd79a3abe9d4a3e1d"
+  },
+  "bigcodebench_hard_complete/bigcodebench_777": {
+    "shape": "538bc0b61cfe4c5dbe380e30c81e3e2db82e458df4d04f904a63c9c79fea2215",
+    "test_methods": 5,
+    "test_sha256": "b0883214aef1cf1a0aaef719d3e1dc9c8497868cbd547bb67df3e1f7bfb62b2e"
+  },
+  "bigcodebench_hard_complete/bigcodebench_854": {
+    "shape": "d95aa7be49e5a591657c36f3e911d31ebc431e312268283109ed1f7583132c82",
+    "test_methods": 5,
+    "test_sha256": "820a8eaec12f5999451fc2c24d837dfdeeddb42796fcf1eace37128fe3433dfd"
+  },
+  "bigcodebench_hard_complete/bigcodebench_857": {
+    "shape": "5c2618d7b6f9661b44819e7ba63ba1d0eb03baa4682ddd9d6ca3a429af41185b",
+    "test_methods": 5,
+    "test_sha256": "0d4d493c377766b197ac3d55a9b048bd0104a0070ad2ae986cf6c344ac5f2982"
+  },
+  "bigcodebench_hard_complete/bigcodebench_870": {
+    "shape": "db74ed4bcf889a9030b21ab692a623f89cccaba1cd5cbec865f0ae17b80ac964",
+    "test_methods": 5,
+    "test_sha256": "dd15d3a8291b2f6249e74a0c68f59d1ee30cc3b4b1f79fac5cf8c98e92c71353"
+  },
+  "bigcodebench_hard_complete/bigcodebench_879": {
+    "shape": "4bed6af2d14ee640943a180296c7b421ea4fc86a9289a2fae1861cca6b7b4772",
+    "test_methods": 8,
+    "test_sha256": "db721dff8cb029d153ee67a3b81a3c853178b978fadc642ef1aa666cf0be432b"
+  },
+  "bigcodebench_hard_complete/bigcodebench_89": {
+    "shape": "7a355adefbb1c95ea180d690f2b1ffd63e90fd074f313043fe0c37631ae09384",
+    "test_methods": 6,
+    "test_sha256": "c757ad25e67cf21b4f3ed74efbbe34c76e12eb6d1d8ce9da95bba21b63a5759d"
+  },
+  "bigcodebench_hard_complete/bigcodebench_897": {
+    "shape": "1d43bef8263611e813e1abebd6f4f636729871e765b7f443bd4c273d4a410ef3",
+    "test_methods": 5,
+    "test_sha256": "60fd97eecb538cfc8b3e2b00f994f412ef2ceb4abb5e516c491ce4b5c5f20865"
+  },
+  "bigcodebench_hard_complete/bigcodebench_906": {
+    "shape": "f7a943d27955d283f630a98cf96d8c8abd72ae07c125250fab0f404823ffaf33",
+    "test_methods": 5,
+    "test_sha256": "e7a73f852b91b706f7e55aa6bba64926bbb81690a972a67fa03bfcf02ca351a3"
+  },
+  "bigcodebench_hard_complete/bigcodebench_914": {
+    "shape": "85985d399e17be0f81d024660437ceb04f72588351180357ee9984699d50ae10",
+    "test_methods": 5,
+    "test_sha256": "5261dfb77ec680efdcbe303af4bab2c500a4f1aaf75deebe694ba06947f6c8a4"
+  },
+  "bigcodebench_hard_complete/bigcodebench_915": {
+    "shape": "b9ff941e8b51144ee2cc35eff67e7cf81156102c87c05ad5383b9ba6e90ccb8f",
+    "test_methods": 5,
+    "test_sha256": "151ede061dfda93e7f8a3b3e6c9962834dff973c37c1361ffcb7799b47df6392"
+  },
+  "bigcodebench_hard_complete/bigcodebench_916": {
+    "shape": "f6598ce3894f8ec808942991390f0f9b31a3ea0bf90549f4fdc7fd591ac5a8bd",
+    "test_methods": 5,
+    "test_sha256": "91ab9fb09e2695cdadaacbec6e8fda7d9a15ff2648c2cc8cfd8b7820399d05b4"
+  },
+  "bigcodebench_hard_complete/bigcodebench_92": {
+    "shape": "1731d2b591b6ae41ba723a0d4ee9b5b488d4abe49eb0dc53779583c085631e67",
+    "test_methods": 7,
+    "test_sha256": "ce61ec50d2657eabdc4d7968408a6699ebbd8c1b13bff4a8c055dc5ee1d2d5a4"
+  },
+  "bigcodebench_hard_complete/bigcodebench_928": {
+    "shape": "1b39901a564539ecfde9f599d7cf4a6f488126f9b384e3ef4ead3894091adbe2",
+    "test_methods": 5,
+    "test_sha256": "44622c59b3bd2cffa326f0c36d8270ae03f662b7fb906d8bbcc3494f69b58d90"
+  },
+  "bigcodebench_hard_complete/bigcodebench_93": {
+    "shape": "69610a835f1aabb9026d5733bd902e37300ac5fe846bb10424499fa3a890380f",
+    "test_methods": 5,
+    "test_sha256": "b4b27e5a27b63c64ea518efcf47af047080381dbde5863b816c5f9d6bebf3f97"
+  },
+  "bigcodebench_hard_complete/bigcodebench_945": {
+    "shape": "45c73d4c5d16c8e1966ee77cf4113db45af31f404896940577b2ce0ce1b22215",
+    "test_methods": 5,
+    "test_sha256": "38f891f7b5fd079d5b700dab206794c4ebbdef06768c3b2e513cf58efcb8c628"
+  },
+  "bigcodebench_hard_complete/bigcodebench_952": {
+    "shape": "8d7d9a3d18738072f537d037638a72a9950b4e13c45cebd6f21cc79c6363aeeb",
+    "test_methods": 10,
+    "test_sha256": "4690260a6f2569388f0a33de53592d03c577b0ab029318e65f6a70a180af8bf5"
+  },
+  "bigcodebench_hard_complete/bigcodebench_955": {
+    "shape": "3f58794c3b01269790ec1a07de4e228b157401aef99a679302f96053d9e3a9e1",
+    "test_methods": 10,
+    "test_sha256": "09083e918eb6cba59a9ce165f9365929d225c06116cd921a93073331b4a44f06"
+  },
+  "bigcodebench_hard_complete/bigcodebench_963": {
+    "shape": "36a06c5d42b2fdd8b6e56f9b7e2f4413d192fed4817b3f94ef1802e778b84a1c",
+    "test_methods": 7,
+    "test_sha256": "5c6decfdeec9f33408bca94777792621ee1e12d8c396d1b1fcde89b31f4336ad"
+  },
+  "bigcodebench_hard_complete/bigcodebench_969": {
+    "shape": "4c380dd1d1230364bc02969c5f5e63e336fc6d953c28e5595d19b2475c14a470",
+    "test_methods": 7,
+    "test_sha256": "a091cc0dde2728e16bf3ed89eb70324004c671f8a61367c9e8ff47cb28e039a9"
+  },
+  "bigcodebench_hard_complete/bigcodebench_971": {
+    "shape": "ae2ce8ed0669936d3a3eaa8925900dc130dd9ae806ba4bbbf6e834bd46f77a8e",
+    "test_methods": 10,
+    "test_sha256": "3054c099ed552840359514047a7f1e6b6c003ef7a4f64d21da28ac070234cc20"
+  },
+  "bigcodebench_hard_complete/bigcodebench_985": {
+    "shape": "f0655e8382a6208eafdbf306161faec8c10ec8413ed50035ca2155d4ed29cdb2",
+    "test_methods": 9,
+    "test_sha256": "81df6331f02157d84801158f685eb9ca3573972d39802d9fcbb0f4494995d891"
+  },
+  "bigcodebench_hard_complete/bigcodebench_988": {
+    "shape": "4f15ff0ab4f163bb76f137853c5164f5c8a0d91332ea1931933344acfcaaad51",
+    "test_methods": 12,
+    "test_sha256": "2e7c28286ca0e6d022f19f6a9ce63d2ae8bd9ee75cd286842c35ef3389ecdcb0"
+  },
+  "bigcodebench_hard_complete/bigcodebench_99": {
+    "shape": "013bf99e4f9fb44b0362941dd2159958902e5e7acd4914b8a4f3774b3836bfd9",
+    "test_methods": 5,
+    "test_sha256": "88d3c8d7e3d9a6a3be36dc8bef6bfde7a772766a3f8a68b66883662f47d325c1"
+  }
+}
