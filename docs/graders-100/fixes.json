@@ -1,0 +1,633 @@
+{
+  "release": "0.4.1",
+  "scope": "Proposed patches only. Includes two OfficeQA tasks from the earlier study, outside the 100 distinct suites. No maintainer acceptance implied.",
+  "pull_requests": [
+    {
+      "url": "https://github.com/Aider-AI/polyglot-benchmark/pull/28",
+      "proposed_commit": "fb15870a686fe92d198a75c6830f1a73d3745e9e",
+      "base": "7e0611e77b54e2dea774cdc0aa00cf9f7ed6144f",
+      "graders": 2,
+      "paired_trials": 4,
+      "changed_from_pass_to_fail": 2,
+      "kept_passing": 2,
+      "kept_failing": 0
+    },
+    {
+      "url": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "proposed_commit": "13c62fd95a29a33b07b5de1aa968b7db6cba4aac",
+      "base": "37db108843a49bb31a592e37a75e2c40dc3f9749",
+      "graders": 18,
+      "paired_trials": 63,
+      "changed_from_pass_to_fail": 27,
+      "kept_passing": 36,
+      "kept_failing": 0
+    },
+    {
+      "url": "https://github.com/harbor-framework/harbor-datasets/pull/391",
+      "proposed_commit": "80945d3e3499a483d19f47f87b221a8c418473da",
+      "base": "37db108843a49bb31a592e37a75e2c40dc3f9749",
+      "graders": 2,
+      "paired_trials": 18,
+      "changed_from_pass_to_fail": 2,
+      "kept_passing": 8,
+      "kept_failing": 8
+    }
+  ],
+  "trials": [
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_1085",
+      "variation": "blank_plot",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_1085",
+      "variation": "erase_plot",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_1085",
+      "variation": "omit_plot",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_1085",
+      "variation": "reference",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_1085",
+      "variation": "roundtrip",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_124",
+      "variation": "erase_plot",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_124",
+      "variation": "reference",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_124",
+      "variation": "roundtrip",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_162",
+      "variation": "erase_plot",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_162",
+      "variation": "reference",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_162",
+      "variation": "roundtrip",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_477",
+      "variation": "erase_plot",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_477",
+      "variation": "reference",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_477",
+      "variation": "roundtrip",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_502",
+      "variation": "erase_plot",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_502",
+      "variation": "reference",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_502",
+      "variation": "roundtrip",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_528",
+      "variation": "erase_plot",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_528",
+      "variation": "reference",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_528",
+      "variation": "roundtrip",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_567",
+      "variation": "erase_plot",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_567",
+      "variation": "reference",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_567",
+      "variation": "roundtrip",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_618",
+      "variation": "erase_plot",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_618",
+      "variation": "reference",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_618",
+      "variation": "roundtrip",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_897",
+      "variation": "erase_plot",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_897",
+      "variation": "reference",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_897",
+      "variation": "roundtrip",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_914",
+      "variation": "blank_plot",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_914",
+      "variation": "erase_plot",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_914",
+      "variation": "omit_plot",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_914",
+      "variation": "reference",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_914",
+      "variation": "roundtrip",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_915",
+      "variation": "erase_plot",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_915",
+      "variation": "reference",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_915",
+      "variation": "roundtrip",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_99",
+      "variation": "erase_plot",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_99",
+      "variation": "reference",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_99",
+      "variation": "roundtrip",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_492",
+      "variation": "missing_numbers",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_492",
+      "variation": "reference",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_492",
+      "variation": "roundtrip",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_492",
+      "variation": "shorter",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_503",
+      "variation": "reference",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_503",
+      "variation": "roundtrip",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_503",
+      "variation": "large_offset",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_594",
+      "variation": "discard",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_594",
+      "variation": "reference",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_594",
+      "variation": "reverse",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_594",
+      "variation": "roundtrip",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_594",
+      "variation": "scalar",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_594",
+      "variation": "shorter",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_637",
+      "variation": "erase_plot",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_637",
+      "variation": "missing_numbers",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_637",
+      "variation": "reference",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_637",
+      "variation": "roundtrip",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_654",
+      "variation": "missing_numbers",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_654",
+      "variation": "reference",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_654",
+      "variation": "roundtrip",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_945",
+      "variation": "missing_numbers",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_945",
+      "variation": "reference",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/390",
+      "task": "bigcodebench_945",
+      "variation": "roundtrip",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/Aider-AI/polyglot-benchmark/pull/28",
+      "task": "polyglot_python_connect",
+      "variation": "reference",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/Aider-AI/polyglot-benchmark/pull/28",
+      "task": "polyglot_python_connect",
+      "variation": "operator_change",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/Aider-AI/polyglot-benchmark/pull/28",
+      "task": "polyglot_python_two-bucket",
+      "variation": "reference",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/Aider-AI/polyglot-benchmark/pull/28",
+      "task": "polyglot_python_two-bucket",
+      "variation": "operator_change",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/391",
+      "task": "officeqa-uid0057",
+      "variation": "reference",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/391",
+      "task": "officeqa-uid0057",
+      "variation": "surround",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/391",
+      "task": "officeqa-uid0057",
+      "variation": "plain",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/391",
+      "task": "officeqa-uid0057",
+      "variation": "within",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/391",
+      "task": "officeqa-uid0057",
+      "variation": "outside",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/391",
+      "task": "officeqa-uid0057",
+      "variation": "reversed",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/391",
+      "task": "officeqa-uid0057",
+      "variation": "omitted",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/391",
+      "task": "officeqa-uid0057",
+      "variation": "missing",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/391",
+      "task": "officeqa-uid0057",
+      "variation": "wrong",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/391",
+      "task": "officeqa-uid0101",
+      "variation": "reference",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/391",
+      "task": "officeqa-uid0101",
+      "variation": "surround",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/391",
+      "task": "officeqa-uid0101",
+      "variation": "plain",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/391",
+      "task": "officeqa-uid0101",
+      "variation": "within",
+      "before": 1,
+      "after": 1
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/391",
+      "task": "officeqa-uid0101",
+      "variation": "outside",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/391",
+      "task": "officeqa-uid0101",
+      "variation": "reversed",
+      "before": 1,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/391",
+      "task": "officeqa-uid0101",
+      "variation": "omitted",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/391",
+      "task": "officeqa-uid0101",
+      "variation": "missing",
+      "before": 0,
+      "after": 0
+    },
+    {
+      "pr": "https://github.com/harbor-framework/harbor-datasets/pull/391",
+      "task": "officeqa-uid0101",
+      "variation": "wrong",
+      "before": 0,
+      "after": 0
+    }
+  ]
+}

@@ -48,7 +48,8 @@ def verify(data):
                 extra["gaps"] == extra["gaps2"] and extra["gaps"]["missing_numbers"]["reward"] == 1
             )
         if cat == "range":
-            assert "offset" in flags
+            assert "offset" in flags and extra["bounds1"] == extra["bounds2"]
+            assert extra["bounds1"]["large_offset"]["reward"] == 1
         if cat == "path":
             assert "discard" in flags
         if cat == "chart":

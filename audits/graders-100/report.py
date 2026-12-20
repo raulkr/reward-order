@@ -54,10 +54,15 @@ def main(root, out):
         assert all(t[k] == again[k] for k in flags)
         if again:
             assert again["reference"]["reward"] == again["roundtrip"]["reward"] == 1
-        extra = {k: data(k) for k in ("blank", "empty", "entry", "gaps", "gaps2") if data(k)}
+        extra = {
+            k: data(k)
+            for k in ("blank", "empty", "entry", "gaps", "gaps2", "bounds1", "bounds2")
+            if data(k)
+        }
         if "erase_plot" in flags:
             assert "empty" in extra and "blank" in extra
         if "offset" in flags and set(t["offset"]["events"]) & {"table_values", "array_values"}:
+            assert "bounds1" in extra and extra["bounds1"] == extra["bounds2"]
             assert "gaps" in extra and extra["gaps"] == extra["gaps2"]
         if not any(r.get("events") for r in t.values()):
             assert extra["entry"]["entry_check"]["reward"] == 0
@@ -91,7 +96,7 @@ def main(root, out):
             elif kind == "path":
                 assert "discard" in flags
             elif kind == "range":
-                assert "offset" in flags
+                assert "offset" in flags and extra["bounds1"]["large_offset"]["reward"] == 1
             else:
                 assert kind == "newer" and cert
         elif flags:
@@ -160,7 +165,7 @@ def main(root, out):
     }
     out.mkdir(parents=True, exist_ok=True)
     report = {
-        "version": "0.4.0",
+        "version": "0.4.1",
         "source": PIN,
         "summary": s,
         "scope": "Controlled source mutations on selected Python tasks. Manual gap classifications. No model or population accuracy estimate.",

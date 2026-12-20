@@ -26,6 +26,32 @@ def apply(x, mode):
         for ax in before:
             event("still_populated" if ax.has_data() else "became_empty")
         return x
+    if mode == "large_offset":
+        if type(x) in (list, tuple):
+            return type(x)(apply(item, mode) for item in x)
+        pd = sys.modules.get("pandas")
+        np = sys.modules.get("numpy")
+        if pd and isinstance(x, (pd.DataFrame, pd.Series)) and len(x):
+            v = x.copy()
+            if isinstance(x, pd.Series):
+                if x.dtype.kind in "iuf":
+                    v = x + 100
+            else:
+                for col in x.select_dtypes(include=["number"]).columns:
+                    v[col] = x[col] + 100
+            if not v.equals(x):
+                event("table_plus_100")
+                return v
+        if (
+            np
+            and type(x) == np.ndarray
+            and x.size
+            and x.dtype.kind in "iuf"
+            and not np.array_equal(x + 100, x, equal_nan=True)
+        ):
+            event("array_plus_100")
+            return x + 100
+        return x
     if mode == "missing_numbers":
         if type(x) in (list, tuple):
             return type(x)(apply(item, mode) for item in x)

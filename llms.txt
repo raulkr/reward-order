@@ -4,8 +4,9 @@ The mutation audit covers 100 distinct Python test suites from two benchmarks. 2
 
 - [100 distinct Harbor grading suites](https://raulkr.github.io/reward-order/graders-100/)
 - [All generated probes, events, reviewed classifications and links](https://raulkr.github.io/reward-order/graders-100/results.json)
+- [Before-and-after patch results](https://raulkr.github.io/reward-order/graders-100/fixes.json)
 - [CSV score summary](https://raulkr.github.io/reward-order/graders-100/results.csv)
-- [Mutation engine, scope, verification and replays](https://github.com/raulkr/reward-order/tree/v0.4.0/audits/graders-100)
+- [Mutation engine, scope, verification and replays](https://github.com/raulkr/reward-order/tree/v0.4.1/audits/graders-100)
 
 ## Earlier studies
 

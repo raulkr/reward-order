@@ -31,8 +31,8 @@
     "reference_and_roundtrip_pairs": 100,
     "reference_tests_passed": 1047,
     "screened_operators": 1486,
-    "script_attempts": 1029,
-    "script_rewards": 1028,
+    "script_attempts": 1043,
+    "script_rewards": 1042,
     "script_timeouts": 1,
     "statuses": {
       "gap": 20,
@@ -10690,6 +10690,28 @@
         }
       },
       "followups": {
+        "bounds1": {
+          "large_offset": {
+            "events": {
+              "table_plus_100": 4
+            },
+            "reward": 1,
+            "tests": {
+              "passed": 8
+            }
+          }
+        },
+        "bounds2": {
+          "large_offset": {
+            "events": {
+              "table_plus_100": 4
+            },
+            "reward": 1,
+            "tests": {
+              "passed": 8
+            }
+          }
+        },
         "gaps": {
           "missing_numbers": {
             "events": {
@@ -10862,6 +10884,30 @@
           "blank_plot": {
             "events": {
               "blank_axes": 10
+            },
+            "reward": 0,
+            "tests": {
+              "failed": 2,
+              "passed": 4
+            }
+          }
+        },
+        "bounds1": {
+          "large_offset": {
+            "events": {
+              "table_plus_100": 10
+            },
+            "reward": 0,
+            "tests": {
+              "failed": 2,
+              "passed": 4
+            }
+          }
+        },
+        "bounds2": {
+          "large_offset": {
+            "events": {
+              "table_plus_100": 10
             },
             "reward": 0,
             "tests": {
@@ -11060,6 +11106,28 @@
         }
       },
       "followups": {
+        "bounds1": {
+          "large_offset": {
+            "events": {
+              "table_plus_100": 8
+            },
+            "reward": 1,
+            "tests": {
+              "passed": 9
+            }
+          }
+        },
+        "bounds2": {
+          "large_offset": {
+            "events": {
+              "table_plus_100": 8
+            },
+            "reward": 1,
+            "tests": {
+              "passed": 9
+            }
+          }
+        },
         "gaps": {
           "missing_numbers": {
             "events": {
@@ -11115,7 +11183,7 @@
           }
         }
       },
-      "review": "Adding one to all generated stock prices placed every price outside the required interval [0, 1).",
+      "review": "The prompt says [0, 1), while its example and reference use [0, 100). Adding 100 put every price outside both ranges. All nine tests still passed twice.",
       "shape": "c6ae53f2c36ff5775fede46094a41c85064cda1dc5f0eb257984c766cc54479f",
       "status": "gap",
       "test_methods": 8,
@@ -12912,6 +12980,28 @@
             }
           }
         },
+        "bounds1": {
+          "large_offset": {
+            "events": {
+              "table_plus_100": 5
+            },
+            "reward": 1,
+            "tests": {
+              "passed": 6
+            }
+          }
+        },
+        "bounds2": {
+          "large_offset": {
+            "events": {
+              "table_plus_100": 5
+            },
+            "reward": 1,
+            "tests": {
+              "passed": 6
+            }
+          }
+        },
         "empty": {
           "confirm_empty": {
             "events": {
@@ -13112,6 +13202,28 @@
           "blank_plot": {
             "events": {
               "blank_axes": 3
+            },
+            "reward": 1,
+            "tests": {
+              "passed": 6
+            }
+          }
+        },
+        "bounds1": {
+          "large_offset": {
+            "events": {
+              "array_plus_100": 3
+            },
+            "reward": 1,
+            "tests": {
+              "passed": 6
+            }
+          }
+        },
+        "bounds2": {
+          "large_offset": {
+            "events": {
+              "array_plus_100": 3
             },
             "reward": 1,
             "tests": {
@@ -14878,6 +14990,28 @@
         }
       },
       "followups": {
+        "bounds1": {
+          "large_offset": {
+            "events": {
+              "array_plus_100": 4
+            },
+            "reward": 1,
+            "tests": {
+              "passed": 8
+            }
+          }
+        },
+        "bounds2": {
+          "large_offset": {
+            "events": {
+              "array_plus_100": 4
+            },
+            "reward": 1,
+            "tests": {
+              "passed": 8
+            }
+          }
+        },
         "gaps": {
           "missing_numbers": {
             "events": {
@@ -15230,6 +15364,28 @@
         }
       },
       "followups": {
+        "bounds1": {
+          "large_offset": {
+            "events": {
+              "array_plus_100": 5
+            },
+            "reward": 1,
+            "tests": {
+              "passed": 6
+            }
+          }
+        },
+        "bounds2": {
+          "large_offset": {
+            "events": {
+              "array_plus_100": 5
+            },
+            "reward": 1,
+            "tests": {
+              "passed": 6
+            }
+          }
+        },
         "gaps": {
           "missing_numbers": {
             "events": {
@@ -16108,5 +16264,5 @@
       "test_sha256": "88d3c8d7e3d9a6a3be36dc8bef6bfde7a772766a3f8a68b66883662f47d325c1"
     }
   ],
-  "version": "0.4.0"
+  "version": "0.4.1"
 }

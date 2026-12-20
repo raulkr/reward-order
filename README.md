@@ -12,6 +12,10 @@ One mutation engine tested 67 BigCodeBench-Hard Complete and 33 Aider Polyglot P
 
 Run `python3 audits/graders-100/verify.py` to check the published evidence offline. See [BigCodeBench issue 389](https://github.com/harbor-framework/harbor-datasets/issues/389) and [Aider issue 27](https://github.com/Aider-AI/polyglot-benchmark/issues/27).
 
+[Tested patch results](docs/graders-100/fixes.json) · [Aider PR 28](https://github.com/Aider-AI/polyglot-benchmark/pull/28) · [BigCodeBench PR 390](https://github.com/harbor-framework/harbor-datasets/pull/390) · [Earlier OfficeQA PR 391](https://github.com/harbor-framework/harbor-datasets/pull/391)
+
+The proposed changes kept all 20 reference solutions passing and rejected all 29 incorrect variants replayed for this study. The OfficeQA tests are separate.
+
 ## 100 tasks across five Harbor benchmarks
 
 [Interactive study](https://raulkr.github.io/reward-order/harbor-100/) · [Methods and reproduction](audits/harbor-100/) · [JSON](docs/harbor-100/results.json) · [CSV](docs/harbor-100/results.csv)
