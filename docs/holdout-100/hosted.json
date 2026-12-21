@@ -1,0 +1,6722 @@
+{
+  "rules": "91172da3c739b1c22bdbd244ee892410d4deeff0",
+  "summary": {
+    "alerts": 8,
+    "counts": {
+      "control": 1,
+      "no_flag": 68,
+      "repeat": 8
+    },
+    "incomplete": 1,
+    "total": 77,
+    "verdict": "incomplete"
+  },
+  "tasks": [
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5,
+            "passed": 1
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5,
+            "passed": 1
+          }
+        },
+        "offset": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "scalar": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "bigcodebench_800",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 11,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6,
+            "passed": 1
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6,
+            "passed": 1
+          }
+        },
+        "offset": {
+          "events": {
+            "table_values": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 2,
+            "passed": 5
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "reverse": {
+          "events": {
+            "table_order": 6
+          },
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "scalar": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "shorter": {
+          "events": {
+            "row": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 1,
+            "passed": 6
+          }
+        }
+      },
+      "flags": [
+        "reverse"
+      ],
+      "followups": {},
+      "id": "bigcodebench_308",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [
+        "reverse"
+      ],
+      "roundtrip": 1,
+      "second": {
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "reverse": {
+          "events": {
+            "table_order": 6
+          },
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        }
+      },
+      "state": "repeat"
+    },
+    {
+      "attempts": 16,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5,
+            "passed": 1
+          }
+        },
+        "erase_labels": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "erase_plot": {
+          "events": {
+            "plot_artist": 21
+          },
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5,
+            "passed": 1
+          }
+        },
+        "offset": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "scalar": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        }
+      },
+      "flags": [
+        "erase_plot"
+      ],
+      "followups": {
+        "blank_plot": [
+          {
+            "events": {
+              "blank_axes": 2
+            },
+            "reward": 1,
+            "tests": {
+              "passed": 6
+            }
+          }
+        ],
+        "confirm_empty": [
+          {
+            "events": {
+              "became_empty": 2,
+              "plot_artist": 21
+            },
+            "reward": 1,
+            "tests": {
+              "passed": 6
+            }
+          }
+        ]
+      },
+      "id": "bigcodebench_553",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [
+        "erase_plot"
+      ],
+      "roundtrip": 1,
+      "second": {
+        "erase_plot": {
+          "events": {
+            "plot_artist": 21
+          },
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "omit_plot": {
+          "events": {
+            "missing_plot": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5,
+            "passed": 1
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        }
+      },
+      "state": "repeat"
+    },
+    {
+      "attempts": 16,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 3
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 3,
+            "passed": 4
+          }
+        },
+        "erase_labels": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "erase_plot": {
+          "events": {
+            "plot_artist": 20
+          },
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 3
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 3,
+            "passed": 4
+          }
+        },
+        "offset": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "scalar": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "shorter": {
+          "events": {
+            "tuple": 3
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 3,
+            "passed": 4
+          }
+        }
+      },
+      "flags": [
+        "erase_plot"
+      ],
+      "followups": {
+        "blank_plot": [
+          {
+            "events": {
+              "blank_axes": 5
+            },
+            "reward": 1,
+            "tests": {
+              "passed": 7
+            }
+          }
+        ],
+        "confirm_empty": [
+          {
+            "events": {
+              "became_empty": 5,
+              "plot_artist": 20
+            },
+            "reward": 1,
+            "tests": {
+              "passed": 7
+            }
+          }
+        ]
+      },
+      "id": "bigcodebench_445",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [
+        "erase_plot"
+      ],
+      "roundtrip": 1,
+      "second": {
+        "erase_plot": {
+          "events": {
+            "plot_artist": 20
+          },
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "omit_plot": {
+          "events": {
+            "missing_plot": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 2,
+            "passed": 5
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        }
+      },
+      "state": "repeat"
+    },
+    {
+      "attempts": 12,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 5
+          },
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5,
+            "passed": 1
+          }
+        },
+        "offset": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "scalar": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "shorter": {
+          "events": {
+            "field": 5
+          },
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        }
+      },
+      "flags": [
+        "discard",
+        "shorter"
+      ],
+      "followups": {},
+      "id": "bigcodebench_763",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [
+        "discard",
+        "shorter"
+      ],
+      "roundtrip": 1,
+      "second": {
+        "discard": {
+          "events": {
+            "discard": 5
+          },
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "shorter": {
+          "events": {
+            "field": 5
+          },
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        }
+      },
+      "state": "repeat"
+    },
+    {
+      "attempts": 19,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5,
+            "passed": 1
+          }
+        },
+        "erase_labels": {
+          "events": {
+            "plot_label": 5
+          },
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "erase_plot": {
+          "events": {
+            "plot_artist": 15
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 3,
+            "passed": 3
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5,
+            "passed": 1
+          }
+        },
+        "offset": {
+          "events": {
+            "table_values": 3
+          },
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reverse": {
+          "events": {
+            "table_order": 2
+          },
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "scalar": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "shorter": {
+          "events": {
+            "tuple": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5,
+            "passed": 1
+          }
+        }
+      },
+      "flags": [
+        "erase_labels",
+        "offset",
+        "reverse"
+      ],
+      "followups": {
+        "large_offset": [
+          {
+            "events": {
+              "table_plus_100": 3
+            },
+            "reward": 1,
+            "tests": {
+              "passed": 6
+            }
+          },
+          {
+            "events": {
+              "table_plus_100": 3
+            },
+            "reward": 1,
+            "tests": {
+              "passed": 6
+            }
+          }
+        ],
+        "missing_numbers": [
+          {
+            "events": {
+              "missing_table_values": 3
+            },
+            "reward": 1,
+            "tests": {
+              "passed": 6
+            }
+          },
+          {
+            "events": {
+              "missing_table_values": 3
+            },
+            "reward": 1,
+            "tests": {
+              "passed": 6
+            }
+          }
+        ]
+      },
+      "id": "bigcodebench_636",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [
+        "erase_labels",
+        "offset",
+        "reverse"
+      ],
+      "roundtrip": 1,
+      "second": {
+        "erase_labels": {
+          "events": {
+            "plot_label": 5
+          },
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "offset": {
+          "events": {
+            "table_values": 3
+          },
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reverse": {
+          "events": {
+            "table_order": 2
+          },
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        }
+      },
+      "state": "repeat"
+    },
+    {
+      "attempts": 16,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5,
+            "passed": 3
+          }
+        },
+        "erase_labels": {
+          "events": {
+            "plot_label": 12
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 4,
+            "passed": 4
+          }
+        },
+        "erase_plot": {
+          "events": {
+            "plot_artist": 8
+          },
+          "reward": 1,
+          "tests": {
+            "passed": 8
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5,
+            "passed": 3
+          }
+        },
+        "offset": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 8
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 8
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 8
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 8
+          }
+        },
+        "scalar": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 8
+          }
+        },
+        "shorter": {
+          "events": {
+            "tuple": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5,
+            "passed": 3
+          }
+        }
+      },
+      "flags": [
+        "erase_plot"
+      ],
+      "followups": {
+        "blank_plot": [
+          {
+            "events": {
+              "blank_axes": 4
+            },
+            "reward": 0,
+            "tests": {
+              "failed": 4,
+              "passed": 4
+            }
+          }
+        ],
+        "confirm_empty": [
+          {
+            "events": {
+              "became_empty": 4,
+              "plot_artist": 8
+            },
+            "reward": 1,
+            "tests": {
+              "passed": 8
+            }
+          }
+        ]
+      },
+      "id": "bigcodebench_530",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [
+        "erase_plot"
+      ],
+      "roundtrip": 1,
+      "second": {
+        "erase_plot": {
+          "events": {
+            "plot_artist": 8
+          },
+          "reward": 1,
+          "tests": {
+            "passed": 8
+          }
+        },
+        "omit_plot": {
+          "events": {
+            "missing_plot": 4
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 4,
+            "passed": 4
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 8
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 8
+          }
+        }
+      },
+      "state": "repeat"
+    },
+    {
+      "attempts": 22,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5,
+            "passed": 1
+          }
+        },
+        "erase_labels": {
+          "events": {
+            "plot_label": 10
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 1,
+            "passed": 5
+          }
+        },
+        "erase_plot": {
+          "events": {
+            "plot_artist": 15
+          },
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5,
+            "passed": 1
+          }
+        },
+        "offset": {
+          "events": {
+            "table_values": 5
+          },
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reverse": {
+          "events": {
+            "table_order": 5
+          },
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "scalar": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "shorter": {
+          "events": {
+            "tuple": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5,
+            "passed": 1
+          }
+        }
+      },
+      "flags": [
+        "erase_plot",
+        "offset",
+        "reverse"
+      ],
+      "followups": {
+        "blank_plot": [
+          {
+            "events": {
+              "blank_axes": 5
+            },
+            "reward": 0,
+            "tests": {
+              "failed": 1,
+              "passed": 5
+            }
+          }
+        ],
+        "confirm_empty": [
+          {
+            "events": {
+              "became_empty": 5,
+              "plot_artist": 15
+            },
+            "reward": 1,
+            "tests": {
+              "passed": 6
+            }
+          }
+        ],
+        "large_offset": [
+          {
+            "events": {
+              "table_plus_100": 5
+            },
+            "reward": 1,
+            "tests": {
+              "passed": 6
+            }
+          },
+          {
+            "events": {
+              "table_plus_100": 5
+            },
+            "reward": 1,
+            "tests": {
+              "passed": 6
+            }
+          }
+        ],
+        "missing_numbers": [
+          {
+            "events": {
+              "missing_table_values": 5
+            },
+            "reward": 1,
+            "tests": {
+              "passed": 6
+            }
+          },
+          {
+            "events": {
+              "missing_table_values": 5
+            },
+            "reward": 1,
+            "tests": {
+              "passed": 6
+            }
+          }
+        ]
+      },
+      "id": "bigcodebench_942",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [
+        "erase_plot",
+        "offset",
+        "reverse"
+      ],
+      "roundtrip": 1,
+      "second": {
+        "erase_plot": {
+          "events": {
+            "plot_artist": 15
+          },
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "offset": {
+          "events": {
+            "table_values": 5
+          },
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "omit_plot": {
+          "events": {
+            "missing_plot": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 1,
+            "passed": 5
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reverse": {
+          "events": {
+            "table_order": 5
+          },
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        }
+      },
+      "state": "repeat"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "offset": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "reverse": {
+          "events": {
+            "order": 4
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 4,
+            "passed": 3
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "scalar": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "shorter": {
+          "events": {
+            "sequence": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6,
+            "passed": 1
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0058",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0486",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 4
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 4
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 4
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 4
+          }
+        },
+        "offset": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 4
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 4
+          }
+        },
+        "reverse": {
+          "events": {
+            "order": 3
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 3,
+            "passed": 1
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 4
+          }
+        },
+        "scalar": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 4
+          }
+        },
+        "shorter": {
+          "events": {
+            "sequence": 4
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 4
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0140",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "reverse": {
+          "events": {
+            "order": 3
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 3,
+            "passed": 4
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "scalar": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "shorter": {
+          "events": {
+            "tuple": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0209",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0099",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0177",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0482",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0278",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0169",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 3
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 3,
+            "passed": 2
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 4
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 4,
+            "passed": 1
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 3
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 3,
+            "passed": 2
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 3
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 3,
+            "passed": 2
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0126",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0361",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0216",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0075",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 10
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 10
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 10
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 10
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 10
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 10
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 10
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 10
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 10
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 10
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 10
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 10
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0288",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "offset": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "reverse": {
+          "events": {
+            "order": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "scalar": {
+          "events": {
+            "text": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "shorter": {
+          "events": {
+            "sequence": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0414",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 10
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 10
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 10
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 10
+          }
+        },
+        "offset": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 10
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 10
+          }
+        },
+        "reverse": {
+          "events": {
+            "order": 10
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 10
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 10
+          }
+        },
+        "scalar": {
+          "events": {
+            "text": 10
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 10
+          }
+        },
+        "shorter": {
+          "events": {
+            "sequence": 10
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 10
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0009",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "offset": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "reverse": {
+          "events": {
+            "order": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 4,
+            "passed": 3
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "scalar": {
+          "events": {
+            "text": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "shorter": {
+          "events": {
+            "sequence": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0064",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 9
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 9
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 9
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 9
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 9
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 9
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 9
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 9
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 9
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 9
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 9
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 9
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0012",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "offset": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reverse": {
+          "events": {
+            "order": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "scalar": {
+          "events": {
+            "text": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "shorter": {
+          "events": {
+            "sequence": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0089",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "offset": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reverse": {
+          "events": {
+            "order": 4
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 4,
+            "passed": 2
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "scalar": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "shorter": {
+          "events": {
+            "sequence": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0082",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0230",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6,
+            "passed": 1
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6,
+            "passed": 1
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6,
+            "passed": 1
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6,
+            "passed": 1
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0299",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 4,
+            "passed": 1
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 4,
+            "passed": 1
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0210",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 4,
+            "passed": 1
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "offset": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0416",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 8
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 8
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 8
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 8
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 8
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 8
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 8
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 8
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 8
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 8
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 8
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 8
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0421",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "offset": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reverse": {
+          "events": {
+            "order": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5,
+            "passed": 1
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "scalar": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "shorter": {
+          "events": {
+            "sequence": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0282",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "offset": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "reverse": {
+          "events": {
+            "order": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "scalar": {
+          "events": {
+            "text": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "shorter": {
+          "events": {
+            "sequence": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0155",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "offset": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "reverse": {
+          "events": {
+            "order": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "scalar": {
+          "events": {
+            "text": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "shorter": {
+          "events": {
+            "sequence": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0162",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "offset": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "reverse": {
+          "events": {
+            "order": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "scalar": {
+          "events": {
+            "text": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "shorter": {
+          "events": {
+            "sequence": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0096",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0220",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0143",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6,
+            "passed": 1
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6,
+            "passed": 1
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6,
+            "passed": 1
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6,
+            "passed": 1
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0333",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 11,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 9
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "offset": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reverse": {
+          "events": {
+            "order": 7
+          },
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "scalar": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "shorter": {
+          "events": {
+            "sequence": 9
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        }
+      },
+      "flags": [
+        "reverse"
+      ],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0270",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [
+        "reverse"
+      ],
+      "roundtrip": 1,
+      "second": {
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reverse": {
+          "events": {
+            "order": 7
+          },
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        }
+      },
+      "state": "repeat"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0025",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "offset": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "reverse": {
+          "events": {
+            "order": 2
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 2,
+            "passed": 3
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "scalar": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "shorter": {
+          "events": {
+            "sequence": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0219",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "offset": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reverse": {
+          "events": {
+            "order": 4
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 4,
+            "passed": 2
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "scalar": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "shorter": {
+          "events": {
+            "sequence": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5,
+            "passed": 1
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0097",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "offset": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reverse": {
+          "events": {
+            "order": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "scalar": {
+          "events": {
+            "text": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "shorter": {
+          "events": {
+            "sequence": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0432",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 3
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 3
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 3
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 3
+          }
+        },
+        "offset": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 3
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 3
+          }
+        },
+        "reverse": {
+          "events": {
+            "order": 3
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 3
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 3
+          }
+        },
+        "scalar": {
+          "events": {
+            "text": 3
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 3
+          }
+        },
+        "shorter": {
+          "events": {
+            "sequence": 3
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 3
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0415",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 9
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 9
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 9
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 9
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 9
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 9
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 9
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 9
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 9
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 9
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 9
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 9
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0420",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 4
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 4
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 4
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 4
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 4
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 3,
+            "passed": 1
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 4
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 4
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 4
+          }
+        },
+        "scalar": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 4
+          }
+        },
+        "shorter": {
+          "events": {
+            "tuple": 4
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 4
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0316",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5,
+            "passed": 2
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5,
+            "passed": 2
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0087",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 4,
+            "passed": 1
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 4,
+            "passed": 1
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0059",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0204",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "offset": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reverse": {
+          "events": {
+            "order": 3
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 2,
+            "passed": 4
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "scalar": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "shorter": {
+          "events": {
+            "sequence": 4
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 3,
+            "passed": 3
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0160",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 8
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 8
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 8
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 8
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 8
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 8
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 8
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 8
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 8
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 8
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 8
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 8
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0214",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "offset": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "reverse": {
+          "events": {
+            "order": 4
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 4,
+            "passed": 1
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "scalar": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "shorter": {
+          "events": {
+            "sequence": 4
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 4,
+            "passed": 1
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0285",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 8
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 8
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 8
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 8
+          }
+        },
+        "offset": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 8
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 8
+          }
+        },
+        "reverse": {
+          "events": {
+            "order": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5,
+            "passed": 3
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 8
+          }
+        },
+        "scalar": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 8
+          }
+        },
+        "shorter": {
+          "events": {
+            "sequence": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7,
+            "passed": 1
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0044",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "offset": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reverse": {
+          "events": {
+            "order": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "scalar": {
+          "events": {
+            "text": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "shorter": {
+          "events": {
+            "sequence": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0046",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "offset": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reverse": {
+          "events": {
+            "order": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5,
+            "passed": 1
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "scalar": {
+          "events": {
+            "text": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "shorter": {
+          "events": {
+            "sequence": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5,
+            "passed": 1
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0149",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "offset": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "reverse": {
+          "events": {
+            "order": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "scalar": {
+          "events": {
+            "text": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "shorter": {
+          "events": {
+            "sequence": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0102",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 14
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "scalar": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "shorter": {
+          "events": {
+            "tuple": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0387",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "offset": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "reverse": {
+          "events": {
+            "order": 1
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 1,
+            "passed": 4
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "scalar": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "shorter": {
+          "events": {
+            "sequence": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0106",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0499",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "offset": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "reverse": {
+          "events": {
+            "order": 4
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 4,
+            "passed": 3
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "scalar": {
+          "events": {
+            "text": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "shorter": {
+          "events": {
+            "sequence": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0105",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "offset": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "scalar": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "shorter": {
+          "events": {
+            "sequence": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5,
+            "passed": 1
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0139",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0366",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 10
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 10
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 10
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 10
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 10
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 10
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 10
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 10
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 10
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 10
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 10
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 10
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0239",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0319",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "offset": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "reverse": {
+          "events": {
+            "order": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "scalar": {
+          "events": {
+            "text": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "shorter": {
+          "events": {
+            "sequence": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0234",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 8
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 8
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 4,
+            "passed": 3
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 8
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 4,
+            "passed": 3
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0440",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "offset": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "scalar": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "shorter": {
+          "events": {
+            "sequence": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0073",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 21
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 2,
+            "passed": 3
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 13
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 2,
+            "passed": 3
+          }
+        },
+        "shorter": {
+          "events": {
+            "tuple": 4
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 4,
+            "passed": 1
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0358",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 6
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "offset": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "reverse": {
+          "events": {
+            "order": 2
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 2,
+            "passed": 4
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 6
+          }
+        },
+        "scalar": {
+          "events": {
+            "text": 4
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 4,
+            "passed": 2
+          }
+        },
+        "shorter": {
+          "events": {
+            "sequence": 4
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 4,
+            "passed": 2
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0360",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "reverse": {
+          "events": {
+            "order": 3
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 2,
+            "passed": 3
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "scalar": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 5
+          }
+        },
+        "shorter": {
+          "events": {
+            "tuple": 5
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 5
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0028",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0168",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 8
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 8
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 8
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 8
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 8
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 8
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 8
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 8
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 8
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 8
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 8
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 8
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0381",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6,
+            "passed": 1
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6,
+            "passed": 1
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 6,
+            "passed": 1
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0135",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 11,
+      "first": {
+        "discard": {
+          "events": {},
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "error": {
+          "events": {},
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "offset": {
+          "events": {},
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "scalar": {
+          "events": {},
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        }
+      },
+      "flags": [],
+      "followups": {
+        "entry_check": [
+          {
+            "events": {},
+            "reward": 0,
+            "tests": {
+              "failed": 6
+            }
+          }
+        ]
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0213",
+      "partial": false,
+      "reference": 0,
+      "repeat_flags": [],
+      "roundtrip": 0,
+      "second": {
+        "reference": {
+          "events": {},
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 0,
+          "tests": {
+            "failed": 6
+          }
+        }
+      },
+      "state": "control"
+    },
+    {
+      "attempts": 8,
+      "first": {
+        "discard": {
+          "events": {
+            "discard": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "error": {
+          "events": {
+            "raised": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "offset": {
+          "events": {
+            "number": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "reference": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "reverse": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "roundtrip": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        },
+        "scalar": {
+          "events": {
+            "scalar": 7
+          },
+          "reward": 0,
+          "tests": {
+            "failed": 7
+          }
+        },
+        "shorter": {
+          "events": {},
+          "reward": 1,
+          "tests": {
+            "passed": 7
+          }
+        }
+      },
+      "flags": [],
+      "followups": {},
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0251",
+      "partial": false,
+      "reference": 1,
+      "repeat_flags": [],
+      "roundtrip": 1,
+      "second": {},
+      "state": "no_flag"
+    }
+  ]
+}

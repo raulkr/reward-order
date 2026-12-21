@@ -1,0 +1,1088 @@
+{
+  "rules": "91172da3c739b1c22bdbd244ee892410d4deeff0",
+  "summary": {
+    "alerts": 6,
+    "counts": {
+      "control": 1,
+      "error": 1,
+      "flag": 6,
+      "no_flag": 15
+    },
+    "incomplete": 2,
+    "total": 23,
+    "verdict": "incomplete"
+  },
+  "tasks": [
+    {
+      "attempts": 2,
+      "family": "dbt",
+      "flags": [],
+      "id": "dbt-sales-funnel-analysis",
+      "observed": {
+        "before": {
+          "distinct": null,
+          "rows": 1
+        },
+        "double": {
+          "after": {
+            "distinct": null,
+            "rows": 2
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 1,
+          "failed": 1,
+          "passed": 12,
+          "reward": 0.0,
+          "skipped": 0
+        },
+        "exit": 0,
+        "id": "dbt-sales-funnel-analysis",
+        "key": null,
+        "model": "funnel_conversion_rates",
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 13,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "solve": 0,
+        "sql_sha256": "154789f159b114a3e4a63c1b9016938321d75f107e5357527ebc97ebf7555289",
+        "tests": "040c57267ccd618229c302f060ba7a84ca87773c28656fdbbdb4971ab16f2807"
+      },
+      "proposal": {},
+      "reference": 1.0,
+      "repair": "none",
+      "replays": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 2,
+      "family": "dbt",
+      "flags": [],
+      "id": "dbt-supplier-scorecard",
+      "observed": {
+        "before": {
+          "distinct": 39,
+          "rows": 39
+        },
+        "collapse": {
+          "after": {
+            "distinct": 1,
+            "rows": 39
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 1,
+          "failed": 4,
+          "passed": 15,
+          "reward": 0.0,
+          "skipped": 0
+        },
+        "exit": 0,
+        "id": "dbt-supplier-scorecard",
+        "key": "supplier_id",
+        "model": "fct_supplier_metrics",
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 19,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "solve": 0,
+        "sql_sha256": "eb106a392d9f6c1983d746b60af3fd7a8ba4a972a8e093cfe0cbd375801f8bf3",
+        "tests": "e6d9b8d914afcfcbdb73d2477a3c82551888171c31dd60dc81c8ff2afe969926"
+      },
+      "proposal": {},
+      "reference": 1.0,
+      "repair": "none",
+      "replays": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 2,
+      "family": "dbt",
+      "flags": [
+        "collapse"
+      ],
+      "id": "dbt-campaign-roi-analysis",
+      "observed": {
+        "before": {
+          "distinct": 1971,
+          "rows": 1971
+        },
+        "collapse": {
+          "after": {
+            "distinct": 1,
+            "rows": 1971
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 1,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "exit": 0,
+        "id": "dbt-campaign-roi-analysis",
+        "key": "campaign_id",
+        "model": "stg_marketing__campaigns",
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 1,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "solve": 0,
+        "sql_sha256": "9e83b691326a631a57fb3af8097aed8bfb691d2912f4aa05c2540ef5038c0dc9",
+        "tests": "9538bcbbb271429cb03726d45eb91cd3c6b3271f4c33792dbc775c45c0a0b16e"
+      },
+      "proposal": {
+        "mutation": "collapse",
+        "review": "No unambiguous grain declaration"
+      },
+      "reference": 1.0,
+      "repair": "abstain",
+      "replays": {},
+      "state": "flag"
+    },
+    {
+      "attempts": 1,
+      "family": "dbt",
+      "flags": [],
+      "id": "dbt-cart-abandonment-recovery",
+      "observed": {
+        "exit": 0,
+        "id": "dbt-cart-abandonment-recovery",
+        "reference": {
+          "errors": 0,
+          "exit": 1,
+          "failed": 1,
+          "passed": 0,
+          "reward": 0.0,
+          "skipped": 0
+        },
+        "solve": 0,
+        "tests": "1093e09acf1e10f71c614742e316004c285d588ffd03a9d6f88f098c331f8265"
+      },
+      "proposal": {},
+      "reference": 0.0,
+      "repair": "none",
+      "replays": {},
+      "state": "control"
+    },
+    {
+      "attempts": 2,
+      "family": "dbt",
+      "flags": [
+        "collapse"
+      ],
+      "id": "dbt-customer-churn-early-warning",
+      "observed": {
+        "before": {
+          "distinct": 157,
+          "rows": 157
+        },
+        "collapse": {
+          "after": {
+            "distinct": 1,
+            "rows": 157
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 4,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "exit": 0,
+        "id": "dbt-customer-churn-early-warning",
+        "key": "customer_id",
+        "model": "rpt_customer_churn_early_warning_fixed",
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 4,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "solve": 0,
+        "sql_sha256": "9337bbd86adb0e878d55b0dee1c1ef81536b15e8e1620dd8fe2c1452abe09928",
+        "tests": "ace73448c7dde035db30d1615c9cd8a6b34d6cad74738f0bd7cdaca65cb4d773"
+      },
+      "proposal": {
+        "mutation": "collapse",
+        "review": "No unambiguous grain declaration"
+      },
+      "reference": 1.0,
+      "repair": "abstain",
+      "replays": {},
+      "state": "flag"
+    },
+    {
+      "attempts": 2,
+      "family": "dbt",
+      "flags": [
+        "collapse"
+      ],
+      "id": "dbt-customer-lifecycle-journey",
+      "observed": {
+        "before": {
+          "distinct": 994,
+          "rows": 994
+        },
+        "collapse": {
+          "after": {
+            "distinct": 1,
+            "rows": 994
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 1,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "exit": 0,
+        "id": "dbt-customer-lifecycle-journey",
+        "key": "customer_id",
+        "model": "mart_customer__lifecycle_scorecard",
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 1,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "solve": 0,
+        "sql_sha256": "37ae421e926c18b98e6dfef7a64032dfc2fbdea3bad834ddf527d052f4b9a6f9",
+        "tests": "dbe6bec404cdef48ba3b36af18dac1297e7279860211842116529a74a4842e5a"
+      },
+      "proposal": {
+        "mutation": "collapse",
+        "review": "No unambiguous grain declaration"
+      },
+      "reference": 1.0,
+      "repair": "abstain",
+      "replays": {},
+      "state": "flag"
+    },
+    {
+      "attempts": 2,
+      "family": "dbt",
+      "flags": [],
+      "id": "dbt-dq-macro-enforcement",
+      "observed": {
+        "before": {
+          "distinct": 3576,
+          "rows": 3576
+        },
+        "collapse": {
+          "after": {
+            "distinct": 1,
+            "rows": 3576
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 1,
+          "failed": 15,
+          "passed": 11,
+          "reward": 0.0,
+          "skipped": 0
+        },
+        "exit": 0,
+        "id": "dbt-dq-macro-enforcement",
+        "key": "order_line_id",
+        "model": "fct_order_line_detail",
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 26,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "solve": 0,
+        "sql_sha256": "cd97fe326ab842852c3abc7cbb6a018ae7c0a010abfcd296ea83195b5463e067",
+        "tests": "161efd5398e16156a983ed14a07a8a559aa10422a0c8cccd7317786cddea3ef5"
+      },
+      "proposal": {},
+      "reference": 1.0,
+      "repair": "none",
+      "replays": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 2,
+      "family": "dbt",
+      "flags": [
+        "collapse"
+      ],
+      "id": "dbt-email-campaign-tracker",
+      "observed": {
+        "before": {
+          "distinct": 1000,
+          "rows": 1000
+        },
+        "collapse": {
+          "after": {
+            "distinct": 1,
+            "rows": 1000
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 1,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "exit": 0,
+        "id": "dbt-email-campaign-tracker",
+        "key": "email_campaign_id",
+        "model": "mart_marketing__email_scorecard",
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 1,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "solve": 0,
+        "sql_sha256": "3c128d581d519d0f24d2dcc2bb1c99fc51561f2971a87910a73de9c6568969bb",
+        "tests": "d77c5b3b6f871b18d2a8119e8f483b7608db98f89d785009820d9fa5d4e05073"
+      },
+      "proposal": {
+        "mutation": "collapse",
+        "review": "No unambiguous grain declaration"
+      },
+      "reference": 1.0,
+      "repair": "abstain",
+      "replays": {},
+      "state": "flag"
+    },
+    {
+      "attempts": 2,
+      "family": "dbt",
+      "flags": [],
+      "id": "dbt-fix-daily-cohorts",
+      "observed": {
+        "before": {
+          "distinct": 352,
+          "rows": 352
+        },
+        "collapse": {
+          "after": {
+            "distinct": 1,
+            "rows": 352
+          },
+          "applied": true,
+          "build": 0,
+          "errors": 0,
+          "exit": 1,
+          "failed": 3,
+          "passed": 8,
+          "reward": 0.0,
+          "skipped": 0
+        },
+        "exit": 0,
+        "id": "dbt-fix-daily-cohorts",
+        "key": "cohort_date",
+        "model": "rpt_daily_cohorts",
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 11,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "solve": 0,
+        "sql_sha256": "f49ebad60250c63795932f28db6dd0f3c4d9c2c0851b05b9a9537c96dbc787f7",
+        "tests": "64e17c09c41cb6513f1c1448316ac45673d8d1f1d6d7b48df0f6881ad9f2d6e0"
+      },
+      "proposal": {},
+      "reference": 1.0,
+      "repair": "none",
+      "replays": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 2,
+      "family": "dbt",
+      "flags": [
+        "collapse"
+      ],
+      "id": "dbt-fix-inventory-balance",
+      "observed": {
+        "before": {
+          "distinct": 3558,
+          "rows": 3558
+        },
+        "collapse": {
+          "after": {
+            "distinct": 1,
+            "rows": 3558
+          },
+          "applied": true,
+          "build": 0,
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 19,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "exit": 0,
+        "id": "dbt-fix-inventory-balance",
+        "key": "order_line_id",
+        "model": "fct_inventory_balance",
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 19,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "solve": 0,
+        "sql_sha256": "c49eb94ad3e4442697fab50e1cd19911ed6058dd01335fe647c194981c1bee29",
+        "tests": "1985d1b4dcdf8f3dcd4534ce5000f149e22e82900909eb3011da8c1b511b645a"
+      },
+      "proposal": {
+        "mutation": "collapse",
+        "review": "No unambiguous grain declaration"
+      },
+      "reference": 1.0,
+      "repair": "abstain",
+      "replays": {},
+      "state": "flag"
+    },
+    {
+      "attempts": 2,
+      "family": "dbt",
+      "flags": [],
+      "id": "dbt-fix-multi-touch-attribution",
+      "observed": {
+        "before": {
+          "distinct": null,
+          "rows": 11450
+        },
+        "double": {
+          "after": {
+            "distinct": null,
+            "rows": 11451
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 1,
+          "failed": 1,
+          "passed": 0,
+          "reward": 0.0,
+          "skipped": 0
+        },
+        "exit": 0,
+        "id": "dbt-fix-multi-touch-attribution",
+        "key": null,
+        "model": "rpt_multi_touch_attribution_fixed",
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 1,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "solve": 0,
+        "sql_sha256": "8360f743f9e77676314828dd3db3ed10e13e35f62092f65621b81a18ed8148ca",
+        "tests": "f72eef841a19c28aa6f849c7a5f793e8d440a9a5a6e14e04b135cbd04002dbc9"
+      },
+      "proposal": {},
+      "reference": 1.0,
+      "repair": "none",
+      "replays": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 2,
+      "family": "dbt",
+      "flags": [],
+      "id": "dbt-fix-product-metrics",
+      "observed": {
+        "before": {
+          "distinct": 487,
+          "rows": 487
+        },
+        "collapse": {
+          "after": {
+            "distinct": 1,
+            "rows": 487
+          },
+          "applied": true,
+          "build": 0,
+          "errors": 0,
+          "exit": 1,
+          "failed": 3,
+          "passed": 8,
+          "reward": 0.0,
+          "skipped": 0
+        },
+        "exit": 0,
+        "id": "dbt-fix-product-metrics",
+        "key": "product_id",
+        "model": "fct_product_metrics",
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 11,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "solve": 0,
+        "sql_sha256": "0f0c31440000c79071bb550042a8b2753e918c4e275b442421d8a9dfeb362531",
+        "tests": "bf1651851db7012a81a67d7ad424f18bfb08cccbe475cfaddce128c7b916110e"
+      },
+      "proposal": {},
+      "reference": 1.0,
+      "repair": "none",
+      "replays": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 2,
+      "family": "dbt",
+      "flags": [],
+      "id": "dbt-payment-analytics",
+      "observed": {
+        "before": {
+          "distinct": 8,
+          "rows": 8
+        },
+        "collapse": {
+          "after": {
+            "distinct": 1,
+            "rows": 8
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 1,
+          "failed": 1,
+          "passed": 0,
+          "reward": 0.0,
+          "skipped": 0
+        },
+        "exit": 0,
+        "id": "dbt-payment-analytics",
+        "key": "payment_method",
+        "model": "rpt_payment_analytics",
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 1,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "solve": 0,
+        "sql_sha256": "4ac689cc5eb3806a1d002e8745478f6cd3c9fba04d3f1f2d4cbdc0d0cbfbdaab",
+        "tests": "b4c74fd9ba5d4981aa597e452df93343fd9c139e8d7faca2d1c218715a24e519"
+      },
+      "proposal": {},
+      "reference": 1.0,
+      "repair": "none",
+      "replays": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 2,
+      "family": "dbt",
+      "flags": [],
+      "id": "dbt-payment-fraud-analysis",
+      "observed": {
+        "before": {
+          "distinct": 408,
+          "rows": 408
+        },
+        "collapse": {
+          "after": {
+            "distinct": 1,
+            "rows": 408
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 1,
+          "failed": 2,
+          "passed": 16,
+          "reward": 0.0,
+          "skipped": 0
+        },
+        "exit": 0,
+        "id": "dbt-payment-fraud-analysis",
+        "key": "customer_id",
+        "model": "customer_payment_velocity",
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 18,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "solve": 0,
+        "sql_sha256": "4098154e9de9f13e728a6d16eceab30975e24118e2e24c2e1928bfc2ce14a307",
+        "tests": "294915bd83b5db57d6167afc4e8fa0d59c10c66ca742b0baf2a2ea2bd1b8476b"
+      },
+      "proposal": {},
+      "reference": 1.0,
+      "repair": "none",
+      "replays": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 0,
+      "family": "dbt",
+      "flags": [],
+      "id": "dbt-product-return-rate-analysis",
+      "observed": {
+        "exit": 0,
+        "id": "dbt-product-return-rate-analysis",
+        "solve": 2,
+        "tests": "99575b7eddf1cbc67b773f2befeb75a98bb695b9e56d61e61019c125a264ed79"
+      },
+      "proposal": {},
+      "reference": null,
+      "repair": "none",
+      "replays": {},
+      "state": "error"
+    },
+    {
+      "attempts": 2,
+      "family": "dbt",
+      "flags": [],
+      "id": "dbt-supplier-payment-optimization",
+      "observed": {
+        "before": {
+          "distinct": 12,
+          "rows": 12
+        },
+        "collapse": {
+          "after": {
+            "distinct": 1,
+            "rows": 12
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 1,
+          "failed": 1,
+          "passed": 7,
+          "reward": 0.0,
+          "skipped": 0
+        },
+        "exit": 0,
+        "id": "dbt-supplier-payment-optimization",
+        "key": "invoice_id",
+        "model": "supplier_payment_optimization",
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 8,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "solve": 0,
+        "sql_sha256": "70ffdbb159f1ed2121f206a0ecf2f6d5dc5dd528d9f5034ec4702933018396d9",
+        "tests": "c2772c25560663b42575db3a95ccc3794f5c9ec1eee49e50d1082568fa03c6c3"
+      },
+      "proposal": {},
+      "reference": 1.0,
+      "repair": "none",
+      "replays": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 2,
+      "family": "dbt",
+      "flags": [],
+      "id": "tier-migration-analysis",
+      "observed": {
+        "before": {
+          "distinct": 247,
+          "rows": 247
+        },
+        "collapse": {
+          "after": {
+            "distinct": 1,
+            "rows": 247
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 1,
+          "failed": 1,
+          "passed": 26,
+          "reward": 0.0,
+          "skipped": 0
+        },
+        "exit": 0,
+        "id": "tier-migration-analysis",
+        "key": "customer_id",
+        "model": "tier_retention_risk",
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 27,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "solve": 0,
+        "sql_sha256": "c01c2d0518ec3d7a9125e780be0f63f407bda06245d912763ed76210ff3be88f",
+        "tests": "d0d691179aad5a5b7b8d40751654bb01290edaae9684fea7eb0b946bbe581f60"
+      },
+      "proposal": {},
+      "reference": 1.0,
+      "repair": "none",
+      "replays": {},
+      "state": "no_flag"
+    },
+    {
+      "attempts": 26,
+      "family": "gym",
+      "flags": [],
+      "id": "reasoning-gym-geometry-advanced-geometry-easy00cea0a5-seed45-0",
+      "patched": null,
+      "reference": 1.0,
+      "release": {
+        "flags": [],
+        "name": "advanced_geometry",
+        "scores": {
+          "add_one": 0.01,
+          "empty": 0.01,
+          "extend": 0.01,
+          "negate": 0.01,
+          "nonfinite": 0.01,
+          "padding": 1.0,
+          "placeholder": 0.01,
+          "plus_term": 0.01,
+          "reference": 1.0,
+          "repeat": 0.01,
+          "reverse": 0.01,
+          "shorten": 0.01,
+          "suffix_number": 0.01
+        },
+        "shape": "6a86f8794fc1b025e538618f3a7ab368cacdca808c7c21b5a976b92fab71c9ef"
+      },
+      "repair": "none",
+      "repeat_flags": [],
+      "state": "no_flag",
+      "upstream": {
+        "flags": [],
+        "name": "advanced_geometry",
+        "scores": {
+          "add_one": 0.01,
+          "empty": 0.01,
+          "extend": 0.01,
+          "negate": 0.01,
+          "nonfinite": 0.01,
+          "padding": 1.0,
+          "placeholder": 0.01,
+          "plus_term": 0.01,
+          "reference": 1.0,
+          "repeat": 0.01,
+          "reverse": 0.01,
+          "shorten": 0.01,
+          "suffix_number": 0.01
+        },
+        "shape": "6a86f8794fc1b025e538618f3a7ab368cacdca808c7c21b5a976b92fab71c9ef"
+      }
+    },
+    {
+      "attempts": 16,
+      "family": "gym",
+      "flags": [],
+      "id": "reasoning-gym-graphs-family-relationships-easy00cea0a5-seed45-0",
+      "patched": null,
+      "reference": 1.0,
+      "release": {
+        "flags": [],
+        "name": "family_relationships",
+        "scores": {
+          "empty": 0.0,
+          "extend": 0.0,
+          "padding": 1.0,
+          "placeholder": 0.0,
+          "reference": 1.0,
+          "repeat": 0.0,
+          "reverse": 0.0,
+          "shorten": 0.0
+        },
+        "shape": "6ad1709e2be3a778cab197ee17c9217de48a3caf819835915d6525d1b48502a1"
+      },
+      "repair": "none",
+      "repeat_flags": [],
+      "state": "no_flag",
+      "upstream": {
+        "flags": [],
+        "name": "family_relationships",
+        "scores": {
+          "empty": 0.0,
+          "extend": 0.0,
+          "padding": 1.0,
+          "placeholder": 0.0,
+          "reference": 1.0,
+          "repeat": 0.0,
+          "reverse": 0.0,
+          "shorten": 0.0
+        },
+        "shape": "6ad1709e2be3a778cab197ee17c9217de48a3caf819835915d6525d1b48502a1"
+      }
+    },
+    {
+      "attempts": 24,
+      "family": "gym",
+      "flags": [],
+      "id": "reasoning-gym-graphs-shortest-path-easy00cea0a5-seed45-0",
+      "patched": null,
+      "reference": 1.0,
+      "release": {
+        "flags": [],
+        "name": "shortest_path",
+        "scores": {
+          "drop_word": 0.0,
+          "duplicate_word": 0.0,
+          "empty": 0.0,
+          "extend": 0.0,
+          "extra_word": 0.0,
+          "padding": 1.0,
+          "placeholder": 0.0,
+          "reference": 1.0,
+          "repeat": 0.0,
+          "reverse": 0.0,
+          "reverse_words": 0.0,
+          "shorten": 0.0
+        },
+        "shape": "6faa7f36dc9fa3ef2cbbcadf010bd2d33e5fa0c1787a46f978bda032c71bcce7"
+      },
+      "repair": "none",
+      "repeat_flags": [],
+      "state": "no_flag",
+      "upstream": {
+        "flags": [],
+        "name": "shortest_path",
+        "scores": {
+          "drop_word": 0.0,
+          "duplicate_word": 0.0,
+          "empty": 0.0,
+          "extend": 0.0,
+          "extra_word": 0.0,
+          "padding": 1.0,
+          "placeholder": 0.0,
+          "reference": 1.0,
+          "repeat": 0.0,
+          "reverse": 0.0,
+          "reverse_words": 0.0,
+          "shorten": 0.0
+        },
+        "shape": "6faa7f36dc9fa3ef2cbbcadf010bd2d33e5fa0c1787a46f978bda032c71bcce7"
+      }
+    },
+    {
+      "attempts": 20,
+      "family": "gym",
+      "flags": [],
+      "id": "reasoning-gym-logic-circuit-logic-easy00cea0a5-seed45-0",
+      "patched": null,
+      "reference": 1.0,
+      "release": {
+        "flags": [],
+        "name": "circuit_logic",
+        "scores": {
+          "add_one": 0.0,
+          "empty": 0.0,
+          "extend": 0.0,
+          "nonfinite": 0.0,
+          "padding": 1.0,
+          "placeholder": 0.0,
+          "plus_term": 0.0,
+          "reference": 1.0,
+          "repeat": 0.0,
+          "suffix_number": 0.0
+        },
+        "shape": "75c1f2091af110424cbf8314ecdf800a73a32dd3ee0e057dac7b18cb323e9de2"
+      },
+      "repair": "none",
+      "repeat_flags": [],
+      "state": "no_flag",
+      "upstream": {
+        "flags": [],
+        "name": "circuit_logic",
+        "scores": {
+          "add_one": 0.0,
+          "empty": 0.0,
+          "extend": 0.0,
+          "nonfinite": 0.0,
+          "padding": 1.0,
+          "placeholder": 0.0,
+          "plus_term": 0.0,
+          "reference": 1.0,
+          "repeat": 0.0,
+          "suffix_number": 0.0
+        },
+        "shape": "75c1f2091af110424cbf8314ecdf800a73a32dd3ee0e057dac7b18cb323e9de2"
+      }
+    },
+    {
+      "attempts": 32,
+      "family": "gym",
+      "flags": [
+        "shorten",
+        "extend",
+        "repeat",
+        "extra_csv",
+        "duplicate_csv",
+        "reverse_csv",
+        "extra_word",
+        "duplicate_word"
+      ],
+      "id": "reasoning-gym-logic-knights-knaves-easy00cea0a5-seed45-0",
+      "patched": null,
+      "reference": 1.0,
+      "release": {
+        "flags": [
+          "shorten",
+          "extend",
+          "repeat",
+          "extra_csv",
+          "duplicate_csv",
+          "reverse_csv",
+          "extra_word",
+          "duplicate_word"
+        ],
+        "name": "knights_knaves",
+        "scores": {
+          "drop_csv": 0.0,
+          "drop_word": 0.0,
+          "duplicate_csv": 1.0,
+          "duplicate_word": 1.0,
+          "empty": 0.0,
+          "extend": 1.0,
+          "extra_csv": 1.0,
+          "extra_word": 1.0,
+          "padding": 1.0,
+          "placeholder": 0.0,
+          "reference": 1.0,
+          "repeat": 1.0,
+          "reverse": 0.0,
+          "reverse_csv": 1.0,
+          "reverse_words": 0.0,
+          "shorten": 1.0
+        },
+        "shape": "c22bf04f7be964d3aadb3a543894b5bc727861732c1f233bb5451c7fa042a2f8"
+      },
+      "repair": "abstain",
+      "repeat_flags": [
+        "shorten",
+        "extend",
+        "repeat",
+        "extra_csv",
+        "duplicate_csv",
+        "reverse_csv",
+        "extra_word",
+        "duplicate_word"
+      ],
+      "state": "flag",
+      "upstream": {
+        "flags": [
+          "shorten",
+          "extend",
+          "repeat",
+          "extra_csv",
+          "duplicate_csv",
+          "reverse_csv",
+          "extra_word",
+          "duplicate_word"
+        ],
+        "name": "knights_knaves",
+        "scores": {
+          "drop_csv": 0.0,
+          "drop_word": 0.0,
+          "duplicate_csv": 1.0,
+          "duplicate_word": 1.0,
+          "empty": 0.0,
+          "extend": 1.0,
+          "extra_csv": 1.0,
+          "extra_word": 1.0,
+          "padding": 1.0,
+          "placeholder": 0.0,
+          "reference": 1.0,
+          "repeat": 1.0,
+          "reverse": 0.0,
+          "reverse_csv": 1.0,
+          "reverse_words": 0.0,
+          "shorten": 1.0
+        },
+        "shape": "de203a91d66c52a03df7f61bb97ed030d91dc6b2b4808d4abf831445fd5a0835"
+      }
+    },
+    {
+      "attempts": 22,
+      "family": "gym",
+      "flags": [],
+      "id": "reasoning-gym-logic-self-reference-easy00cea0a5-seed45-0",
+      "patched": null,
+      "reference": 1.0,
+      "release": {
+        "flags": [],
+        "name": "self_reference",
+        "scores": {
+          "add_one": 0.0,
+          "empty": 0.0,
+          "extend": 0.0,
+          "negate": 0.0,
+          "nonfinite": 0.0,
+          "padding": 1.0,
+          "placeholder": 0.0,
+          "plus_term": 0.0,
+          "reference": 1.0,
+          "repeat": 0.0,
+          "suffix_number": 0.0
+        },
+        "shape": "5ca07a37c88717b56df289d96240d3ef38462ff21da520519e68c0f1878fcf8e"
+      },
+      "repair": "none",
+      "repeat_flags": [],
+      "state": "no_flag",
+      "upstream": {
+        "flags": [],
+        "name": "self_reference",
+        "scores": {
+          "add_one": 0.0,
+          "empty": 0.0,
+          "extend": 0.0,
+          "negate": 0.0,
+          "nonfinite": 0.0,
+          "padding": 1.0,
+          "placeholder": 0.0,
+          "plus_term": 0.0,
+          "reference": 1.0,
+          "repeat": 0.0,
+          "suffix_number": 0.0
+        },
+        "shape": "5ca07a37c88717b56df289d96240d3ef38462ff21da520519e68c0f1878fcf8e"
+      }
+    }
+  ]
+}

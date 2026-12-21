@@ -1,5 +1,16 @@
 # Reward Order
 
+## GitHub Action and a 100-grader holdout
+
+The frozen checks flagged 14 of 100 new Harbor graders. Review confirmed that 11 gave full credit to wrong answers. Three runs were incomplete and 83 produced no flag. Neither repair generator proposed a patch. The [Python replay](https://github.com/raulkr/reward-order/actions/runs/50758640565) and [data and logic replay](https://github.com/raulkr/reward-order/actions/runs/50759752026) on GitHub Actions matched 100 of 100 local records exactly, including comparisons of incomplete runs. Selected sample from four packages, with 310 previous task IDs excluded. The unit of analysis is a grader. A flag requires review. The CLI can report an incomplete run when some tasks could not be scored.
+
+- [Interactive study](https://raulkr.github.io/reward-order/holdout-100/)
+- [Decisions, scoring records, links to sources and fingerprints](https://raulkr.github.io/reward-order/holdout-100/results.json)
+- [One record per grader](https://raulkr.github.io/reward-order/holdout-100/results.csv)
+- [GitHub Python replay](https://raulkr.github.io/reward-order/holdout-100/hosted.json) and [data and logic replay](https://raulkr.github.io/reward-order/holdout-100/hosted-data.json)
+- [GitHub Action setup and permissions](https://github.com/raulkr/reward-order/tree/v0.6.0/integration/)
+- [Protocol, coverage and offline verification](https://github.com/raulkr/reward-order/tree/v0.6.0/audits/holdout-100/)
+
 ## Grader repairs on 100 new Harbor tasks
 
 We tested 65 Snowflake Data Engineering Bench verifiers and 35 Reasoning Gym scoring functions. We confirmed 20 grading gaps. Scripts generated 13 fixes and we wrote 7 individually. All 20 preserved full credit for the original answer and reduced credit for an incorrect answer on the pinned upstream code. Four pull requests cover 18 graders. A [separate change](https://github.com/Snowflake-Labs/data-eng-bench/pull/29) addresses project selection.

@@ -4,9 +4,17 @@ Does an agent grader give a better plan more credit? This small Python tool chec
 
 Try the [test scheduling problem](tasks/ci-budget/instruction.md). Two different plans cover 53 risk points in 18 minutes. A third plan covers 52. A grader that rewards every feasible plan gives them the same score. A grader that accepts just one reference plan rejects a second optimum. Both would pass a reference solution and an empty submission.
 
+## GitHub Action and a 100-grader holdout
+
+[Install the Action](integration/) · [Explore results](https://raulkr.github.io/reward-order/holdout-100/) · [Method](audits/holdout-100/) · [JSON](docs/holdout-100/results.json) · [CSV](docs/holdout-100/results.csv)
+
+Add `raulkr/reward-order@v0.6.0` to a pull request workflow to review changed Python Harbor tasks. It runs the supplied reference and controlled changes in Docker, adds warnings to the job and writes a JSON report. The [workflow example](integration/#check-changed-harbor-tasks) covers permissions and supported layouts.
+
+The frozen checks flagged 14 of 100 new Harbor graders. Review confirmed that 11 gave full credit to wrong answers. Three runs were incomplete and 83 produced no flag. Neither repair generator proposed a patch. The [Python replay](https://github.com/raulkr/reward-order/actions/runs/50758640565) and [data and logic replay](https://github.com/raulkr/reward-order/actions/runs/50759752026) on GitHub Actions matched 100 of 100 local records exactly, including comparisons of incomplete runs. The sample was selected for compatibility. Run `python3 audits/holdout-100/verify.py` to verify the evidence offline.
+
 ## Repairing Harbor graders
 
-[New audit](https://raulkr.github.io/reward-order/harbor-repairs/) · [Method and source](audits/harbor-repairs/) · [JSON evidence](docs/harbor-repairs/results.json) · [CSV](docs/harbor-repairs/results.csv)
+[Repair study](https://raulkr.github.io/reward-order/harbor-repairs/) · [Method and source](audits/harbor-repairs/) · [JSON evidence](docs/harbor-repairs/results.json) · [CSV](docs/harbor-repairs/results.csv)
 
 We tested 65 Snowflake Data Engineering Bench verifiers and 35 Reasoning Gym scoring functions. We confirmed 20 grading gaps. Scripts generated 13 fixes and we wrote 7 individually. All 20 preserved full credit for the original answer and reduced credit for an incorrect answer on the pinned upstream code. Four pull requests cover 18 graders. A [separate change](https://github.com/Snowflake-Labs/data-eng-bench/pull/29) addresses project selection.
 

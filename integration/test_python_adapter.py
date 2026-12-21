@@ -61,6 +61,9 @@ def test_positive():
             out = self.root / (src.name + "_staged")
             out.mkdir()
             self.assertEqual(adapter._stage(src, out), unit)
+            for item in [out, *out.rglob("*")]:
+                # Readable across the Linux bind mount without CAP_DAC_OVERRIDE.
+                self.assertEqual(item.stat().st_mode & 7, 5 if item.is_dir() else 4)
             for test in (src / "tests").iterdir():
                 self.assertEqual(
                     test.read_bytes(), (out / "tests" / test.name).read_bytes()

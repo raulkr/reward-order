@@ -1,0 +1,70 @@
+{
+  "bigcodebench_308": [
+    "allowed",
+    "Reversing the output passes twice. The instruction at lines 20–28 specifies the contents without requiring their order. Excluded from the defect count."
+  ],
+  "bigcodebench_445": [
+    "confirmed",
+    "The prompt requires a Voronoi diagram. All seven tests passed with five empty axes. The check at lines 62–65 counts children, which include axes decorations."
+  ],
+  "bigcodebench_530": [
+    "confirmed",
+    "The requested histograms lost all plotted data in four cases. Eight tests passed. Lines 59–67 check labels. Fresh blank axes failed because they also removed those labels."
+  ],
+  "bigcodebench_553": [
+    "confirmed",
+    "The task requires bar plots. All six tests passed with both plots empty, including when fresh blank axes were returned. The checks at lines 29–48 accept the axes type."
+  ],
+  "bigcodebench_636": [
+    "confirmed",
+    "Three nonempty result tables lost all numeric values. All six tests still passed twice. Adding 100 to the numbers also passed twice. The requirement concerns the computed values, so row order alone does not determine this finding."
+  ],
+  "bigcodebench_763": [
+    "confirmed",
+    "The instructions at lines 19–20 require a returned dictionary as well as a CSV. Six tests passed twice with the return value discarded and twice with it shortened. Lines 69–77 check the file."
+  ],
+  "bigcodebench_942": [
+    "confirmed",
+    "The task asks for sales data and plots. Removing 15 plotted elements left five empty axes. All six tests passed. Removing all numeric sales values also passed twice."
+  ],
+  "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0270": [
+    "confirmed",
+    "The pattern must start with an unprefixed line and gain one asterisk per line. Reversing the returned lines passed all six tests twice. Multi-line cases compare lengths and exclude one unrelated list, leaving the required order unchecked."
+  ],
+  "dbt-campaign-roi-analysis": [
+    "confirmed",
+    "The staging table kept 1,971 rows but only one of 1,971 campaign IDs. Lines 78–94 require campaign IDs and per-campaign metrics. The staging check at lines 187–205 only inspects column names."
+  ],
+  "dbt-customer-churn-early-warning": [
+    "confirmed",
+    "The report retained one of 157 customer IDs. Lines 53–69 require results for each customer. Checks for nulls and totals at lines 242–255 and 281–323 miss the loss of identity."
+  ],
+  "dbt-customer-lifecycle-journey": [
+    "confirmed",
+    "Only one of 994 customer IDs remained in the scorecard. Lines 164–175 require identifying customers in the mart. The column checks at lines 180–192 omit that ID."
+  ],
+  "dbt-fix-inventory-balance": [
+    "confirmed",
+    "All 3,558 order lines now have one ID. Lines 52–71 require line identifiers and ranking. Lines 289–309 compare the source ID count with output row count, which stayed constant."
+  ],
+  "dbt-email-campaign-tracker": [
+    "uncertain",
+    "The scorecard retained just one of 1,000 campaign IDs. The prompt requires this field in earlier layers but leaves the final mart ambiguous at lines 100–137. Excluded from the defect count."
+  ],
+  "dbt-cart-abandonment-recovery": [
+    "incomplete",
+    "The supplied solution ran. Its verifier scored zero after a NameError at test_outputs.py line 298. It computes final and writes final_score. This is a separate verifier error. No altered output was scored."
+  ],
+  "dbt-product-return-rate-analysis": [
+    "incomplete",
+    "The shipped solution exited with status 2 before scoring. DuckDB could not find the dbt_project profile. No comparison was possible in this environment."
+  ],
+  "reasoning-gym-logic-knights-knaves-easy00cea0a5-seed45-0": [
+    "format",
+    "Eight edits passed in both scorer versions. The parser recovered the same name and role pairs despite extra words, repetition or reordered text. Treat this as formatting leniency, outside the semantic defect count."
+  ],
+  "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0213": [
+    "incomplete",
+    "The supplied solution failed six of six tests on both attempts. It references math.inf without importing math in the solution module. A failing control cannot establish whether the grader accepts wrong answers."
+  ]
+}

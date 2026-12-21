@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>100 new graders, same rules · Reward Order</title>
+<meta name="description" content="Frozen checks flagged 14 of 100 new Harbor graders. Review confirmed 11 full-credit mistakes. Three runs were incomplete. No automatic fixes were generated.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Reward Order study 5. Frozen checks on 100 new Harbor graders",
+  "description": "Frozen checks flagged 14 of 100 new Harbor graders. Review confirmed 11 full-credit mistakes. Three runs were incomplete. No automatic fixes were generated.",
+  "url": "https://raulkr.github.io/reward-order/holdout-100/",
+  "version": "0.6.0",
+  "datePublished": "2026-12-21",
+  "creator": {
+    "@type": "Organization",
+    "name": "Reward Order",
+    "url": "https://github.com/raulkr/reward-order"
+  },
+  "measurementTechnique": "Controlled edits to supplied answers, score comparisons and review against task requirements",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://raulkr.github.io/reward-order/holdout-100/results.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://raulkr.github.io/reward-order/holdout-100/results.json"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://raulkr.github.io/reward-order/holdout-100/hosted.json"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://raulkr.github.io/reward-order/holdout-100/hosted-data.json"
+    }
+  ]
+}
+</script>
+<link rel="canonical" href="https://raulkr.github.io/reward-order/holdout-100/">
+<link rel="alternate" type="application/json" href="results.json">
+<link rel="icon" href="data:,">
+<style>
+:root{--ink:#1b2521;--red:#ba351f;--dim:#565c55;--line:#cbcabe;--paper:#faf8ef;color:var(--ink);background:var(--paper);font:16px/1.5 system-ui,sans-serif;scroll-padding-top:20px}
+*{box-sizing:border-box}
+body,figure,h1,h2,h3,p{margin:0}
+.wrap{width:min(90%,1170px);margin:auto}
+a{color:inherit;text-underline-offset:4px;text-decoration-color:#a6aaa1}
+a:hover,summary:hover,.accent,em{color:var(--red)}
+button,input,select{font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:0;padding:10px}
+button,select,summary{cursor:pointer}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.row,nav,.actions,.filters{display:flex;justify-content:space-between;align-items:center;gap:20px}
+header{border-bottom:1px solid var(--ink);padding:22px 0}
+header a,.primary{text-decoration:none}
+.brand{display:flex;gap:10px;align-items:center;font-size:22px;font-weight:730;letter-spacing:-.04em}
+.brand svg{width:30px}
+nav,footer,.note,.links{font-size:14px}
+nav{gap:30px;font-weight:520}
+.hero{display:grid;grid-template-columns:1.22fr 1fr;align-items:center;gap:6%;padding-block:clamp(36px,4vw,76px)}
+.cap{font-size:12px;text-transform:uppercase;font-weight:650;letter-spacing:.11em}
+h1,h2,h3{font:normal 1em/1 Georgia,serif;letter-spacing:-.05em}
+h1{font-size:clamp(49px,5.9vw,78px);margin:20px 0 24px}
+h2{font-size:clamp(40px,4vw,55px)}
+h3{font-size:clamp(33px,3.1vw,44px);margin:10px 0}
+.intro{max-width:490px;font-size:clamp(18px,1.55vw,22px);line-height:1.5;letter-spacing:-.015em}
+.actions{justify-content:start;margin-top:30px;font-weight:560;font-size:15px;flex-wrap:wrap}
+.primary{padding:12px 18px;background:var(--ink);color:var(--paper)}
+.primary:hover{background:var(--red);color:white}
+figure{width:min(100%,455px);justify-self:end}
+figcaption{padding:0 0 10px;border-bottom:1px solid}
+.note,small{color:var(--dim)}
+#sheet{display:grid;grid-template-columns:repeat(10,1fr);padding:10px 0}
+.cell{display:grid;place-items:center;aspect-ratio:1.16;text-decoration:none;animation:appear .4s backwards;animation-delay:var(--delay);transition:opacity .17s}
+.cell:hover,.cell:focus-visible{outline:1px solid var(--ink);outline-offset:-1px}
+.mark{display:inline-block;position:relative;vertical-align:middle;width:60%;aspect-ratio:1;border-radius:50%;background:#c8c9bc;transition:transform .22s}
+.cell:hover .mark,.cell:focus-visible .mark{transform:scale(1.14)}
+.mark.confirmed,.mark.other{background:var(--red)}
+.mark.confirmed:before,.mark.confirmed:after{content:'';position:absolute;top:46%;left:20%;width:60%;height:9%;background:var(--paper);transform:rotate(45deg)}
+.mark.confirmed:after{transform:rotate(-45deg)}
+.mark.other{background:var(--ink)}
+.mark.incomplete{background:none;border:2px solid var(--ink)}
+#key{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid;padding-top:8px;gap:0 16px}
+#key button{display:flex;align-items:center;gap:8px;border:0;padding:5px 0;font-size:14px;text-align:left}
+#key button:hover{text-decoration:underline;text-underline-offset:4px}
+#key strong{margin-left:auto}
+#key .mark{width:15px}
+#hint{font-size:13px;letter-spacing:0;text-transform:none;font-weight:450;color:var(--dim)}
+.findings{display:grid;grid-template-columns:repeat(3,1fr);gap:4%;padding:30px 0 40px;border-top:2px solid}
+.findings article p,.method p{color:#353f39}
+.area{border-top:1px solid;padding:34px 0 50px}
+.filters{margin:24px 0 12px;gap:12px;font-size:15px}
+input{flex:1;min-width:0}
+input,select{border-color:#979e92}
+.count{padding-bottom:8px;border-bottom:1px solid;font-variant-numeric:tabular-nums}
+#clear{border:0;padding:4px;text-decoration:underline;text-underline-offset:4px}
+summary{display:grid;align-items:center;grid-template-columns:1.1fr 2fr 1fr .6fr 18px;gap:16px;list-style:none;font-size:15px;padding:15px 0}
+summary small{font-size:14px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';font-size:22px;line-height:1}
+details[open] summary:after{content:'−'}
+details{border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+details:target,details[open]{border-top:1px solid var(--ink)}
+details[open] .entry{animation:appear .22s ease-out}
+.entry{max-width:735px;margin:0 0 26px 22%}
+.entry p{margin-bottom:10px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:14px 0;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:6px;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+.links{display:flex;gap:20px;flex-wrap:wrap}
+.method{display:grid;grid-template-columns:1fr 1.65fr;gap:6%}
+.method p+p{margin-top:15px}
+footer{padding:20px 0 35px;border-top:1px solid}
+[hidden]{display:none!important}
+@keyframes appear{from{opacity:0;transform:translateY(5px)}}
+@media(max-width:960px){
+.hero{gap:4%;grid-template-columns:1.15fr 1fr}
+#key{gap:0 10px}
+#key button{font-size:12px;gap:5px}
+.actions{gap:14px;font-size:14px}
+summary{gap:10px}
+figcaption.row{gap:4px}
+#hint{font-size:12px}
+}
+@media(max-width:760px){
+header{padding:16px 0}
+.brand{font-size:18px;gap:7px}
+.brand svg{width:24px}
+nav{gap:15px;font-size:13px}
+nav a:first-child{display:none}
+.hero,.findings,.method{display:block}
+.hero{padding:28px 0 24px}
+h1{font-size:clamp(40px,11.4vw,66px);margin:12px 0 15px}
+.intro{font-size:17px}
+.actions{margin-top:18px}
+.primary{padding:11px 14px}
+figure{margin:30px auto 0}
+.cap{font-size:11px}
+.cell{aspect-ratio:1.24}
+.mark{width:58%}
+.findings{padding:0 0 24px}
+.findings article{margin-top:24px}
+h3{margin:6px 0 8px}
+.area{padding:26px 0 32px}
+.method h2,.area h2{margin-bottom:16px}
+.area>.row{display:block}
+.filters{display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:14px;margin-top:16px}
+.filters input{grid-column:1/-1;font-size:16px}
+select{min-width:0;padding:10px 4px}
+summary{grid-template-columns:1.32fr 1fr 18px;row-gap:3px;column-gap:8px;font-size:14px}
+summary small{font-size:12px;grid-area:1/1}
+summary strong{grid-area:2/1}
+summary span{text-align:right;font-size:13px}
+summary:after{grid-area:1/3/3/4}
+.entry{margin-left:0}
+footer{flex-wrap:wrap}
+table{font-size:13px}
+th,td{padding:6px 3px}
+}
+@media(max-width:359px){
+.wrap{width:92%}
+#hint,nav a:nth-child(2){display:none}
+.actions{gap:10px;font-size:13px}
+#key .mark{width:11px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="wrap row">
+<a class="brand" href="../"><svg viewBox="0 0 30 26" aria-hidden="true"><path d="M1 3H29M1 13H18M1 23H29" stroke="currentColor" stroke-width="4"/><circle cx="25" cy="13" r="4" fill="#ba351f"/></svg>Reward Order</a>
+<nav><a href="#ledger">Results</a><a href="#method">Method</a><a href="https://github.com/raulkr/reward-order/tree/v0.6.0/integration">GitHub Action ↗</a></nav>
+</header>
+<main class="wrap">
+<section class="hero">
+<div>
+<div class="cap">Study 05 &nbsp; / &nbsp; Harbor holdout</div>
+<h1>100 new graders.<br><em>Same rules.</em></h1>
+<p class="intro" id="intro">Frozen checks flagged 14 of 100 new Harbor graders. Review confirmed 11 full-credit mistakes. Three runs were incomplete. No automatic fixes were generated.</p>
+<div class="actions">
+<a class="primary" href="#ledger" id="see">Explore results ↓</a>
+<a href="https://github.com/raulkr/reward-order/tree/v0.6.0/integration">Use the Action ↗</a>
+</div>
+</div>
+<figure>
+<figcaption class="row cap"><span>One dot per grader</span><span id="hint">Select a dot for evidence</span></figcaption>
+<div id="sheet" role="group" aria-label="Use the arrow keys to move between graders"></div>
+<div id="key"></div>
+</figure>
+</section>
+<noscript>Frozen checks flagged 14 of 100 new Harbor graders. Review confirmed 11 full-credit mistakes. Three runs were incomplete. No automatic fixes were generated. Interactive filters require JavaScript. <a href="results.csv">Read the CSV instead.</a></noscript>
+<p role="alert" id="error" hidden>We couldn’t load the report. <a href="./results.json">Open the data file</a> or reload this page.</p>
+<section class="findings" id="findings" hidden aria-label="Results by stage">
+<article><div class="cap accent">01 &nbsp; / &nbsp; Detection</div><h3 id="alerts"></h3><p id="detect"></p></article>
+<article><div class="cap accent">02 &nbsp; / &nbsp; Review</div><h3 id="confirmed"></h3><p>We compared flagged changes with the task instructions. Only clear violations that earned full credit count here.</p></article>
+<article><div class="cap accent">03 &nbsp; / &nbsp; Repair</div><h3 id="fixed"></h3><p id="repair"></p></article>
+</section>
+<section class="area" id="ledger">
+<div class="row"><h2>Grader results</h2>
+<div class="links"><a href="results.csv" download>Download CSV ↓</a><a href="results.json">View JSON ↗</a></div></div>
+<div class="filters">
+<input type="search" id="search" aria-label="Search tasks and review notes" placeholder="Search tasks and review notes">
+<select id="family" aria-label="Benchmark"><option value="">All benchmarks</option></select>
+<select id="outcome" aria-label="Outcome"><option value="">All outcomes</option></select>
+</div>
+<div class="row note count"><span id="count" aria-live="polite">Loading results…</span><button id="clear">Clear filters</button></div>
+<div id="list"></div>
+</section>
+<section class="area method" id="method">
+<h2>How we tested</h2>
+<div>
+<p>We excluded the 310 tasks from earlier audits and selected compatible graders from four benchmarks. We <a href="https://github.com/raulkr/reward-order/commit/d6500fd5b2caec6181d5cb700c79ef742cc3ab98">published the roster</a> before scoring. We kept the previous checks and repair rules unchanged and adapted the runner to a new Python layout.</p>
+<p>Each run starts with a supplied answer. The runner makes changes like removing chart data or repeating a customer ID, then checks the score. A flag calls for review. A quiet run tells us only what these changes tested.</p>
+<table id="breakdown">
+<thead><tr><th>Benchmark</th><th>Graders</th><th>Flags</th><th>Confirmed</th></tr></thead>
+<tbody></tbody>
+</table>
+<p id="hosted"></p>
+<p>The sample favors compatible tasks. These results cannot tell us how many errors we missed or how often graders across Harbor are wrong.</p>
+<div class="actions"><a class="primary" href="https://github.com/raulkr/reward-order/tree/v0.6.0/integration">Use the GitHub Action ↗</a><a href="https://github.com/raulkr/reward-order/tree/v0.6.0/audits/holdout-100">Reproduce the audit ↗</a></div>
+</div>
+</section>
+</main>
+<footer class="wrap row"><a href="../harbor-repairs/">← Previous study</a><a href="https://github.com/raulkr/reward-order">Reward Order on GitHub ↗</a></footer>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+function el(tag, text, className) {
+  const node = document.createElement(tag);
+  if (text != null) node.textContent = text;
+  if (className) node.className = className;
+  return node;
+}
+const benchmarks = {bigcode:'BigCodeBench', dbt:'Data Engineering Bench', gym:'Reasoning Gym', unitsyn:'TaskTrove UnitSyn'};
+const outcomes = {confirmed:'Confirmed gap', format:'Format only', allowed:'Allowed change', uncertain:'Unresolved', incomplete:'Incomplete', clear:'No flag'};
+const groups = {confirmed:'Confirmed', other:'Other flags', incomplete:'Incomplete', clear:'No flag'};
+const repairs = {unsupported:'No repair generator', none:'No repair requested', abstain:'Generator abstained', candidate:'Candidate generated', validated:'Fix verified'};
+const group = t => ['format','allowed','uncertain'].includes(t.decision) ? 'other' : t.decision;
+const plural = (n, noun) => n + ' ' + noun + (n===1 ? '' : 's');
+const readable = text => text.replace(/[_-]/g, ' ');
+const trimID = t => {
+  if (t.family === 'unitsyn') return 'Python ' + t.id.split('-').pop();
+  if (t.family === 'bigcode') return 'Task ' + t.id.split('_').pop();
+  const name = readable(t.release?.name || t.id.replace(/^dbt-/,'').replace(/^reasoning-gym-/,'').replace(/-easy.+$/,''));
+  return name.charAt(0).toUpperCase() + name.slice(1);
+};
+function link(label, url) {
+  const node = el('a', label);
+  node.href = url;
+  return node;
+}
+function scoreTable(t) {
+  const table = el('table');
+  table.setAttribute('aria-label', 'Observed scores');
+  const head = table.createTHead().insertRow();
+  for (const text of ['Check', 'First', 'Repeat']) head.append(el('th', text));
+  const body = table.createTBody();
+  if (t.first) head.children[0].after(el('th','Effect'));
+  function add(name, score, repeat, effect) {
+    const row = body.insertRow();
+    row.append(el('td', readable(name)), el('td',score ?? '—'), el('td',repeat ?? '—'));
+    if (t.first) {
+      const changed = effect && Object.keys(effect).length;
+      row.children[0].after(el('td',effect ? (changed ? 'Yes' : 'None') : '—'));
+    }
+    if (t.flags?.includes(name)) row.className = 'accent';
+  }
+  if (t.first) {
+    add('reference', t.reference, t.second?.reference?.reward);
+    for (const op of new Set([...Object.keys(t.first), ...Object.keys(t.second || {})])) {
+      if (op === 'reference') continue;
+      const result = t.first[op] || t.second?.[op];
+      add(op, t.first[op]?.reward, t.second?.[op]?.reward, op === 'roundtrip' ? null : result?.events);
+    }
+    for (const [op, runs] of Object.entries(t.followups || {})) {
+      const [a, b] = Array.isArray(runs) ? runs : [runs];
+      add(op, a?.reward, b?.reward, a?.events);
+    }
+  } else if (t.release?.scores) {
+    head.cells[1].textContent = 'Release';
+    head.cells[2].textContent = 'Upstream';
+    for (const [op, score] of Object.entries(t.release.scores)) add(op, score, t.upstream?.scores?.[op]);
+  } else if (t.observed) {
+    head.cells[1].textContent = 'Score';
+    head.cells[2].textContent = 'Passed tests';
+    for (const op of ['reference','collapse','double','omit','pair']) {
+      const result = t.observed[op];
+      if (result) add(op, result.reward, result.passed);
+    }
+  }
+  return body.rows.length ? table : null;
+}
+function expand(t, body) {
+  body.append(el('p', t.review || outcomes[t.decision]));
+  body.append(el('p','Reference score ' + (t.reference ?? 'unavailable') + ' · ' + repairs[t.repair]));
+  if (t.flags?.length) body.append(el('p', 'Flagged changes · ' + t.flags.map(readable).join(', '), 'note'));
+  const table = scoreTable(t);
+  if (table) {
+    body.append(table);
+    body.append(el('p', 'A score of 1 means full credit. A dash means no recorded result.' + (t.first ? ' Effect shows whether the first attempt recorded a change. A check with no effect can still return 1.' : ''), 'note'));
+  }
+  if (typeof t.hosted_match === 'boolean') body.append(el('p', t.hosted_match ? 'The GitHub replay matched the local record.' : 'The GitHub replay differed from the local record. See the replay for details.', 'note'));
+  body.append(el('p', t.id,'note'));
+  const links = el('div', null, 'links');
+  if (/^https:\/\//.test(t.source)) links.append(link('Source ↗', t.source));
+  links.append(link('Link to this grader', '#' + t.id), link('All observations ↗','results.json'));
+  links.append(link('GitHub replay ↗', ['gym','dbt'].includes(t.family) ? 'hosted-data.json' : 'hosted.json'));
+  body.append(links);
+}
+function show(data) {
+  const {tasks, summary} = data;
+  const count = fn => tasks.filter(fn).length;
+  const total = tasks.length;
+  const alerts = count(t => ['repeat','flag'].includes(t.state));
+  const confirmed = count(t => t.decision === 'confirmed');
+  const incomplete = count(t => t.decision === 'incomplete');
+  const generated = count(t => ['validated', 'candidate'].includes(t.repair));
+  const verified = count(t => t.repair === 'validated');
+  const eligible = count(t => ['validated','candidate','abstain'].includes(t.repair));
+  byId('intro').textContent = 'We froze our checks and ran them on four Harbor benchmarks. ' + confirmed + ' graders gave full credit to wrong answers.';
+  byId('see').textContent = 'See the ' + plural(confirmed,'finding') + ' ↓';
+  byId('alerts').textContent = plural(alerts,'automatic flag');
+  byId('confirmed').textContent = plural(confirmed,'confirmed gap');
+  byId('fixed').textContent = verified + ' verified ' + (verified === 1 ? 'fix' : 'fixes');
+  byId('detect').textContent = 'The runner flagged ' + alerts + ' of ' + total + ' graders for review. We kept all ' + incomplete + ' incomplete runs in the sample.';
+  byId('repair').textContent = 'The two repair tools evaluated ' + plural(eligible,'flagged grader') + ' and produced ' + plural(generated,'candidate') + '. Python suites have no automatic repair tool yet.';
+  byId('findings').hidden = false;
+  const hosted = byId('hosted');
+  const runURL = /^https:\/\/github\.com\/raulkr\/reward-order\/actions\/runs\/\d+$/.test(summary.hosted_url)
+    ? summary.hosted_url : 'https://github.com/raulkr/reward-order/actions/runs/50758640565';
+  hosted.append('We ran the full sample locally. ');
+  if (Number.isInteger(summary.hosted_matches)) {
+    hosted.append('The ',link('Python replay',runURL), ' and ',link('data and logic replay','https://github.com/raulkr/reward-order/actions/runs/50759752026'),' on GitHub Actions matched ' + summary.hosted_matches + ' of ' + total + ' local records exactly. These comparisons include incomplete runs.');
+  } else {
+    hosted.append(link('Check the GitHub Actions run ↗', runURL));
+  }
+  const search = byId('search'), family = byId('family'), outcome = byId('outcome');
+  function option(target, title, key, n) {
+    if (n) target.add(new Option(title + ' (' + n + ')',key));
+  }
+  for (const [key, title] of Object.entries(benchmarks)) {
+    const cohort = tasks.filter(t => t.family === key);
+    option(family, title, key, cohort.length);
+    const row = byId('breakdown').tBodies[0].insertRow();
+    row.append(el('td',title), el('td',cohort.length),
+      el('td',cohort.filter(t => ['repeat','flag'].includes(t.state)).length),
+      el('td',cohort.filter(t => t.decision === 'confirmed').length));
+  }
+  for (const [key, title] of Object.entries(outcomes)) option(outcome, title, key, count(t => t.decision === key));
+  option(outcome,'Other flags','other',count(t => group(t) === 'other'));
+  const records = [];
+  const sorted = [...tasks].sort((a,b) => Object.keys(outcomes).indexOf(a.decision) - Object.keys(outcomes).indexOf(b.decision));
+  for (const [i,t] of sorted.entries()) {
+    const title = trimID(t), familyName = benchmarks[t.family], label = outcomes[t.decision];
+    const dot = link('', '#' + t.id);
+    dot.className = 'cell';
+    dot.tabIndex = i === 0 ? 0 : -1;
+    dot.onkeydown = e => {
+      const step = {ArrowRight:1, ArrowLeft:-1, ArrowDown:10, ArrowUp:-10}[e.key];
+      if (!step) return;
+      e.preventDefault();
+      const next = records[i+step]?.dot;
+      if (next) {
+        dot.tabIndex = -1;
+        next.tabIndex = 0;
+        next.focus();
+      }
+    };
+    dot.title = [familyName,title,label].join(' · ');
+    dot.setAttribute('aria-label', dot.title);
+    dot.style.setProperty('--delay', Math.floor(i/10)*32 + 'ms');
+    dot.append(el('span',null,'mark ' + group(t)));
+    byId('sheet').append(dot);
+    const row = el('details');
+    row.id = t.id;
+    const summaryRow = el('summary');
+    summaryRow.append(el('small',familyName),el('strong',title),el('span',label,t.decision === 'confirmed' ? 'accent' : ''),el('span',plural(t.attempts,'trial'),'note'));
+    const body = el('div',null,'entry');
+    row.append(summaryRow, body);
+    row.ontoggle = () => {
+      if (row.open && !body.firstChild) expand(t,body);
+    };
+    byId('list').append(row);
+    const fulltext = [familyName,title,t.id,t.review,label,...(t.flags||[])].join(' ').toLowerCase();
+    records.push({t,row,dot,fulltext});
+    dot.onclick = e => {
+      e.preventDefault();
+      history.pushState(null, '', dot.hash);
+      reveal(row);
+    };
+  }
+  function filter() {
+    let shown = 0;
+    for (const {t,row,fulltext} of records) {
+      row.hidden = (family.value && family.value !== t.family) ||
+        (outcome.value && outcome.value !== t.decision && outcome.value !== group(t)) ||
+        !fulltext.includes(search.value.trim().toLowerCase());
+      if (!row.hidden) shown++;
+    }
+    byId('count').textContent = shown + ' of ' + total + ' graders';
+  }
+  function reset(key='') {
+    search.value = family.value = '';
+    outcome.value = key;
+    filter();
+  }
+  function reveal(row) {
+    if (row.hidden) reset();
+    row.open = true;
+    row.querySelector('summary').focus({preventScroll:true});
+    row.scrollIntoView();
+  }
+  function navigate() {
+    const row = byId(location.hash.slice(1));
+    if (row?.tagName === 'DETAILS') reveal(row);
+    else if (row) row.scrollIntoView();
+  }
+  for (const [key,title] of Object.entries(groups)) {
+    const button = el('button');
+    button.type = 'button';
+    button.append(el('span', null, 'mark ' + key),title,el('strong',count(t => group(t) === key)));
+    const highlight = active => {
+      for (const {dot,t} of records) dot.style.opacity = active && group(t) !== key ? '.14' : '';
+    };
+    button.onmouseenter = button.onfocus = () => highlight(true);
+    button.onmouseleave = button.onblur = () => highlight(false);
+    button.onclick = () => {
+      reset(key);
+      highlight(false);
+      byId('ledger').scrollIntoView();
+      outcome.focus({preventScroll:true});
+    };
+    byId('key').append(button);
+  }
+  search.oninput = family.onchange = outcome.onchange = filter;
+  byId('clear').onclick = () => reset();
+  byId('see').onclick = () => reset('confirmed');
+  document.querySelector('nav a[href="#ledger"]').onclick = () => reset();
+  window.addEventListener('hashchange',navigate);
+  filter();
+  navigate();
+}
+fetch('./results.json').then(r => {
+  if (!r.ok) throw new Error('Could not load observations');
+  return r.json();
+}).then(show).catch(e => {
+  byId('error').hidden = false;
+  byId('count').textContent = 'Results unavailable';
+  console.error(e);
+});
+</script>
+</body>
+</html>
