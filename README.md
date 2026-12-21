@@ -4,6 +4,14 @@ Does an agent grader give a better plan more credit? This small Python tool chec
 
 Try the [test scheduling problem](tasks/ci-budget/instruction.md). Two different plans cover 53 risk points in 18 minutes. A third plan covers 52. A grader that rewards every feasible plan gives them the same score. A grader that accepts just one reference plan rejects a second optimum. Both would pass a reference solution and an empty submission.
 
+## Replaying 84 real agent attempts
+
+[Explore all 84 attempts](https://raulkr.github.io/reward-order/replay-84/) · [JSON](https://raulkr.github.io/reward-order/replay-84/results.json) · [CSV](https://raulkr.github.io/reward-order/replay-84/results.csv) · [Method and code](https://github.com/raulkr/reward-order/tree/v0.7.0/audits/replay-84) · [GitHub run](https://github.com/raulkr/reward-order/actions/runs/50772176030)
+
+We reconstructed 84 Data Engineering Bench attempts from two public submissions and ran 14 grader fixes against them. **None of 83 comparable scores changed.** All 55 passes and 28 comparable failures kept their grades. We excluded one archived setup error. The 14 deliberately broken examples lost credit in a separate experiment. These results measure the effect of the fixes on this sample. They do not establish whether each submission was correct.
+
+Run `python3 audits/replay-84/verify.py` to check the evidence offline. The [replay workflow](.github/workflows/replay-84.yml) supports the two archived submissions using reviewed adapters.
+
 ## GitHub Action and a 100-grader holdout
 
 [Install the Action](integration/) · [Explore results](https://raulkr.github.io/reward-order/holdout-100/) · [Method](audits/holdout-100/) · [JSON](docs/holdout-100/results.json) · [CSV](docs/holdout-100/results.csv)

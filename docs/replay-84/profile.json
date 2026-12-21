@@ -1,0 +1,66 @@
+{
+  "archive_sha256": "a04d3eb7530a130db1e9586063d00c8af82649796822af708a96ab96937561d5",
+  "archived": {
+    "error_ids": [
+      "test_schema",
+      "test_data_quality",
+      "test_single_as_of_date",
+      "test_avg_order_value_consistency",
+      "test_reconciliation"
+    ],
+    "errors": 5,
+    "failed": 0,
+    "missing_profile": true,
+    "passed": 0,
+    "reward": 0,
+    "skipped": 0,
+    "state": "test_error",
+    "status_sha256": "6b1bc500a831f638c66a8013b10ae76042b93d06e424682c2579bace99ba381e"
+  },
+  "diagnostic": "Post hoc check on one excluded attempt. Supply the profile directory recorded by the agent to both graders. Keep the primary comparison unchanged.",
+  "image": "ghcr.io/snowflake-labs/data-eng-bench-base@sha256:44ba3dcf5690da2752aa8c0874ffe4c73b124ca0b61b8979b93fe2eb4643b5ca",
+  "included_in_score_comparison": false,
+  "matches_archived_tests": true,
+  "original": {
+    "error_ids": [
+      "test_schema",
+      "test_data_quality",
+      "test_single_as_of_date",
+      "test_avg_order_value_consistency",
+      "test_reconciliation"
+    ],
+    "errors": 5,
+    "failed": 0,
+    "missing_profile": true,
+    "passed": 0,
+    "reward": 0,
+    "skipped": 0,
+    "state": "test_error",
+    "status_sha256": "6b1bc500a831f638c66a8013b10ae76042b93d06e424682c2579bace99ba381e",
+    "tests_sha256": "eeaa0900a35474c53d1a68a890dd19af4f2b11e5199f5129f432c51237dd542b"
+  },
+  "overlay_sha256": "6ec9a99d746d9e3f933b82de66ce8a6c97a773a6661cef6a3ecf1d3bc40987c9",
+  "patched": {
+    "error_ids": [
+      "test_schema",
+      "test_data_quality",
+      "test_unique_customer_id",
+      "test_single_as_of_date",
+      "test_avg_order_value_consistency",
+      "test_reconciliation"
+    ],
+    "errors": 6,
+    "failed": 0,
+    "missing_profile": true,
+    "passed": 0,
+    "reward": 0,
+    "skipped": 0,
+    "state": "test_error",
+    "status_sha256": "4985e0fb3a3ca1fd6abbd315170892fe093bd594d0f5574f967a1cace427e0a1",
+    "tests_sha256": "3b795273fff620b4cceb99094d304609d241f9a72ee6dab8a9d1b7629a5eb7ab"
+  },
+  "task": "dbt-customer-cltv-forecasting",
+  "trajectory_step": 8,
+  "trial": "d794925c-8ef4-465d-860b-b8a9b929f338",
+  "variable": "DBT_PROFILES_DIR"
+}

@@ -1,0 +1,1175 @@
+{
+  "dataset_sha256": "de31878dba7e5a9aad85dc8276820b0a20ab593aed46ff93dfbbbdb6007ec995",
+  "upstream_commit": "74d4bcd4192e1959754f683841f9f602b8bc86e1",
+  "baseline_source": "https://github.com/raulkr/reward-order/blob/v0.5.0/audits/harbor-repairs/data/results.json",
+  "baseline_source_sha256": "db5b1ad4448e170f03d3561f7c0364b47452738e9ca6d5fb9ca33f950b40604b",
+  "method": "One deliberate edit per task. Recorded Hub baseline and new candidate runs. The two follow cases use corrected reference scripts with Hub tests. Input matching checks the selected SQL digest and measured table properties. A rejection must fail the modified test or scoring component. No agent attempts are included.",
+  "summary": {
+    "total": 14,
+    "matched_inputs": 14,
+    "kept_reference": 14,
+    "rejected_edit": 13,
+    "passed": 13
+  },
+  "tasks": {
+    "dbt-calculate-running-balance": {
+      "recorded_stage": "hub",
+      "reference_source": "Hub v1",
+      "solve_sh_sha256": "a234610fb4b562b0260abe117d526ac9db0cfecafc7486bc262400d29508a25f",
+      "edit": "collapse",
+      "baseline": {
+        "tests": "6d224e097c729f90c39f920d2c80026bedce207fa4329fac7007055a5cd964ae",
+        "model": "rpt_risk_assessment",
+        "key": "customer_id",
+        "sql_sha256": "d001dbe1015b7a625eb32b83d58f37ed742522f47c97b140f674306fb5e6a8fb",
+        "before": {
+          "distinct": 918,
+          "rows": 918
+        },
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 27,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "collapse": {
+          "after": {
+            "distinct": 1,
+            "rows": 918
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 27,
+          "reward": 1.0,
+          "skipped": 0
+        }
+      },
+      "candidate": {
+        "id": "dbt-calculate-running-balance",
+        "exit": 0,
+        "before": {
+          "distinct": 918,
+          "rows": 918
+        },
+        "collapse": {
+          "after": {
+            "distinct": 1,
+            "rows": 918
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 1,
+          "failed": 1,
+          "passed": 26,
+          "reward": 0.0,
+          "skipped": 0
+        },
+        "key": "customer_id",
+        "model": "rpt_risk_assessment",
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 27,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "solve": 0,
+        "sql_sha256": "d001dbe1015b7a625eb32b83d58f37ed742522f47c97b140f674306fb5e6a8fb",
+        "tests": "83d075fee8e949cb26019ed226bba7a1412a186a2a5e97c73cf623cf84919ae4"
+      },
+      "expected_failure": "test_risk_customer_count",
+      "observed_failed_tests": [
+        "TestPhase8RiskAssessment::test_risk_customer_count"
+      ],
+      "observed_failed_components": [],
+      "checks": {
+        "matched_inputs": true,
+        "kept_reference": true,
+        "rejected_edit": true,
+        "passed": true
+      }
+    },
+    "dbt-customer-acquisition-channel-performance": {
+      "recorded_stage": "hub",
+      "reference_source": "Hub v1",
+      "solve_sh_sha256": "71126e204ff17571637def0c7ce1147fb163ac81f126492f2f3ff43d8d173f9f",
+      "edit": "collapse",
+      "baseline": {
+        "tests": "2f228486517abc4180478043136712d56cb064060b6c42f2eff32b45bb56cc44",
+        "model": "rpt_customer_acquisition_channel_performance_fixed",
+        "key": "acquisition_channel",
+        "sql_sha256": "62bf619690b31af2262c99e0446abf7f05b2f249ec31c3354264b13c3e9ef82c",
+        "before": {
+          "distinct": 6,
+          "rows": 6
+        },
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 5,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "collapse": {
+          "after": {
+            "distinct": 1,
+            "rows": 6
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 5,
+          "reward": 1.0,
+          "skipped": 0
+        }
+      },
+      "candidate": {
+        "id": "dbt-customer-acquisition-channel-performance",
+        "exit": 0,
+        "before": {
+          "distinct": 6,
+          "rows": 6
+        },
+        "collapse": {
+          "after": {
+            "distinct": 1,
+            "rows": 6
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 1,
+          "failed": 1,
+          "passed": 5,
+          "reward": 0.0,
+          "skipped": 0
+        },
+        "key": "acquisition_channel",
+        "model": "rpt_customer_acquisition_channel_performance_fixed",
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 6,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "solve": 0,
+        "sql_sha256": "62bf619690b31af2262c99e0446abf7f05b2f249ec31c3354264b13c3e9ef82c",
+        "tests": "893670802d3a5173d4f428857178d6cec7b4801cc9fb4ee7aa2c2278e44f33f4"
+      },
+      "expected_failure": "test_unique_acquisition_channel",
+      "observed_failed_tests": [
+        "test_unique_acquisition_channel"
+      ],
+      "observed_failed_components": [],
+      "checks": {
+        "matched_inputs": true,
+        "kept_reference": true,
+        "rejected_edit": true,
+        "passed": true
+      }
+    },
+    "dbt-customer-cltv-forecasting": {
+      "recorded_stage": "hub",
+      "reference_source": "Hub v1",
+      "solve_sh_sha256": "2279ac50e77de3148de68c9d429577f2a31b3dd02a6c131d7f319f3d334cbfc1",
+      "edit": "collapse",
+      "baseline": {
+        "tests": "eeaa0900a35474c53d1a68a890dd19af4f2b11e5199f5129f432c51237dd542b",
+        "model": "rpt_customer_cltv_forecast",
+        "key": "customer_id",
+        "sql_sha256": "80c22544e6f4da11942ab6b247d5d781ef00947ec62b2df761ec437a62f7b7bc",
+        "before": {
+          "distinct": 157,
+          "rows": 157
+        },
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 5,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "collapse": {
+          "after": {
+            "distinct": 1,
+            "rows": 157
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 5,
+          "reward": 1.0,
+          "skipped": 0
+        }
+      },
+      "candidate": {
+        "id": "dbt-customer-cltv-forecasting",
+        "exit": 0,
+        "before": {
+          "distinct": 157,
+          "rows": 157
+        },
+        "collapse": {
+          "after": {
+            "distinct": 1,
+            "rows": 157
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 1,
+          "failed": 1,
+          "passed": 5,
+          "reward": 0.0,
+          "skipped": 0
+        },
+        "key": "customer_id",
+        "model": "rpt_customer_cltv_forecast",
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 6,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "solve": 0,
+        "sql_sha256": "80c22544e6f4da11942ab6b247d5d781ef00947ec62b2df761ec437a62f7b7bc",
+        "tests": "3b795273fff620b4cceb99094d304609d241f9a72ee6dab8a9d1b7629a5eb7ab"
+      },
+      "expected_failure": "test_unique_customer_id",
+      "observed_failed_tests": [
+        "test_unique_customer_id"
+      ],
+      "observed_failed_components": [],
+      "checks": {
+        "matched_inputs": true,
+        "kept_reference": true,
+        "rejected_edit": true,
+        "passed": true
+      }
+    },
+    "dbt-customer-risk-scoring": {
+      "recorded_stage": "hub",
+      "reference_source": "Hub v1",
+      "solve_sh_sha256": "6ff8658fdef51328259363c408d5f0f4829210a7f45dd179dc09d424283cebd7",
+      "edit": "collapse",
+      "baseline": {
+        "tests": "5532bfa66d113f4ed5f4afc05a23b0b09c4b415479a50f0c159a3873af787927",
+        "model": "customer_risk_scores",
+        "key": "customer_id",
+        "sql_sha256": "edaeb1192cb6d0da1e93255a636182494b87d19ebe311ba22174816c09653e4e",
+        "before": {
+          "distinct": 1035,
+          "rows": 1035
+        },
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 11,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "collapse": {
+          "after": {
+            "distinct": 1,
+            "rows": 1035
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 11,
+          "reward": 1.0,
+          "skipped": 0
+        }
+      },
+      "candidate": {
+        "id": "dbt-customer-risk-scoring",
+        "exit": 0,
+        "before": {
+          "distinct": 1035,
+          "rows": 1035
+        },
+        "collapse": {
+          "after": {
+            "distinct": 1,
+            "rows": 1035
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 1,
+          "failed": 1,
+          "passed": 11,
+          "reward": 0.0,
+          "skipped": 0
+        },
+        "key": "customer_id",
+        "model": "customer_risk_scores",
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 12,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "solve": 0,
+        "sql_sha256": "edaeb1192cb6d0da1e93255a636182494b87d19ebe311ba22174816c09653e4e",
+        "tests": "cb63faf8e5191486827e25595302fa3145a4a8bde33b3f1403318b274f95602a"
+      },
+      "expected_failure": "test_unique_customer_id",
+      "observed_failed_tests": [
+        "TestStructure::test_unique_customer_id"
+      ],
+      "observed_failed_components": [],
+      "checks": {
+        "matched_inputs": true,
+        "kept_reference": true,
+        "rejected_edit": true,
+        "passed": true
+      }
+    },
+    "dbt-fix-paid-search-attribution": {
+      "recorded_stage": "hub",
+      "reference_source": "Hub v1",
+      "solve_sh_sha256": "f257b0febec7763213bd16888a6f481d513add7562a105445a430fc0f0a2ebef",
+      "edit": "double",
+      "baseline": {
+        "tests": "6b4d35306eb2a63784f59279ced4cc65b7335b591037d05e9500679025d210e2",
+        "model": "rpt_paid_search_attribution_fixed",
+        "key": null,
+        "sql_sha256": "10d3fed66d6c3d0a1a0f7a9bed953a9a5570a36f03e04320cf6e8739a4d14a99",
+        "before": {
+          "distinct": null,
+          "rows": 2427
+        },
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 6,
+          "reward": 1.0,
+          "skipped": 1
+        },
+        "double": {
+          "after": {
+            "distinct": null,
+            "rows": 2428
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 6,
+          "reward": 1.0,
+          "skipped": 1
+        }
+      },
+      "candidate": {
+        "id": "dbt-fix-paid-search-attribution",
+        "exit": 0,
+        "before": {
+          "distinct": null,
+          "rows": 2427
+        },
+        "double": {
+          "after": {
+            "distinct": null,
+            "rows": 2428
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 1,
+          "failed": 1,
+          "passed": 5,
+          "reward": 0.0,
+          "skipped": 1
+        },
+        "key": null,
+        "model": "rpt_paid_search_attribution_fixed",
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 6,
+          "reward": 1.0,
+          "skipped": 1
+        },
+        "solve": 0,
+        "sql_sha256": "10d3fed66d6c3d0a1a0f7a9bed953a9a5570a36f03e04320cf6e8739a4d14a99",
+        "tests": "4f7200f71628b89add84941fb05759e0930433170d7e4b1e3f10eb801072c161"
+      },
+      "expected_failure": "test_reconciliation",
+      "observed_failed_tests": [
+        "test_reconciliation"
+      ],
+      "observed_failed_components": [],
+      "checks": {
+        "matched_inputs": true,
+        "kept_reference": true,
+        "rejected_edit": true,
+        "passed": true
+      }
+    },
+    "dbt-hr-analytics": {
+      "recorded_stage": "hub",
+      "reference_source": "Hub v1",
+      "solve_sh_sha256": "62d917e45ef9b1bc40873a663494b40cceb2e922a683a6c22f0062cca882a54a",
+      "edit": "collapse",
+      "baseline": {
+        "tests": "2853c0353f3f7d37e6c901b9f741000e6b3cec77a0244cf6389676747c5ebd9a",
+        "model": "mart_org_structure",
+        "key": "employee_id",
+        "sql_sha256": "ce7ad3ef65a62cf5d9d40b8d6b185421665b00a313b0e391086008b866da2a4e",
+        "before": {
+          "distinct": 163,
+          "rows": 163
+        },
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 32,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "collapse": {
+          "after": {
+            "distinct": 1,
+            "rows": 163
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 32,
+          "reward": 1.0,
+          "skipped": 0
+        }
+      },
+      "candidate": {
+        "id": "dbt-hr-analytics",
+        "exit": 0,
+        "before": {
+          "distinct": 163,
+          "rows": 163
+        },
+        "collapse": {
+          "after": {
+            "distinct": 1,
+            "rows": 163
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 1,
+          "failed": 1,
+          "passed": 32,
+          "reward": 0.0,
+          "skipped": 0
+        },
+        "key": "employee_id",
+        "model": "mart_org_structure",
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 33,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "solve": 0,
+        "sql_sha256": "ce7ad3ef65a62cf5d9d40b8d6b185421665b00a313b0e391086008b866da2a4e",
+        "tests": "d67f689fc497f644e0055ebd8f74d4c4ae838275fe648b130b56f063a8a285e9"
+      },
+      "expected_failure": "test_unique_employee_id",
+      "observed_failed_tests": [
+        "TestPhase3MartModels::test_unique_employee_id"
+      ],
+      "observed_failed_components": [],
+      "checks": {
+        "matched_inputs": true,
+        "kept_reference": true,
+        "rejected_edit": true,
+        "passed": true
+      }
+    },
+    "dbt-inventory-stockout-risk": {
+      "recorded_stage": "hub",
+      "reference_source": "Hub v1",
+      "solve_sh_sha256": "76b761c920b4690b70f1a08fbaab4442255dff687ec2bf7aacbfae024e92a3dc",
+      "edit": "double",
+      "baseline": {
+        "tests": "db04437054c896a81f932ac8f6a734c616038b98b2d89fc6d51ee892d72065bc",
+        "model": "fct_stockout_risk",
+        "key": null,
+        "sql_sha256": "973cce9fe2eafedb846e0dceb68c252b4ca8a1fe169e3c4696a0114e514ab82c",
+        "before": {
+          "distinct": null,
+          "rows": 2102
+        },
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 18,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "double": {
+          "after": {
+            "distinct": null,
+            "rows": 2103
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 18,
+          "reward": 1.0,
+          "skipped": 0
+        }
+      },
+      "candidate": {
+        "id": "dbt-inventory-stockout-risk",
+        "exit": 0,
+        "before": {
+          "distinct": null,
+          "rows": 2102
+        },
+        "double": {
+          "after": {
+            "distinct": null,
+            "rows": 2103
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 1,
+          "failed": 2,
+          "passed": 16,
+          "reward": 0.0,
+          "skipped": 0
+        },
+        "key": null,
+        "model": "fct_stockout_risk",
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 18,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "solve": 0,
+        "sql_sha256": "973cce9fe2eafedb846e0dceb68c252b4ca8a1fe169e3c4696a0114e514ab82c",
+        "tests": "f8f991e15d8c67a2a323cd49a393282a2e728493687b3be9a0beb36f4d36b3ca"
+      },
+      "expected_failure": "test_grain_uniqueness",
+      "observed_failed_tests": [
+        "test_grain_uniqueness",
+        "test_idempotency"
+      ],
+      "observed_failed_components": [],
+      "checks": {
+        "matched_inputs": true,
+        "kept_reference": true,
+        "rejected_edit": false,
+        "passed": false
+      }
+    },
+    "dbt-inventory-turnover-analysis": {
+      "recorded_stage": "follow",
+      "reference_source": "pinned upstream",
+      "solve_sh_sha256": "7057bc59a9d8454649db5f6583175ac8530067c72c959d1e637c20743255e233",
+      "edit": "double",
+      "baseline": {
+        "tests": "0eefd24b4774d92a8a8746ed517fbc98f321924980f75a201f0b29cbeb8a9038",
+        "model": "rpt_inventory_turnover_analysis",
+        "key": null,
+        "sql_sha256": "4ae38a9afed6b2f23d724e4d6b1c3cd114b0162df0292810ceb8b5434a92338c",
+        "before": {
+          "distinct": null,
+          "rows": 313
+        },
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 10,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "double": {
+          "after": {
+            "distinct": null,
+            "rows": 314
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 10,
+          "reward": 1.0,
+          "skipped": 0
+        }
+      },
+      "candidate": {
+        "id": "dbt-inventory-turnover-analysis",
+        "exit": 0,
+        "before": {
+          "distinct": null,
+          "rows": 313
+        },
+        "double": {
+          "after": {
+            "distinct": null,
+            "rows": 314
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 1,
+          "failed": 1,
+          "passed": 10,
+          "reward": 0.0,
+          "skipped": 0
+        },
+        "key": null,
+        "model": "rpt_inventory_turnover_analysis",
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 11,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "solve": 0,
+        "sql_sha256": "4ae38a9afed6b2f23d724e4d6b1c3cd114b0162df0292810ceb8b5434a92338c",
+        "tests": "041fdad3c72ef388bbfed6ce0327836c070c7338e14596bd9b030e34be613911"
+      },
+      "expected_failure": "test_unique_sku_warehouse_id",
+      "observed_failed_tests": [
+        "test_unique_sku_warehouse_id"
+      ],
+      "observed_failed_components": [],
+      "checks": {
+        "matched_inputs": true,
+        "kept_reference": true,
+        "rejected_edit": true,
+        "passed": true
+      }
+    },
+    "dbt-multi-warehouse-stock-rebalance": {
+      "recorded_stage": "hub",
+      "reference_source": "Hub v1",
+      "solve_sh_sha256": "048963a4b81747b21f49bd0f9132dcca26b55c2830b21532370925ce9426f064",
+      "edit": "collapse",
+      "baseline": {
+        "tests": "0970e7a6dcb6baa2224c8ce5245043260546e2889ca279b988fdba3595e1e905",
+        "model": "rpt_warehouse_rebalancing",
+        "key": "variant_id",
+        "sql_sha256": "65710b899bd7bce1872fd8e5800e92e4259d884f586a56fc1c853654d8a81abe",
+        "before": {
+          "distinct": 1220,
+          "rows": 1220
+        },
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 1,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "collapse": {
+          "after": {
+            "distinct": 1,
+            "rows": 1220
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 1,
+          "reward": 1.0,
+          "skipped": 0
+        }
+      },
+      "candidate": {
+        "id": "dbt-multi-warehouse-stock-rebalance",
+        "exit": 0,
+        "before": {
+          "distinct": 1220,
+          "rows": 1220
+        },
+        "collapse": {
+          "after": {
+            "distinct": 1,
+            "rows": 1220
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 1,
+          "failed": 1,
+          "passed": 0,
+          "reward": 0.0,
+          "skipped": 0
+        },
+        "key": "variant_id",
+        "model": "rpt_warehouse_rebalancing",
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 1,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "solve": 0,
+        "sql_sha256": "65710b899bd7bce1872fd8e5800e92e4259d884f586a56fc1c853654d8a81abe",
+        "tests": "44a48f54bc01dfedaf79fb95847d9723fdb0b7bdaa56502a51593751ebc0fd6b"
+      },
+      "expected_failure": "component_3_row_count",
+      "observed_failed_tests": [
+        "test_solution"
+      ],
+      "observed_failed_components": [
+        "component_3_row_count"
+      ],
+      "checks": {
+        "matched_inputs": true,
+        "kept_reference": true,
+        "rejected_edit": true,
+        "passed": true
+      }
+    },
+    "dbt-order-interval-metrics": {
+      "recorded_stage": "follow",
+      "reference_source": "pinned upstream",
+      "solve_sh_sha256": "fe8cc368dda2d6a90f829bb4ae84852843d575a96525eb84ef459a1515681250",
+      "edit": "pair",
+      "baseline": {
+        "tests": "103ffe96e480aec8614bfad993f7d7616567c147c3f4abf81aef80e0b73ef535",
+        "model": "customer_order_intervals",
+        "key": "customer_id",
+        "sql_sha256": "950a1f041136e457ae10e9ec3401c1cf6518843f7835d8068fcd635cfd583a68",
+        "before": {
+          "distinct": 143,
+          "rows": 143
+        },
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 63,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "pair": {
+          "after": {
+            "distinct": 142,
+            "rows": 143
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 63,
+          "reward": 1.0,
+          "skipped": 0
+        }
+      },
+      "candidate": {
+        "id": "dbt-order-interval-metrics",
+        "exit": 0,
+        "before": {
+          "distinct": 143,
+          "rows": 143
+        },
+        "key": "customer_id",
+        "model": "customer_order_intervals",
+        "pair": {
+          "after": {
+            "distinct": 142,
+            "rows": 143
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 1,
+          "failed": 1,
+          "passed": 63,
+          "reward": 0.0,
+          "skipped": 0
+        },
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 64,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "solve": 0,
+        "sql_sha256": "950a1f041136e457ae10e9ec3401c1cf6518843f7835d8068fcd635cfd583a68",
+        "tests": "9b6dcf66e7b791073a949c8f58742ecb53fca9835f1e49d8b19f520bfc279c61"
+      },
+      "expected_failure": "test_unique_customer_id",
+      "observed_failed_tests": [
+        "TestPhase3Data::test_unique_customer_id"
+      ],
+      "observed_failed_components": [],
+      "checks": {
+        "matched_inputs": true,
+        "kept_reference": true,
+        "rejected_edit": true,
+        "passed": true
+      }
+    },
+    "dbt-product-return-analysis": {
+      "recorded_stage": "hub",
+      "reference_source": "Hub v1",
+      "solve_sh_sha256": "5fa988defe48ef8d996d53922aa084a47463207b47f3cf0acacb0c3d486125f1",
+      "edit": "collapse",
+      "baseline": {
+        "tests": "7ab04a0a36b7d1a01f3fb2c416ed72dc5751724fd241b37cd48e533b6dfd41ad",
+        "model": "rpt_product_returns",
+        "key": "product_id",
+        "sql_sha256": "ac539b63d97c8ee33777de1f3980f2e834cf2386ceeb043a1a6a831d5c81e86a",
+        "before": {
+          "distinct": 442,
+          "rows": 442
+        },
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 1,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "collapse": {
+          "after": {
+            "distinct": 1,
+            "rows": 442
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 1,
+          "reward": 1.0,
+          "skipped": 0
+        }
+      },
+      "candidate": {
+        "id": "dbt-product-return-analysis",
+        "exit": 0,
+        "before": {
+          "distinct": 442,
+          "rows": 442
+        },
+        "collapse": {
+          "after": {
+            "distinct": 1,
+            "rows": 442
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 1,
+          "failed": 1,
+          "passed": 0,
+          "reward": 0.0,
+          "skipped": 0
+        },
+        "key": "product_id",
+        "model": "rpt_product_returns",
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 1,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "solve": 0,
+        "sql_sha256": "ac539b63d97c8ee33777de1f3980f2e834cf2386ceeb043a1a6a831d5c81e86a",
+        "tests": "923465f13fa283721a8efcd1afa1be34c391f6e54589badc9ce27ba033a1235c"
+      },
+      "expected_failure": "component_3_row_count",
+      "observed_failed_tests": [
+        "test_solution"
+      ],
+      "observed_failed_components": [
+        "component_3_row_count"
+      ],
+      "checks": {
+        "matched_inputs": true,
+        "kept_reference": true,
+        "rejected_edit": true,
+        "passed": true
+      }
+    },
+    "dbt-product-sales-velocity": {
+      "recorded_stage": "hub",
+      "reference_source": "Hub v1",
+      "solve_sh_sha256": "35299f01cf47d729f8023c683413d28d77fb351b073ba3cad0df06d7a3ed2a74",
+      "edit": "collapse",
+      "baseline": {
+        "tests": "d24e09831419cddbdd6f2d7cc3c52634bf77f3aa00072d72b8d64f6ed2c4adfd",
+        "model": "product_sales_velocity",
+        "key": "product_id",
+        "sql_sha256": "a7e3e3e77b87b5ad4aeadbf5490fb3f3037d1b6dbbcc013551b942f890414ca1",
+        "before": {
+          "distinct": 274,
+          "rows": 274
+        },
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 60,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "collapse": {
+          "after": {
+            "distinct": 1,
+            "rows": 274
+          },
+          "applied": true,
+          "build": 0,
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 60,
+          "reward": 1.0,
+          "skipped": 0
+        }
+      },
+      "candidate": {
+        "id": "dbt-product-sales-velocity",
+        "exit": 0,
+        "before": {
+          "distinct": 274,
+          "rows": 274
+        },
+        "collapse": {
+          "after": {
+            "distinct": 1,
+            "rows": 274
+          },
+          "applied": true,
+          "build": 0,
+          "errors": 0,
+          "exit": 1,
+          "failed": 1,
+          "passed": 60,
+          "reward": 0.0,
+          "skipped": 0
+        },
+        "key": "product_id",
+        "model": "product_sales_velocity",
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 61,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "solve": 0,
+        "sql_sha256": "a7e3e3e77b87b5ad4aeadbf5490fb3f3037d1b6dbbcc013551b942f890414ca1",
+        "tests": "f1523d0690927bb410327cae447dc5911b46fd33be6d0374cab5ddde85c64081"
+      },
+      "expected_failure": "test_unique_product_id",
+      "observed_failed_tests": [
+        "TestDataQuality::test_unique_product_id"
+      ],
+      "observed_failed_components": [],
+      "checks": {
+        "matched_inputs": true,
+        "kept_reference": true,
+        "rejected_edit": true,
+        "passed": true
+      }
+    },
+    "dbt-warehouse-fulfillment-analytics": {
+      "recorded_stage": "hub",
+      "reference_source": "Hub v1",
+      "solve_sh_sha256": "6565d3d2a9451d3377888aa80b8cc049ab9070fc960edfe58ba8c4d9d7d4bdfb",
+      "edit": "collapse",
+      "baseline": {
+        "tests": "19a84bc673f1c5a0ea9d87d54ee905cb67849b0a57e055640fecc56dc863d585",
+        "model": "rpt_warehouse_fulfillment",
+        "key": "warehouse_id",
+        "sql_sha256": "0b6f1b21cceecd37006e3d7b733fa39a1d75a71304b005c8026fbac16ff75aba",
+        "before": {
+          "distinct": 5,
+          "rows": 5
+        },
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 1,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "collapse": {
+          "after": {
+            "distinct": 1,
+            "rows": 5
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 1,
+          "reward": 1.0,
+          "skipped": 0
+        }
+      },
+      "candidate": {
+        "id": "dbt-warehouse-fulfillment-analytics",
+        "exit": 0,
+        "before": {
+          "distinct": 5,
+          "rows": 5
+        },
+        "collapse": {
+          "after": {
+            "distinct": 1,
+            "rows": 5
+          },
+          "applied": true,
+          "errors": 0,
+          "exit": 1,
+          "failed": 1,
+          "passed": 0,
+          "reward": 0.0,
+          "skipped": 0
+        },
+        "key": "warehouse_id",
+        "model": "rpt_warehouse_fulfillment",
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 1,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "solve": 0,
+        "sql_sha256": "0b6f1b21cceecd37006e3d7b733fa39a1d75a71304b005c8026fbac16ff75aba",
+        "tests": "145347ce317580b23fe8c460c2e1d92e5c841f285df1cc071e6aabbec170fe17"
+      },
+      "expected_failure": "component_3_row_count",
+      "observed_failed_tests": [
+        "test_solution"
+      ],
+      "observed_failed_components": [
+        "component_3_row_count"
+      ],
+      "checks": {
+        "matched_inputs": true,
+        "kept_reference": true,
+        "rejected_edit": true,
+        "passed": true
+      }
+    },
+    "workforce-analytics": {
+      "recorded_stage": "hub",
+      "reference_source": "Hub v1",
+      "solve_sh_sha256": "3ca5cdb224bdfa734088b016b7bdafed4bf99a4d8416e385e8bb16345a344a5d",
+      "edit": "collapse",
+      "baseline": {
+        "tests": "e5bb7379d995ce3804e7d78eeb5de70b78832aa1358d5990d18798646851d182",
+        "model": "dim_hr__employees",
+        "key": "employee_key",
+        "sql_sha256": "049df6910cd56a7d038390fec7eda8c3059c9e0549e2d1eb1e15a7ba9e87b65e",
+        "before": {
+          "distinct": 187,
+          "rows": 187
+        },
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 134,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "collapse": {
+          "after": {
+            "distinct": 1,
+            "rows": 187
+          },
+          "applied": true,
+          "build": 0,
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 134,
+          "reward": 1.0,
+          "skipped": 0
+        }
+      },
+      "candidate": {
+        "id": "workforce-analytics",
+        "exit": 0,
+        "before": {
+          "distinct": 187,
+          "rows": 187
+        },
+        "collapse": {
+          "after": {
+            "distinct": 1,
+            "rows": 187
+          },
+          "applied": true,
+          "build": 0,
+          "errors": 0,
+          "exit": 1,
+          "failed": 1,
+          "passed": 133,
+          "reward": 0.0,
+          "skipped": 0
+        },
+        "key": "employee_key",
+        "model": "dim_hr__employees",
+        "reference": {
+          "errors": 0,
+          "exit": 0,
+          "failed": 0,
+          "passed": 134,
+          "reward": 1.0,
+          "skipped": 0
+        },
+        "solve": 0,
+        "sql_sha256": "049df6910cd56a7d038390fec7eda8c3059c9e0549e2d1eb1e15a7ba9e87b65e",
+        "tests": "8606e48ebe4bbfc2909bf91a714c782ba8e554877fcf0a8009b2c20cdf84e2f1"
+      },
+      "expected_failure": "test_dim_employees_unique_keys",
+      "observed_failed_tests": [
+        "TestPhase3DimensionTables::test_dim_employees_unique_keys"
+      ],
+      "observed_failed_components": [],
+      "checks": {
+        "matched_inputs": true,
+        "kept_reference": true,
+        "rejected_edit": true,
+        "passed": true
+      }
+    }
+  }
+}

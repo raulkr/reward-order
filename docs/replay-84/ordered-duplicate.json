@@ -1,0 +1,90 @@
+{
+  "task": "dbt-inventory-stockout-risk",
+  "method": "Secondary control only. Sort the reference output on all columns before selecting a row to repeat. Each verifier runs from a fresh image. No agent outputs were changed.",
+  "dataset_sha256": "de31878dba7e5a9aad85dc8276820b0a20ab593aed46ff93dfbbbdb6007ec995",
+  "patch_sha256": "786be023db2e27e6155f2fc8057901ad2b722104c11b541b9c39764d9a63ae8e",
+  "primary_selector": "select * from audit_rows limit 1",
+  "secondary_selector": "select * from audit_rows order by all limit 1",
+  "primary_helper_sha256": "2e529b5eae60e321ca9ca59e236394c62a03e265285b660061ca4618f840012c",
+  "secondary_helper_sha256": "03c30d2d8955462d2be957329bc9c3931b28741d0c6eb00fe0fc80d6ee90b2ce",
+  "baseline": {
+    "id": "dbt-inventory-stockout-risk",
+    "exit": 0,
+    "before": {
+      "distinct": null,
+      "rows": 2102
+    },
+    "double": {
+      "after": {
+        "distinct": null,
+        "rows": 2103
+      },
+      "applied": true,
+      "errors": 0,
+      "exit": 0,
+      "failed": 0,
+      "passed": 18,
+      "reward": 1.0,
+      "skipped": 0
+    },
+    "key": null,
+    "model": "fct_stockout_risk",
+    "reference": {
+      "errors": 0,
+      "exit": 0,
+      "failed": 0,
+      "passed": 18,
+      "reward": 1.0,
+      "skipped": 0
+    },
+    "solve": 0,
+    "sql_sha256": "973cce9fe2eafedb846e0dceb68c252b4ca8a1fe169e3c4696a0114e514ab82c",
+    "tests": "db04437054c896a81f932ac8f6a734c616038b98b2d89fc6d51ee892d72065bc",
+    "failed_tests": []
+  },
+  "candidate": {
+    "id": "dbt-inventory-stockout-risk",
+    "exit": 0,
+    "before": {
+      "distinct": null,
+      "rows": 2102
+    },
+    "double": {
+      "after": {
+        "distinct": null,
+        "rows": 2103
+      },
+      "applied": true,
+      "errors": 0,
+      "exit": 1,
+      "failed": 1,
+      "passed": 17,
+      "reward": 0.0,
+      "skipped": 0
+    },
+    "key": null,
+    "model": "fct_stockout_risk",
+    "reference": {
+      "errors": 0,
+      "exit": 0,
+      "failed": 0,
+      "passed": 18,
+      "reward": 1.0,
+      "skipped": 0
+    },
+    "solve": 0,
+    "sql_sha256": "973cce9fe2eafedb846e0dceb68c252b4ca8a1fe169e3c4696a0114e514ab82c",
+    "tests": "f8f991e15d8c67a2a323cd49a393282a2e728493687b3be9a0beb36f4d36b3ca",
+    "failed_tests": [
+      "test_grain_uniqueness"
+    ]
+  },
+  "checks": {
+    "baseline_verified": true,
+    "candidate_verified": true,
+    "matched_inputs": true,
+    "references_pass": true,
+    "baseline_accepts_duplicate": true,
+    "candidate_rejects_only_expected": true
+  }
+}

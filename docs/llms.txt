@@ -1,5 +1,15 @@
 # Reward Order
 
+## Replaying 84 real agent attempts
+
+[Explore all 84 attempts](https://raulkr.github.io/reward-order/replay-84/) · [JSON](https://raulkr.github.io/reward-order/replay-84/results.json) · [CSV](https://raulkr.github.io/reward-order/replay-84/results.csv) · [Method and code](https://github.com/raulkr/reward-order/tree/v0.7.0/audits/replay-84) · [GitHub run](https://github.com/raulkr/reward-order/actions/runs/50772176030)
+
+We reconstructed 84 Data Engineering Bench attempts from two public submissions and ran 14 grader fixes against them. **None of 83 comparable scores changed.** All 55 passes and 28 comparable failures kept their grades. We excluded one archived setup error. The 14 deliberately broken examples lost credit in a separate experiment. These results measure the effect of the fixes on this sample. They do not establish whether each submission was correct.
+
+- [Pre-replay plan](https://github.com/raulkr/reward-order/blob/40d1233/audits/replay-84/PROTOCOL.md)
+- [Separate reference controls](https://raulkr.github.io/reward-order/replay-84/controls.json) and [ordered duplicate repeat](https://raulkr.github.io/reward-order/replay-84/ordered-duplicate.json)
+- [Setup error diagnostic](https://raulkr.github.io/reward-order/replay-84/profile.json)
+
 ## GitHub Action and a 100-grader holdout
 
 The frozen checks flagged 14 of 100 new Harbor graders. Review confirmed that 11 gave full credit to wrong answers. Three runs were incomplete and 83 produced no flag. Neither repair generator proposed a patch. The [Python replay](https://github.com/raulkr/reward-order/actions/runs/50758640565) and [data and logic replay](https://github.com/raulkr/reward-order/actions/runs/50759752026) on GitHub Actions matched 100 of 100 local records exactly, including comparisons of incomplete runs. Selected sample from four packages, with 310 previous task IDs excluded. The unit of analysis is a grader. A flag requires review. The CLI can report an incomplete run when some tasks could not be scored.

@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Replaying 84 agent attempts · Reward Order</title>
+<meta name="description" content="We reconstructed 84 public Data Engineering Bench attempts and ran the original and patched Harbor graders on each. Inspect every comparison and the controls.">
+<link rel="canonical" href="https://raulkr.github.io/reward-order/replay-84/">
+<link rel="alternate" type="application/json" href="results.json">
+<link rel="icon" href="data:,">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Dataset","name":"Paired verifier replay on 84 Data Engineering Bench attempts","version":"0.7.0","datePublished":"2026-12-21","url":"https://raulkr.github.io/reward-order/replay-84/","description":"14 verifier patches, {{comparable}} comparable trials and {{changed}} observed changes to binary scores. Reconstructed from public agent trajectories.","creator":{"@type":"Organization","name":"Reward Order","url":"https://github.com/raulkr/reward-order"},"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://raulkr.github.io/reward-order/replay-84/results.csv"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://raulkr.github.io/reward-order/replay-84/results.json"}]}
+</script>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172d26;--red:#b23720;--quiet:#52625b;--rule:#c6ccc4;--bg:#f8f8f0;background:var(--bg);color:var(--ink);font:16px/1.54 system-ui,sans-serif;font-variant-numeric:tabular-nums;scroll-padding-top:1.2rem}
+body,h1,h2,h3,p,figure,ul{margin:0}
+body{width:min(1160px,91%);margin:auto}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover,summary:hover,.brand:hover,button:hover{color:var(--red)}
+:focus-visible{outline:3px solid var(--red);outline-offset:4px}
+header,nav,.brand,footer,.caption,.legend,.filters,.links,.band{display:flex;align-items:center}
+header,footer,.caption{justify-content:space-between}
+header{border-bottom:1px solid var(--ink);padding:21px 0}
+nav,.links,.legend{gap:22px;flex-wrap:wrap;font-size:14px}
+.brand{font-weight:730;letter-spacing:-.035em;gap:10px;text-decoration:none;font-size:21px}
+.brand svg{width:29px}
+.intro{padding:clamp(30px,5vw,60px) 0 32px}
+.kicker,.caption,.mini,.cols{font-size:12px;font-weight:690;letter-spacing:.105em;text-transform:uppercase}
+.kicker,.hot{color:var(--red)}
+h1,h2,h3,.metric{font-family:Georgia,serif;font-weight:400;line-height:1.03;letter-spacing:-.044em}
+h1{font-size:clamp(43px,5.9vw,78px);max-width:990px;margin:15px 0 21px;text-wrap:balance}
+h2{font-size:clamp(32px,4vw,47px)}
+h3{font-size:28px}
+.intro p{font-size:clamp(17px,1.7vw,21px);max-width:800px;line-height:1.48}
+p+p{margin-top:13px}
+.graph{border-top:2px solid;padding:16px 0 24px}
+.caption{margin-bottom:20px}
+.caption span{color:var(--quiet);text-transform:none;letter-spacing:0;font-weight:470;font-size:14px}
+.band{gap:18px;padding:6px 0}
+.band b{font-size:15px;width:95px;flex:none}
+.grid{display:grid;grid-template-columns:repeat(42,minmax(0,1fr));align-items:center;gap:3px;flex:1}
+.mark{aspect-ratio:1/1.5;width:100%;display:inline-block;background:var(--ink);position:relative;transition:transform .13s ease;animation:rise .32s ease backwards;animation-delay:calc(var(--i,0)*9ms)}
+.mark:nth-child(3n){clip-path:inset(0 0 0 0);margin-right:0}.grid .mark:nth-child(3n+2){transform:translateX(-1px)}.grid .mark:nth-child(3n){transform:translateX(-2px)}
+.mark.fail{background:none;border:1px solid var(--ink)}
+.mark.fail:after{content:"";position:absolute;background:var(--ink);width:54%;height:1px;left:23%;top:50%}
+.mark.execution_error,.mark.baseline_mismatch{background:repeating-linear-gradient(130deg,var(--bg) 0,var(--bg) 3px,var(--red) 3px,var(--red) 5px);border:1px solid var(--red)}
+.mark.lost,.mark.gained{background:var(--red)}
+.grid .mark:hover,.grid .mark:focus-visible{transform:scaleY(1.26);outline:2px solid var(--red);outline-offset:1px;z-index:2}
+.legend{margin:20px 0 0 113px;gap:9px 27px}
+.legend span{display:flex;align-items:center;gap:7px}
+.legend .mark{width:11px;animation:none}
+#cue{margin:14px 0 0 113px;font-size:14px;color:var(--quiet);min-height:1.6em}
+.grid2{display:grid;grid-template-columns:1fr 1.48fr;gap:7%;align-items:start}
+.section{border-top:1px solid var(--ink);padding:34px 0 44px}
+.section h2,.section h3{margin-bottom:16px}
+.section p{max-width:68ch}
+small,.fine,.id{display:block;color:var(--quiet);font-size:14px;line-height:1.52}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{text-align:left;font-weight:590}
+th,td{border-bottom:1px solid var(--rule);padding:11px 6px 11px 0}
+th:not(:first-child),td{text-align:right}
+thead{color:var(--quiet);font-size:13px}
+.fine{margin-top:12px}
+.filters{margin:25px 0 16px;gap:10px;flex-wrap:wrap}
+input,select,button{border:1px solid #959f98;border-radius:3px;background:transparent;color:inherit;padding:9px 10px;font:inherit;font-size:15px;max-width:100%;min-width:0}
+input{flex:1;min-width:165px}
+select,button{cursor:pointer}
+#clear-all{border:0;text-decoration:underline;text-underline-offset:4px}
+#count{font-size:14px;color:var(--quiet);margin-bottom:14px}
+.cols,summary{display:grid;grid-template-columns:1.5fr .9fr .75fr .7fr .85fr 18px;gap:15px;align-items:center}
+.cols{border-block:1px solid var(--ink);padding:10px 0;color:var(--quiet)}
+summary{font-size:15px;list-style:none;cursor:pointer;padding:13px 0}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:21px;line-height:1}
+details[open] summary:after{content:"−"}
+details{border-bottom:1px solid var(--rule)}
+details[open]{border-block:1px solid var(--ink)}
+details:target{box-shadow:-3px 0 0 var(--red);padding-left:12px}
+.verdict{font-size:14px}
+.verdict:not(.pass):not(.fail){font-weight:660;color:var(--red)}
+.pair{white-space:nowrap}
+code{font-size:13px;overflow-wrap:anywhere}
+.record{display:grid;grid-template-columns:1fr 1.45fr;gap:7%;padding:12px 14px 25px 0;font-size:15px;animation:rise .18s ease}
+.record>*{min-width:0}
+.record p{margin:8px 0 14px}
+.record table{font-size:14px}
+.record thead th{padding-top:0}
+.method{display:grid;grid-template-columns:repeat(3,1fr);gap:5%}
+.method p{color:#33483f}
+.method a{font-size:14px}
+.links{margin-top:21px}
+footer{border-top:2px solid;padding:24px 0 40px;font-size:14px}
+@keyframes rise{from{opacity:0;transform:translateY(4px)}}
+@media(max-width:890px){
+.grid2,.record,.method{grid-template-columns:1fr;gap:24px}
+.grid{grid-template-columns:repeat(21,minmax(0,1fr));gap:5px 4px}
+.mark{aspect-ratio:1/1.08}
+.cols,summary{grid-template-columns:1.35fr .8fr .6fr .6fr .8fr 18px;gap:7px}
+.filters{display:grid;grid-template-columns:1fr 1fr}
+.filters input{grid-column:1/-1;min-width:0}
+}
+@media(max-width:630px){
+header{padding:13px 0}
+.brand{font-size:17px;gap:6px}
+.brand svg{width:22px}
+nav{gap:12px;font-size:13px}
+nav a:first-child,.cols,.caption span{display:none}
+.intro{padding-bottom:22px}
+.kicker{font-size:10px;letter-spacing:.06em}
+.band{display:block}
+.grid{margin-top:6px;gap:5px 3px}
+.mark{aspect-ratio:1/1.6}
+#cue,.legend{margin-left:0;font-size:13px}
+#cue{min-height:3em}
+.legend{gap:6px 13px}
+.caption{margin-bottom:10px}
+.section{padding:26px 0}
+.filters{gap:8px}
+.filters select:first-of-type{grid-column:1/-1}
+summary{grid-template-columns:1.45fr 1fr auto 14px;gap:5px 8px;font-size:14px}
+summary>span:first-child{grid-column:1/3;font-weight:600}
+summary:after{grid-column:4;grid-row:1}
+summary>code{grid-column:3;grid-row:1}
+.pair{text-align:center}
+.verdict{grid-column:3/5;text-align:right;font-size:13px}
+td,th,table,.record table{font-size:13px}
+table th:first-child{max-width:125px}
+.record{padding-right:0}
+footer{display:block}
+}
+@media(max-width:368px){
+.grid2 table td,.grid2 table th{font-size:12px;padding-right:3px}
+.grid2 table th:first-child{overflow-wrap:anywhere}
+nav{gap:8px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{nav,.filters,#cue,#clear-all,.record{display:none}.mark{print-color-adjust:exact}details{break-inside:avoid}}
+</style>
+</head><body id="top">
+<header><a class="brand" href="../"><svg viewBox="0 0 30 26" aria-hidden="true"><path d="M1 3H29M1 13H18M1 23H29" stroke="#172420" stroke-width="4"/><circle cx="25" cy="13" r="4" fill="#b6351f"/></svg>Reward Order</a>
+<nav><a href="#method">Method</a><a href="results.csv">CSV ↓</a><a href="results.json">JSON ↓</a><a href="{{analysis}}">Code ↗</a></nav></header>
+<main>
+<section class="intro">
+<div class="kicker">Study 06 &nbsp; / &nbsp; Data Engineering Bench <span style="white-space:nowrap">&nbsp; / &nbsp; 21 Dec 2026</span></div>
+<h1>Did 14 grader fixes change any agent scores?</h1>
+<p><strong class="hot">None of the {{comparable}} comparable scores changed.</strong> We reconstructed all 84 projects and graded each twice. We excluded one attempt because the archived tests failed during setup.</p>
+</section>
+<figure class="graph">
+<figcaption class="caption">84 archived attempts <span>Each group of three covers one task. Select a mark for the tests.</span></figcaption>
+{{marks}}
+<div class="legend"><span><i class="mark pass"></i> {{unchanged_pass}} kept a passing grade</span>
+<span><i class="mark fail"></i> {{unchanged_fail}} kept a failing grade</span>
+<span><i class="mark execution_error"></i> 1 excluded</span></div>
+<div id="cue">Select an attempt to inspect its original and patched grades.</div>
+</figure>
+
+<section class="grid2 section">
+<div><h2>Which scores could change?</h2>
+<p>The fixes add checks for missing or repeated records. The {{original_passes}} passing attempts across {{tasks_with_pass}} tasks had credit to lose. All kept it. On the other {{tasks_without_pass}} tasks, every comparable attempt already scored zero.</p>
+<p>No comparable attempt failed a new test or failed at a different line in the grader. Seven fixes added standalone tests. All {{added_test_cases}} extra test cases passed, including {{added_tests_on_rejections}} on attempts that failed elsewhere.</p>
+</div>
+<div><table><thead><tr><th>Submission</th><th>Archive</th><th>Original</th><th>Patched</th><th>Changed</th></tr></thead>
+<tbody>{{totals}}</tbody></table>
+<p class="fine">Entries show passes / attempts. The archive includes all 84 raw Harbor grades. Both replay columns use only comparable pairs. No leaderboard was updated.</p>
+<p class="fine">In <a href="#t-d794925c-8ef4-465d-860b-b8a9b929f338">one lifetime value forecast</a>, five archived tests errored during setup. Both replays ran the tests and failed reconciliation. All three scores were zero. A <a href="profile.json">separate replay</a> restored the recorded dbt profile setting and reproduced the original setup errors. Neither grader could assess the answer.</p></div>
+</section>
+<section class="grid2 section">
+<div><h2>A grader gap can be real and go unused.</h2>
+<p>In a separate check, we gave all 1,035 rows in a customer risk report the same customer ID. The original grader awarded full credit. The patch rejected it. <a href="#risk">All six real attempts</a> on that task passed both graders.</p></div>
+<div><h3>14 deliberately broken reports</h3>
+<p>We reused one known defect per task from our <a href="../harbor-repairs/">repair study</a>. All 14 clean examples still passed and all 14 edited examples lost credit. In {{controls}} of 14, only the intended check failed.</p>
+<p>For stockout risk, the original way of choosing a row to duplicate also triggered a consistency check. We repeated both runs with the row chosen in a fixed order. The old grader accepted 2,103 rows in place of 2,102. Only the new check rejected the extra row.</p>
+<div class="links"><a href="controls.json">All controls ↓</a><a href="ordered-duplicate.json">Stockout repeat ↓</a></div>
+</div>
+</section>
+<section class="section" id="method">
+<div class="method">
+<div><h3>What ran automatically</h3>
+<p>A GitHub workflow fetched 84 archives, reconstructed {{project_files}} files and ran 168 isolated grading sessions in under nine minutes. Each pair used the same files. We used no new model calls.</p>
+<p>We repeated {{local}} pairs locally. All matched the hosted scores and per-test outcomes.</p>
+<div class="links"><a href="{{workflow}}">GitHub run ↗</a><a href="{{analysis}}">Reproduce ↗</a></div></div>
+<div><h3>What needed judgment</h3>
+<p>No archive had a usable final workspace. We wrote an adapter for each agent. We recovered 58 projects from file operations and literal writes. For the other 26 we reviewed scripted edits and ran them in isolation. Two tasks needed a build step before grading. We required the original grader to reproduce the archived score and each test outcome.</p>
+<div class="links"><a href="{{protocol}}">Study plan ↗</a><a href="{{patches}}">14 patches ↗</a></div></div>
+<div><h3>What remains unknown</h3>
+<p>Matching the archived tests cannot prove that every file was identical or every passing answer was correct. Six attempts per task from two submissions tell us little about rarer failures. The deliberately broken reports are separate from the 84.</p>
+</div></div>
+</section>
+<section class="section" id="attempts">
+<h2 id="risk">Inspect an attempt</h2>
+<p>Open any row for its rule, archived results, paired test counts and source links.</p>
+<form class="filters" id="filters">
+<input type="search" aria-label="Search by task, test or trial ID" placeholder="Find a task, test or trial ID" id="q">
+<select id="task" aria-label="Task"><option value="">All 14 tasks</option>{{tasks}}</select>
+<select id="agent" aria-label="Submission"><option value="">Both agents</option><option value="jitto-build">Jitto Build</option><option value="data-agent">data-agent</option></select>
+<select id="outcome" aria-label="Result"><option value="">All results</option>{{outcomes}}</select>
+<button type="button" id="clear-all">Reset</button>
+</form>
+<p id="count" aria-live="polite">84 of 84 attempts</p>
+<div class="cols"><span>Task</span><span>Submission</span><span>Trial ID</span><span>Old → New</span><span>Result</span></div>
+{{records}}
+</section></main>
+<footer><a href="#top">↑ Back to top</a>
+<div class="links"><a href="results.csv">CSV</a><a href="results.json">JSON</a><a href="https://github.com/raulkr/reward-order/releases/tag/v0.7.0">Release v0.7.0 ↗</a></div></footer>
+<script>
+(() => {
+  const byId = id => document.getElementById(id);
+  const rows = Array.from(document.querySelectorAll('details'));
+  const filters = byId('filters');
+  const fields = ['task','agent','outcome'];
+  const cue = byId('cue'), prompt = cue.textContent;
+  function apply(){
+    const q = byId('q').value.trim().toLowerCase();
+    let n = 0;
+    for (const row of rows){
+      const text = row.textContent+' '+row.dataset.task+' '+row.dataset.agent;
+      row.hidden = !(text.toLowerCase().includes(q) && fields.every(f => !byId(f).value || row.dataset[f] === byId(f).value));
+      if (!row.hidden) n++;
+    }
+    byId('count').textContent = n+' of '+rows.length+' attempts'+(n ? '' : ' · Try a different filter.');
+  }
+  function clear(){filters.reset();apply()}
+  function locate(){
+    if(location.hash==='#risk'){
+      clear();
+      byId('task').value='dbt-customer-risk-scoring';
+      apply();
+      byId('attempts').scrollIntoView();
+      return;
+    }
+    if(!location.hash.startsWith('#t-'))return;
+    const row=byId(location.hash.slice(1));
+    if(!row)return;
+    if(row.hidden)clear();
+    row.open=true;
+    row.querySelector('summary').focus({preventScroll:true});
+    row.scrollIntoView();
+  }
+  filters.addEventListener('input',apply);
+  filters.addEventListener('change',apply);
+  filters.addEventListener('submit',event=>{event.preventDefault();apply()});
+  byId('clear-all').addEventListener('click',clear);
+  document.querySelectorAll('.grid .mark').forEach(mark=>{
+    ['mouseenter','focus'].forEach(ev=>mark.addEventListener(ev,()=>cue.textContent=mark.title));
+    ['mouseleave','blur'].forEach(ev=>mark.addEventListener(ev,()=>cue.textContent=prompt));
+  });
+  document.querySelectorAll('a[href^="#t-"],a[href="#risk"]').forEach(link=>link.addEventListener('click',ev=>{
+    if(location.hash===link.hash){ev.preventDefault();locate()}
+  }));
+  window.addEventListener('hashchange',locate);
+  locate();
+})();
+</script></body></html>

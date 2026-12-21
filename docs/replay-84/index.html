@@ -1,0 +1,1009 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Replaying 84 agent attempts · Reward Order</title>
+<meta name="description" content="We reconstructed 84 public Data Engineering Bench attempts and ran the original and patched Harbor graders on each. Inspect every comparison and the controls.">
+<link rel="canonical" href="https://raulkr.github.io/reward-order/replay-84/">
+<link rel="alternate" type="application/json" href="results.json">
+<link rel="icon" href="data:,">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Dataset","name":"Paired verifier replay on 84 Data Engineering Bench attempts","version":"0.7.0","datePublished":"2026-12-21","url":"https://raulkr.github.io/reward-order/replay-84/","description":"14 verifier patches, 83 comparable trials and 0 observed changes to binary scores. Reconstructed from public agent trajectories.","creator":{"@type":"Organization","name":"Reward Order","url":"https://github.com/raulkr/reward-order"},"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://raulkr.github.io/reward-order/replay-84/results.csv"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://raulkr.github.io/reward-order/replay-84/results.json"}]}
+</script>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172d26;--red:#b23720;--quiet:#52625b;--rule:#c6ccc4;--bg:#f8f8f0;background:var(--bg);color:var(--ink);font:16px/1.54 system-ui,sans-serif;font-variant-numeric:tabular-nums;scroll-padding-top:1.2rem}
+body,h1,h2,h3,p,figure,ul{margin:0}
+body{width:min(1160px,91%);margin:auto}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover,summary:hover,.brand:hover,button:hover{color:var(--red)}
+:focus-visible{outline:3px solid var(--red);outline-offset:4px}
+header,nav,.brand,footer,.caption,.legend,.filters,.links,.band{display:flex;align-items:center}
+header,footer,.caption{justify-content:space-between}
+header{border-bottom:1px solid var(--ink);padding:21px 0}
+nav,.links,.legend{gap:22px;flex-wrap:wrap;font-size:14px}
+.brand{font-weight:730;letter-spacing:-.035em;gap:10px;text-decoration:none;font-size:21px}
+.brand svg{width:29px}
+.intro{padding:clamp(30px,5vw,60px) 0 32px}
+.kicker,.caption,.mini,.cols{font-size:12px;font-weight:690;letter-spacing:.105em;text-transform:uppercase}
+.kicker,.hot{color:var(--red)}
+h1,h2,h3,.metric{font-family:Georgia,serif;font-weight:400;line-height:1.03;letter-spacing:-.044em}
+h1{font-size:clamp(43px,5.9vw,78px);max-width:990px;margin:15px 0 21px;text-wrap:balance}
+h2{font-size:clamp(32px,4vw,47px)}
+h3{font-size:28px}
+.intro p{font-size:clamp(17px,1.7vw,21px);max-width:800px;line-height:1.48}
+p+p{margin-top:13px}
+.graph{border-top:2px solid;padding:16px 0 24px}
+.caption{margin-bottom:20px}
+.caption span{color:var(--quiet);text-transform:none;letter-spacing:0;font-weight:470;font-size:14px}
+.band{gap:18px;padding:6px 0}
+.band b{font-size:15px;width:95px;flex:none}
+.grid{display:grid;grid-template-columns:repeat(42,minmax(0,1fr));align-items:center;gap:3px;flex:1}
+.mark{aspect-ratio:1/1.5;width:100%;display:inline-block;background:var(--ink);position:relative;transition:transform .13s ease;animation:rise .32s ease backwards;animation-delay:calc(var(--i,0)*9ms)}
+.mark:nth-child(3n){clip-path:inset(0 0 0 0);margin-right:0}.grid .mark:nth-child(3n+2){transform:translateX(-1px)}.grid .mark:nth-child(3n){transform:translateX(-2px)}
+.mark.fail{background:none;border:1px solid var(--ink)}
+.mark.fail:after{content:"";position:absolute;background:var(--ink);width:54%;height:1px;left:23%;top:50%}
+.mark.execution_error,.mark.baseline_mismatch{background:repeating-linear-gradient(130deg,var(--bg) 0,var(--bg) 3px,var(--red) 3px,var(--red) 5px);border:1px solid var(--red)}
+.mark.lost,.mark.gained{background:var(--red)}
+.grid .mark:hover,.grid .mark:focus-visible{transform:scaleY(1.26);outline:2px solid var(--red);outline-offset:1px;z-index:2}
+.legend{margin:20px 0 0 113px;gap:9px 27px}
+.legend span{display:flex;align-items:center;gap:7px}
+.legend .mark{width:11px;animation:none}
+#cue{margin:14px 0 0 113px;font-size:14px;color:var(--quiet);min-height:1.6em}
+.grid2{display:grid;grid-template-columns:1fr 1.48fr;gap:7%;align-items:start}
+.section{border-top:1px solid var(--ink);padding:34px 0 44px}
+.section h2,.section h3{margin-bottom:16px}
+.section p{max-width:68ch}
+small,.fine,.id{display:block;color:var(--quiet);font-size:14px;line-height:1.52}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{text-align:left;font-weight:590}
+th,td{border-bottom:1px solid var(--rule);padding:11px 6px 11px 0}
+th:not(:first-child),td{text-align:right}
+thead{color:var(--quiet);font-size:13px}
+.fine{margin-top:12px}
+.filters{margin:25px 0 16px;gap:10px;flex-wrap:wrap}
+input,select,button{border:1px solid #959f98;border-radius:3px;background:transparent;color:inherit;padding:9px 10px;font:inherit;font-size:15px;max-width:100%;min-width:0}
+input{flex:1;min-width:165px}
+select,button{cursor:pointer}
+#clear-all{border:0;text-decoration:underline;text-underline-offset:4px}
+#count{font-size:14px;color:var(--quiet);margin-bottom:14px}
+.cols,summary{display:grid;grid-template-columns:1.5fr .9fr .75fr .7fr .85fr 18px;gap:15px;align-items:center}
+.cols{border-block:1px solid var(--ink);padding:10px 0;color:var(--quiet)}
+summary{font-size:15px;list-style:none;cursor:pointer;padding:13px 0}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:21px;line-height:1}
+details[open] summary:after{content:"−"}
+details{border-bottom:1px solid var(--rule)}
+details[open]{border-block:1px solid var(--ink)}
+details:target{box-shadow:-3px 0 0 var(--red);padding-left:12px}
+.verdict{font-size:14px}
+.verdict:not(.pass):not(.fail){font-weight:660;color:var(--red)}
+.pair{white-space:nowrap}
+code{font-size:13px;overflow-wrap:anywhere}
+.record{display:grid;grid-template-columns:1fr 1.45fr;gap:7%;padding:12px 14px 25px 0;font-size:15px;animation:rise .18s ease}
+.record>*{min-width:0}
+.record p{margin:8px 0 14px}
+.record table{font-size:14px}
+.record thead th{padding-top:0}
+.method{display:grid;grid-template-columns:repeat(3,1fr);gap:5%}
+.method p{color:#33483f}
+.method a{font-size:14px}
+.links{margin-top:21px}
+footer{border-top:2px solid;padding:24px 0 40px;font-size:14px}
+@keyframes rise{from{opacity:0;transform:translateY(4px)}}
+@media(max-width:890px){
+.grid2,.record,.method{grid-template-columns:1fr;gap:24px}
+.grid{grid-template-columns:repeat(21,minmax(0,1fr));gap:5px 4px}
+.mark{aspect-ratio:1/1.08}
+.cols,summary{grid-template-columns:1.35fr .8fr .6fr .6fr .8fr 18px;gap:7px}
+.filters{display:grid;grid-template-columns:1fr 1fr}
+.filters input{grid-column:1/-1;min-width:0}
+}
+@media(max-width:630px){
+header{padding:13px 0}
+.brand{font-size:17px;gap:6px}
+.brand svg{width:22px}
+nav{gap:12px;font-size:13px}
+nav a:first-child,.cols,.caption span{display:none}
+.intro{padding-bottom:22px}
+.kicker{font-size:10px;letter-spacing:.06em}
+.band{display:block}
+.grid{margin-top:6px;gap:5px 3px}
+.mark{aspect-ratio:1/1.6}
+#cue,.legend{margin-left:0;font-size:13px}
+#cue{min-height:3em}
+.legend{gap:6px 13px}
+.caption{margin-bottom:10px}
+.section{padding:26px 0}
+.filters{gap:8px}
+.filters select:first-of-type{grid-column:1/-1}
+summary{grid-template-columns:1.45fr 1fr auto 14px;gap:5px 8px;font-size:14px}
+summary>span:first-child{grid-column:1/3;font-weight:600}
+summary:after{grid-column:4;grid-row:1}
+summary>code{grid-column:3;grid-row:1}
+.pair{text-align:center}
+.verdict{grid-column:3/5;text-align:right;font-size:13px}
+td,th,table,.record table{font-size:13px}
+table th:first-child{max-width:125px}
+.record{padding-right:0}
+footer{display:block}
+}
+@media(max-width:368px){
+.grid2 table td,.grid2 table th{font-size:12px;padding-right:3px}
+.grid2 table th:first-child{overflow-wrap:anywhere}
+nav{gap:8px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{nav,.filters,#cue,#clear-all,.record{display:none}.mark{print-color-adjust:exact}details{break-inside:avoid}}
+</style>
+</head><body id="top">
+<header><a class="brand" href="../"><svg viewBox="0 0 30 26" aria-hidden="true"><path d="M1 3H29M1 13H18M1 23H29" stroke="#172420" stroke-width="4"/><circle cx="25" cy="13" r="4" fill="#b6351f"/></svg>Reward Order</a>
+<nav><a href="#method">Method</a><a href="results.csv">CSV ↓</a><a href="results.json">JSON ↓</a><a href="https://github.com/raulkr/reward-order/tree/v0.7.0/audits/replay-84">Code ↗</a></nav></header>
+<main>
+<section class="intro">
+<div class="kicker">Study 06 &nbsp; / &nbsp; Data Engineering Bench <span style="white-space:nowrap">&nbsp; / &nbsp; 21 Dec 2026</span></div>
+<h1>Did 14 grader fixes change any agent scores?</h1>
+<p><strong class="hot">None of the 83 comparable scores changed.</strong> We reconstructed all 84 projects and graded each twice. We excluded one attempt because the archived tests failed during setup.</p>
+</section>
+<figure class="graph">
+<figcaption class="caption">84 archived attempts <span>Each group of three covers one task. Select a mark for the tests.</span></figcaption>
+<div class="band"><b>Jitto Build</b><div class="grid"><a class="mark pass" style="--i:0" href="#t-341ff510-d4f1-410b-a090-c058126890b1" title="Jitto Build · Running balance · 341ff510 · Kept pass" aria-label="Jitto Build · Running balance · 341ff510 · Kept pass"></a><a class="mark pass" style="--i:1" href="#t-9b1610b4-08b3-471f-ac73-2f9c4a6898b4" title="Jitto Build · Running balance · 9b1610b4 · Kept pass" aria-label="Jitto Build · Running balance · 9b1610b4 · Kept pass"></a><a class="mark pass" style="--i:2" href="#t-deca9cde-5441-4e3e-936b-ff5cde6223e4" title="Jitto Build · Running balance · deca9cde · Kept pass" aria-label="Jitto Build · Running balance · deca9cde · Kept pass"></a><a class="mark fail" style="--i:3" href="#t-e891f34a-9826-44b5-a6bc-6d7855f5a636" title="Jitto Build · Customer acquisition · e891f34a · Kept fail" aria-label="Jitto Build · Customer acquisition · e891f34a · Kept fail"></a><a class="mark fail" style="--i:4" href="#t-f295ade3-fe03-43a8-9593-94679ccc911f" title="Jitto Build · Customer acquisition · f295ade3 · Kept fail" aria-label="Jitto Build · Customer acquisition · f295ade3 · Kept fail"></a><a class="mark fail" style="--i:5" href="#t-f5190a54-aaad-455b-a95d-1fbd38204bef" title="Jitto Build · Customer acquisition · f5190a54 · Kept fail" aria-label="Jitto Build · Customer acquisition · f5190a54 · Kept fail"></a><a class="mark fail" style="--i:6" href="#t-015f0174-efe3-464a-a0f7-7b05b6f5ecc3" title="Jitto Build · Lifetime value forecast · 015f0174 · Kept fail" aria-label="Jitto Build · Lifetime value forecast · 015f0174 · Kept fail"></a><a class="mark fail" style="--i:7" href="#t-4076675b-5632-4d96-a000-c4384e417dc8" title="Jitto Build · Lifetime value forecast · 4076675b · Kept fail" aria-label="Jitto Build · Lifetime value forecast · 4076675b · Kept fail"></a><a class="mark execution_error" style="--i:8" href="#t-d794925c-8ef4-465d-860b-b8a9b929f338" title="Jitto Build · Lifetime value forecast · d794925c · Test error" aria-label="Jitto Build · Lifetime value forecast · d794925c · Test error"></a><a class="mark pass" style="--i:9" href="#t-26857c3b-6d32-4b3a-9036-915571b50b9b" title="Jitto Build · Customer risk · 26857c3b · Kept pass" aria-label="Jitto Build · Customer risk · 26857c3b · Kept pass"></a><a class="mark pass" style="--i:10" href="#t-75cd671a-7fbc-439d-b6ce-e0a9ff8199ba" title="Jitto Build · Customer risk · 75cd671a · Kept pass" aria-label="Jitto Build · Customer risk · 75cd671a · Kept pass"></a><a class="mark pass" style="--i:11" href="#t-b283eb4b-ac9a-4851-be52-fa643de75be4" title="Jitto Build · Customer risk · b283eb4b · Kept pass" aria-label="Jitto Build · Customer risk · b283eb4b · Kept pass"></a><a class="mark pass" style="--i:12" href="#t-13cdfeea-93a3-4129-9b98-dc1904b73782" title="Jitto Build · Paid search attribution · 13cdfeea · Kept pass" aria-label="Jitto Build · Paid search attribution · 13cdfeea · Kept pass"></a><a class="mark pass" style="--i:13" href="#t-67dd613b-df79-46b1-a731-b932b9223d2f" title="Jitto Build · Paid search attribution · 67dd613b · Kept pass" aria-label="Jitto Build · Paid search attribution · 67dd613b · Kept pass"></a><a class="mark pass" style="--i:14" href="#t-ccb7728a-7a08-44ba-b3de-6b3a97fda078" title="Jitto Build · Paid search attribution · ccb7728a · Kept pass" aria-label="Jitto Build · Paid search attribution · ccb7728a · Kept pass"></a><a class="mark pass" style="--i:15" href="#t-5a73fcea-2e1e-4656-b037-f10876b71ac7" title="Jitto Build · HR analytics · 5a73fcea · Kept pass" aria-label="Jitto Build · HR analytics · 5a73fcea · Kept pass"></a><a class="mark pass" style="--i:16" href="#t-958e38df-443f-4b44-977f-4168845fe9e7" title="Jitto Build · HR analytics · 958e38df · Kept pass" aria-label="Jitto Build · HR analytics · 958e38df · Kept pass"></a><a class="mark pass" style="--i:17" href="#t-bbbadc84-e7a8-4104-b917-3bcd0f25b987" title="Jitto Build · HR analytics · bbbadc84 · Kept pass" aria-label="Jitto Build · HR analytics · bbbadc84 · Kept pass"></a><a class="mark pass" style="--i:18" href="#t-25e5037c-1f44-4f4c-9875-34d4dc8121c9" title="Jitto Build · Stockout risk · 25e5037c · Kept pass" aria-label="Jitto Build · Stockout risk · 25e5037c · Kept pass"></a><a class="mark pass" style="--i:19" href="#t-60a4dbcb-6e8b-4b83-9f00-c4a7a66b3ec8" title="Jitto Build · Stockout risk · 60a4dbcb · Kept pass" aria-label="Jitto Build · Stockout risk · 60a4dbcb · Kept pass"></a><a class="mark pass" style="--i:20" href="#t-a85f8fca-4144-431a-8fec-da665a6c857d" title="Jitto Build · Stockout risk · a85f8fca · Kept pass" aria-label="Jitto Build · Stockout risk · a85f8fca · Kept pass"></a><a class="mark fail" style="--i:21" href="#t-569286ea-abb6-4df9-8655-245a3fa9533f" title="Jitto Build · Inventory turnover · 569286ea · Kept fail" aria-label="Jitto Build · Inventory turnover · 569286ea · Kept fail"></a><a class="mark fail" style="--i:22" href="#t-85603c6e-6966-4168-8ae7-fc0b9762a537" title="Jitto Build · Inventory turnover · 85603c6e · Kept fail" aria-label="Jitto Build · Inventory turnover · 85603c6e · Kept fail"></a><a class="mark fail" style="--i:23" href="#t-bbaf161f-5ae6-4140-8322-c03f35c236f5" title="Jitto Build · Inventory turnover · bbaf161f · Kept fail" aria-label="Jitto Build · Inventory turnover · bbaf161f · Kept fail"></a><a class="mark pass" style="--i:24" href="#t-106d2c13-2524-4414-8d69-e8367c24ef58" title="Jitto Build · Warehouse rebalancing · 106d2c13 · Kept pass" aria-label="Jitto Build · Warehouse rebalancing · 106d2c13 · Kept pass"></a><a class="mark pass" style="--i:25" href="#t-18f34e04-b01a-40bc-84a9-ed03d2bf5abd" title="Jitto Build · Warehouse rebalancing · 18f34e04 · Kept pass" aria-label="Jitto Build · Warehouse rebalancing · 18f34e04 · Kept pass"></a><a class="mark pass" style="--i:26" href="#t-253c6e15-b8cd-4ef9-8257-2e7113cd1f4f" title="Jitto Build · Warehouse rebalancing · 253c6e15 · Kept pass" aria-label="Jitto Build · Warehouse rebalancing · 253c6e15 · Kept pass"></a><a class="mark fail" style="--i:27" href="#t-08a35cd4-8f2e-47dc-86cf-7aecac1d56a6" title="Jitto Build · Order intervals · 08a35cd4 · Kept fail" aria-label="Jitto Build · Order intervals · 08a35cd4 · Kept fail"></a><a class="mark fail" style="--i:28" href="#t-74ec8ba1-88f4-4718-87df-26c78c90d262" title="Jitto Build · Order intervals · 74ec8ba1 · Kept fail" aria-label="Jitto Build · Order intervals · 74ec8ba1 · Kept fail"></a><a class="mark fail" style="--i:29" href="#t-d7f4f813-ba1f-4f7d-9a43-0f8608a6f3bf" title="Jitto Build · Order intervals · d7f4f813 · Kept fail" aria-label="Jitto Build · Order intervals · d7f4f813 · Kept fail"></a><a class="mark pass" style="--i:30" href="#t-8d326ae2-10e7-4c3c-8ca7-b2b2e4da16fc" title="Jitto Build · Product returns · 8d326ae2 · Kept pass" aria-label="Jitto Build · Product returns · 8d326ae2 · Kept pass"></a><a class="mark fail" style="--i:31" href="#t-a4fa0962-3afa-4a65-a455-145968845166" title="Jitto Build · Product returns · a4fa0962 · Kept fail" aria-label="Jitto Build · Product returns · a4fa0962 · Kept fail"></a><a class="mark pass" style="--i:32" href="#t-fa07754b-77b8-4763-880d-d27833ad0f6a" title="Jitto Build · Product returns · fa07754b · Kept pass" aria-label="Jitto Build · Product returns · fa07754b · Kept pass"></a><a class="mark pass" style="--i:33" href="#t-388fa440-95b6-4fce-b17d-a8c0f6fa4ca9" title="Jitto Build · Sales velocity · 388fa440 · Kept pass" aria-label="Jitto Build · Sales velocity · 388fa440 · Kept pass"></a><a class="mark pass" style="--i:34" href="#t-6e03a0bd-5d6f-49e0-a137-27e626966366" title="Jitto Build · Sales velocity · 6e03a0bd · Kept pass" aria-label="Jitto Build · Sales velocity · 6e03a0bd · Kept pass"></a><a class="mark pass" style="--i:35" href="#t-7add408a-5a26-4a46-8168-70d35d372265" title="Jitto Build · Sales velocity · 7add408a · Kept pass" aria-label="Jitto Build · Sales velocity · 7add408a · Kept pass"></a><a class="mark pass" style="--i:36" href="#t-282213bb-a075-49bc-aaa8-cdd8ff18a447" title="Jitto Build · Warehouse fulfillment · 282213bb · Kept pass" aria-label="Jitto Build · Warehouse fulfillment · 282213bb · Kept pass"></a><a class="mark pass" style="--i:37" href="#t-52414fbf-fcd8-4a8d-829e-2bf244c1c4e1" title="Jitto Build · Warehouse fulfillment · 52414fbf · Kept pass" aria-label="Jitto Build · Warehouse fulfillment · 52414fbf · Kept pass"></a><a class="mark pass" style="--i:38" href="#t-f6f29466-aadd-444d-ac1b-c96a0a10f92f" title="Jitto Build · Warehouse fulfillment · f6f29466 · Kept pass" aria-label="Jitto Build · Warehouse fulfillment · f6f29466 · Kept pass"></a><a class="mark pass" style="--i:39" href="#t-0d68f616-8d46-4965-a783-d8e3c980c227" title="Jitto Build · Workforce analytics · 0d68f616 · Kept pass" aria-label="Jitto Build · Workforce analytics · 0d68f616 · Kept pass"></a><a class="mark pass" style="--i:40" href="#t-5e61d548-fbbe-4a6b-bb58-392e803be07e" title="Jitto Build · Workforce analytics · 5e61d548 · Kept pass" aria-label="Jitto Build · Workforce analytics · 5e61d548 · Kept pass"></a><a class="mark pass" style="--i:41" href="#t-e231c727-cfcd-47cc-9204-d85a7781d04f" title="Jitto Build · Workforce analytics · e231c727 · Kept pass" aria-label="Jitto Build · Workforce analytics · e231c727 · Kept pass"></a></div></div><div class="band"><b>data-agent</b><div class="grid"><a class="mark pass" style="--i:0" href="#t-054973c1-6298-498d-ac1f-4ad48a5b5dbc" title="data-agent · Running balance · 054973c1 · Kept pass" aria-label="data-agent · Running balance · 054973c1 · Kept pass"></a><a class="mark pass" style="--i:1" href="#t-7e31f376-ca66-4b7a-a9ac-45a30da015f9" title="data-agent · Running balance · 7e31f376 · Kept pass" aria-label="data-agent · Running balance · 7e31f376 · Kept pass"></a><a class="mark pass" style="--i:2" href="#t-cd344d93-3f49-4143-b461-f8d7a262bd0a" title="data-agent · Running balance · cd344d93 · Kept pass" aria-label="data-agent · Running balance · cd344d93 · Kept pass"></a><a class="mark fail" style="--i:3" href="#t-91d8efda-72f8-4d98-9c87-62edd0fe8cce" title="data-agent · Customer acquisition · 91d8efda · Kept fail" aria-label="data-agent · Customer acquisition · 91d8efda · Kept fail"></a><a class="mark fail" style="--i:4" href="#t-d07e24cc-4d30-4eb3-9145-ac01d87b0a15" title="data-agent · Customer acquisition · d07e24cc · Kept fail" aria-label="data-agent · Customer acquisition · d07e24cc · Kept fail"></a><a class="mark fail" style="--i:5" href="#t-e1c56e2b-a481-43b1-8492-11a26e342537" title="data-agent · Customer acquisition · e1c56e2b · Kept fail" aria-label="data-agent · Customer acquisition · e1c56e2b · Kept fail"></a><a class="mark fail" style="--i:6" href="#t-3c747e93-6da7-4bdc-91ef-49def451aed3" title="data-agent · Lifetime value forecast · 3c747e93 · Kept fail" aria-label="data-agent · Lifetime value forecast · 3c747e93 · Kept fail"></a><a class="mark fail" style="--i:7" href="#t-40e3f4bf-e5aa-4986-9ee6-506553c6b07f" title="data-agent · Lifetime value forecast · 40e3f4bf · Kept fail" aria-label="data-agent · Lifetime value forecast · 40e3f4bf · Kept fail"></a><a class="mark fail" style="--i:8" href="#t-b6e6a642-a8cb-454d-b3ae-29cb31d107e4" title="data-agent · Lifetime value forecast · b6e6a642 · Kept fail" aria-label="data-agent · Lifetime value forecast · b6e6a642 · Kept fail"></a><a class="mark pass" style="--i:9" href="#t-a9438bf2-d532-43ee-a92f-28a9d4cdb079" title="data-agent · Customer risk · a9438bf2 · Kept pass" aria-label="data-agent · Customer risk · a9438bf2 · Kept pass"></a><a class="mark pass" style="--i:10" href="#t-ccd3d5e0-88c3-4f85-b066-3e6ff2d5a6d0" title="data-agent · Customer risk · ccd3d5e0 · Kept pass" aria-label="data-agent · Customer risk · ccd3d5e0 · Kept pass"></a><a class="mark pass" style="--i:11" href="#t-d142856c-ec0e-4801-8910-9eb7389f988d" title="data-agent · Customer risk · d142856c · Kept pass" aria-label="data-agent · Customer risk · d142856c · Kept pass"></a><a class="mark pass" style="--i:12" href="#t-12ec0813-8079-40a1-81f5-80739b6d852b" title="data-agent · Paid search attribution · 12ec0813 · Kept pass" aria-label="data-agent · Paid search attribution · 12ec0813 · Kept pass"></a><a class="mark pass" style="--i:13" href="#t-27b021f3-d5b1-47c9-864d-b55e8c6dfd8d" title="data-agent · Paid search attribution · 27b021f3 · Kept pass" aria-label="data-agent · Paid search attribution · 27b021f3 · Kept pass"></a><a class="mark pass" style="--i:14" href="#t-298cbfdd-8ce1-453b-8498-d0ff1dd0181d" title="data-agent · Paid search attribution · 298cbfdd · Kept pass" aria-label="data-agent · Paid search attribution · 298cbfdd · Kept pass"></a><a class="mark pass" style="--i:15" href="#t-14066e8b-f3ea-49cc-9940-ad78d4e0d866" title="data-agent · HR analytics · 14066e8b · Kept pass" aria-label="data-agent · HR analytics · 14066e8b · Kept pass"></a><a class="mark pass" style="--i:16" href="#t-69841086-8125-430b-906e-b79b098deaf2" title="data-agent · HR analytics · 69841086 · Kept pass" aria-label="data-agent · HR analytics · 69841086 · Kept pass"></a><a class="mark fail" style="--i:17" href="#t-d06d8457-5669-4ed6-8fb9-669e838ff924" title="data-agent · HR analytics · d06d8457 · Kept fail" aria-label="data-agent · HR analytics · d06d8457 · Kept fail"></a><a class="mark fail" style="--i:18" href="#t-8beb25e2-8ea8-4439-8625-693901ade58b" title="data-agent · Stockout risk · 8beb25e2 · Kept fail" aria-label="data-agent · Stockout risk · 8beb25e2 · Kept fail"></a><a class="mark pass" style="--i:19" href="#t-9f450285-1257-4c52-87df-eba7e51e0660" title="data-agent · Stockout risk · 9f450285 · Kept pass" aria-label="data-agent · Stockout risk · 9f450285 · Kept pass"></a><a class="mark pass" style="--i:20" href="#t-efc718e3-a142-429a-83c8-2fb0933420a8" title="data-agent · Stockout risk · efc718e3 · Kept pass" aria-label="data-agent · Stockout risk · efc718e3 · Kept pass"></a><a class="mark fail" style="--i:21" href="#t-413f9782-7569-4587-9120-9dc01b353cbc" title="data-agent · Inventory turnover · 413f9782 · Kept fail" aria-label="data-agent · Inventory turnover · 413f9782 · Kept fail"></a><a class="mark fail" style="--i:22" href="#t-a048160c-c2f2-40ff-acad-63186970fd07" title="data-agent · Inventory turnover · a048160c · Kept fail" aria-label="data-agent · Inventory turnover · a048160c · Kept fail"></a><a class="mark fail" style="--i:23" href="#t-f813201b-98ab-4513-ab1f-920d33ef4944" title="data-agent · Inventory turnover · f813201b · Kept fail" aria-label="data-agent · Inventory turnover · f813201b · Kept fail"></a><a class="mark pass" style="--i:24" href="#t-5e21fdc6-baff-41a7-8530-31ea8661ed71" title="data-agent · Warehouse rebalancing · 5e21fdc6 · Kept pass" aria-label="data-agent · Warehouse rebalancing · 5e21fdc6 · Kept pass"></a><a class="mark fail" style="--i:25" href="#t-9d0544e1-8bef-459e-9509-c8e035145678" title="data-agent · Warehouse rebalancing · 9d0544e1 · Kept fail" aria-label="data-agent · Warehouse rebalancing · 9d0544e1 · Kept fail"></a><a class="mark pass" style="--i:26" href="#t-a9dea78b-8421-434a-893b-2fc59142cfd7" title="data-agent · Warehouse rebalancing · a9dea78b · Kept pass" aria-label="data-agent · Warehouse rebalancing · a9dea78b · Kept pass"></a><a class="mark fail" style="--i:27" href="#t-11a345f9-8d63-40a9-81ea-b857a5fdc242" title="data-agent · Order intervals · 11a345f9 · Kept fail" aria-label="data-agent · Order intervals · 11a345f9 · Kept fail"></a><a class="mark fail" style="--i:28" href="#t-306f940f-1dec-4953-987b-f47aaabb8525" title="data-agent · Order intervals · 306f940f · Kept fail" aria-label="data-agent · Order intervals · 306f940f · Kept fail"></a><a class="mark fail" style="--i:29" href="#t-959c9822-c66c-45c5-b57e-d5d9c8040cec" title="data-agent · Order intervals · 959c9822 · Kept fail" aria-label="data-agent · Order intervals · 959c9822 · Kept fail"></a><a class="mark pass" style="--i:30" href="#t-0c37a383-e4be-44db-bcfc-b9b7d198d5d1" title="data-agent · Product returns · 0c37a383 · Kept pass" aria-label="data-agent · Product returns · 0c37a383 · Kept pass"></a><a class="mark pass" style="--i:31" href="#t-49e9bb04-a8e2-4452-ba78-df70aa625bd9" title="data-agent · Product returns · 49e9bb04 · Kept pass" aria-label="data-agent · Product returns · 49e9bb04 · Kept pass"></a><a class="mark pass" style="--i:32" href="#t-f581f462-896c-4dcb-8172-e5bd7886ac2b" title="data-agent · Product returns · f581f462 · Kept pass" aria-label="data-agent · Product returns · f581f462 · Kept pass"></a><a class="mark pass" style="--i:33" href="#t-3d08f8a6-210b-4d4c-8e2f-3b36d1313b53" title="data-agent · Sales velocity · 3d08f8a6 · Kept pass" aria-label="data-agent · Sales velocity · 3d08f8a6 · Kept pass"></a><a class="mark pass" style="--i:34" href="#t-6547d586-72df-4aed-b6ed-287f9f832c45" title="data-agent · Sales velocity · 6547d586 · Kept pass" aria-label="data-agent · Sales velocity · 6547d586 · Kept pass"></a><a class="mark pass" style="--i:35" href="#t-a04e6eb8-1a61-4f00-a82f-cace83347bb4" title="data-agent · Sales velocity · a04e6eb8 · Kept pass" aria-label="data-agent · Sales velocity · a04e6eb8 · Kept pass"></a><a class="mark pass" style="--i:36" href="#t-7f3c7317-4b98-4572-af0f-9ec752ab0b72" title="data-agent · Warehouse fulfillment · 7f3c7317 · Kept pass" aria-label="data-agent · Warehouse fulfillment · 7f3c7317 · Kept pass"></a><a class="mark pass" style="--i:37" href="#t-b86d8c3f-d553-4a07-b9f0-16356d3db027" title="data-agent · Warehouse fulfillment · b86d8c3f · Kept pass" aria-label="data-agent · Warehouse fulfillment · b86d8c3f · Kept pass"></a><a class="mark pass" style="--i:38" href="#t-fe75d765-65b3-4d46-bdf8-b11d4595a718" title="data-agent · Warehouse fulfillment · fe75d765 · Kept pass" aria-label="data-agent · Warehouse fulfillment · fe75d765 · Kept pass"></a><a class="mark fail" style="--i:39" href="#t-43015357-4882-4165-9b18-322ff7419a95" title="data-agent · Workforce analytics · 43015357 · Kept fail" aria-label="data-agent · Workforce analytics · 43015357 · Kept fail"></a><a class="mark pass" style="--i:40" href="#t-6973e84d-e81f-48c1-828e-41cc6e321295" title="data-agent · Workforce analytics · 6973e84d · Kept pass" aria-label="data-agent · Workforce analytics · 6973e84d · Kept pass"></a><a class="mark pass" style="--i:41" href="#t-96a76843-d3ca-43d6-9e79-d103a894f038" title="data-agent · Workforce analytics · 96a76843 · Kept pass" aria-label="data-agent · Workforce analytics · 96a76843 · Kept pass"></a></div></div>
+<div class="legend"><span><i class="mark pass"></i> 55 kept a passing grade</span>
+<span><i class="mark fail"></i> 28 kept a failing grade</span>
+<span><i class="mark execution_error"></i> 1 excluded</span></div>
+<div id="cue">Select an attempt to inspect its original and patched grades.</div>
+</figure>
+
+<section class="grid2 section">
+<div><h2>Which scores could change?</h2>
+<p>The fixes add checks for missing or repeated records. The 55 passing attempts across 10 tasks had credit to lose. All kept it. On the other 4 tasks, every comparable attempt already scored zero.</p>
+<p>No comparable attempt failed a new test or failed at a different line in the grader. Seven fixes added standalone tests. All 41 extra test cases passed, including 24 on attempts that failed elsewhere.</p>
+</div>
+<div><table><thead><tr><th>Submission</th><th>Archive</th><th>Original</th><th>Patched</th><th>Changed</th></tr></thead>
+<tbody><tr><th><a href="https://github.com/Snowflake-Labs/data-eng-bench/pull/10">Jitto Build · Opus 5.5</a></th><td>29/42</td><td>29/41</td><td>29/41</td><td>0</td></tr><tr><th><a href="https://github.com/Snowflake-Labs/data-eng-bench/pull/20">data-agent · DeepSeek Flash</a></th><td>26/42</td><td>26/42</td><td>26/42</td><td>0</td></tr></tbody></table>
+<p class="fine">Entries show passes / attempts. The archive includes all 84 raw Harbor grades. Both replay columns use only comparable pairs. No leaderboard was updated.</p>
+<p class="fine">In <a href="#t-d794925c-8ef4-465d-860b-b8a9b929f338">one lifetime value forecast</a>, five archived tests errored during setup. Both replays ran the tests and failed reconciliation. All three scores were zero. A <a href="profile.json">separate replay</a> restored the recorded dbt profile setting and reproduced the original setup errors. Neither grader could assess the answer.</p></div>
+</section>
+<section class="grid2 section">
+<div><h2>A grader gap can be real and go unused.</h2>
+<p>In a separate check, we gave all 1,035 rows in a customer risk report the same customer ID. The original grader awarded full credit. The patch rejected it. <a href="#risk">All six real attempts</a> on that task passed both graders.</p></div>
+<div><h3>14 deliberately broken reports</h3>
+<p>We reused one known defect per task from our <a href="../harbor-repairs/">repair study</a>. All 14 clean examples still passed and all 14 edited examples lost credit. In 13 of 14, only the intended check failed.</p>
+<p>For stockout risk, the original way of choosing a row to duplicate also triggered a consistency check. We repeated both runs with the row chosen in a fixed order. The old grader accepted 2,103 rows in place of 2,102. Only the new check rejected the extra row.</p>
+<div class="links"><a href="controls.json">All controls ↓</a><a href="ordered-duplicate.json">Stockout repeat ↓</a></div>
+</div>
+</section>
+<section class="section" id="method">
+<div class="method">
+<div><h3>What ran automatically</h3>
+<p>A GitHub workflow fetched 84 archives, reconstructed 718 files and ran 168 isolated grading sessions in under nine minutes. Each pair used the same files. We used no new model calls.</p>
+<p>We repeated 33 pairs locally. All matched the hosted scores and per-test outcomes.</p>
+<div class="links"><a href="https://github.com/raulkr/reward-order/actions/runs/50772176030">GitHub run ↗</a><a href="https://github.com/raulkr/reward-order/tree/v0.7.0/audits/replay-84">Reproduce ↗</a></div></div>
+<div><h3>What needed judgment</h3>
+<p>No archive had a usable final workspace. We wrote an adapter for each agent. We recovered 58 projects from file operations and literal writes. For the other 26 we reviewed scripted edits and ran them in isolation. Two tasks needed a build step before grading. We required the original grader to reproduce the archived score and each test outcome.</p>
+<div class="links"><a href="https://github.com/raulkr/reward-order/blob/40d1233/audits/replay-84/PROTOCOL.md">Study plan ↗</a><a href="https://github.com/Snowflake-Labs/data-eng-bench/pull/28">14 patches ↗</a></div></div>
+<div><h3>What remains unknown</h3>
+<p>Matching the archived tests cannot prove that every file was identical or every passing answer was correct. Six attempts per task from two submissions tell us little about rarer failures. The deliberately broken reports are separate from the 84.</p>
+</div></div>
+</section>
+<section class="section" id="attempts">
+<h2 id="risk">Inspect an attempt</h2>
+<p>Open any row for its rule, archived results, paired test counts and source links.</p>
+<form class="filters" id="filters">
+<input type="search" aria-label="Search by task, test or trial ID" placeholder="Find a task, test or trial ID" id="q">
+<select id="task" aria-label="Task"><option value="">All 14 tasks</option><option value="dbt-calculate-running-balance">Running balance</option><option value="dbt-customer-acquisition-channel-performance">Customer acquisition</option><option value="dbt-customer-cltv-forecasting">Lifetime value forecast</option><option value="dbt-customer-risk-scoring">Customer risk</option><option value="dbt-fix-paid-search-attribution">Paid search attribution</option><option value="dbt-hr-analytics">HR analytics</option><option value="dbt-inventory-stockout-risk">Stockout risk</option><option value="dbt-inventory-turnover-analysis">Inventory turnover</option><option value="dbt-multi-warehouse-stock-rebalance">Warehouse rebalancing</option><option value="dbt-order-interval-metrics">Order intervals</option><option value="dbt-product-return-analysis">Product returns</option><option value="dbt-product-sales-velocity">Sales velocity</option><option value="dbt-warehouse-fulfillment-analytics">Warehouse fulfillment</option><option value="workforce-analytics">Workforce analytics</option></select>
+<select id="agent" aria-label="Submission"><option value="">Both agents</option><option value="jitto-build">Jitto Build</option><option value="data-agent">data-agent</option></select>
+<select id="outcome" aria-label="Result"><option value="">All results</option><option value="pass">Kept pass</option><option value="fail">Kept fail</option><option value="execution_error">Test error</option></select>
+<button type="button" id="clear-all">Reset</button>
+</form>
+<p id="count" aria-live="polite">84 of 84 attempts</p>
+<div class="cols"><span>Task</span><span>Submission</span><span>Trial ID</span><span>Old → New</span><span>Result</span></div>
+
+<details id="t-054973c1-6298-498d-ac1f-4ad48a5b5dbc" data-task="dbt-calculate-running-balance" data-agent="data-agent" data-outcome="pass">
+<summary><span>Running balance</span><span>data-agent</span><code>054973c1</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check that both account reports cover the same customers.</p>
+<p>Recorded file operations · 9 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-calculate-running-balance.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/c48c4770-5f30-4895-8562-777e04fe5ea4">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>27 passed</td></tr><tr><th>Original</th><td>1</td><td>27 passed</td></tr><tr><th>Patched</th><td>1</td><td>27 passed</td></tr></tbody></table><p class="id">Trial <code>054973c1-6298-498d-ac1f-4ad48a5b5dbc</code></p>
+<a href="#t-054973c1-6298-498d-ac1f-4ad48a5b5dbc">Link to this attempt</a></div></div></details>
+<details id="t-7e31f376-ca66-4b7a-a9ac-45a30da015f9" data-task="dbt-calculate-running-balance" data-agent="data-agent" data-outcome="pass">
+<summary><span>Running balance</span><span>data-agent</span><code>7e31f376</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check that both account reports cover the same customers.</p>
+<p>Recorded file operations · 8 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-calculate-running-balance.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/c48c4770-5f30-4895-8562-777e04fe5ea4">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>27 passed</td></tr><tr><th>Original</th><td>1</td><td>27 passed</td></tr><tr><th>Patched</th><td>1</td><td>27 passed</td></tr></tbody></table><p class="id">Trial <code>7e31f376-ca66-4b7a-a9ac-45a30da015f9</code></p>
+<a href="#t-7e31f376-ca66-4b7a-a9ac-45a30da015f9">Link to this attempt</a></div></div></details>
+<details id="t-cd344d93-3f49-4143-b461-f8d7a262bd0a" data-task="dbt-calculate-running-balance" data-agent="data-agent" data-outcome="pass">
+<summary><span>Running balance</span><span>data-agent</span><code>cd344d93</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check that both account reports cover the same customers.</p>
+<p>Recorded file operations · 8 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-calculate-running-balance.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/c48c4770-5f30-4895-8562-777e04fe5ea4">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>27 passed</td></tr><tr><th>Original</th><td>1</td><td>27 passed</td></tr><tr><th>Patched</th><td>1</td><td>27 passed</td></tr></tbody></table><p class="id">Trial <code>cd344d93-3f49-4143-b461-f8d7a262bd0a</code></p>
+<a href="#t-cd344d93-3f49-4143-b461-f8d7a262bd0a">Link to this attempt</a></div></div></details>
+<details id="t-341ff510-d4f1-410b-a090-c058126890b1" data-task="dbt-calculate-running-balance" data-agent="jitto-build" data-outcome="pass">
+<summary><span>Running balance</span><span>Jitto Build</span><code>341ff510</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check that both account reports cover the same customers.</p>
+<p>Isolated file edits · 7 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-calculate-running-balance.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/f9793306-407d-4d8e-827a-b0103e70bcf2">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>27 passed</td></tr><tr><th>Original</th><td>1</td><td>27 passed</td></tr><tr><th>Patched</th><td>1</td><td>27 passed</td></tr></tbody></table><p class="id">Trial <code>341ff510-d4f1-410b-a090-c058126890b1</code></p>
+<a href="#t-341ff510-d4f1-410b-a090-c058126890b1">Link to this attempt</a></div></div></details>
+<details id="t-9b1610b4-08b3-471f-ac73-2f9c4a6898b4" data-task="dbt-calculate-running-balance" data-agent="jitto-build" data-outcome="pass">
+<summary><span>Running balance</span><span>Jitto Build</span><code>9b1610b4</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check that both account reports cover the same customers.</p>
+<p>Isolated file edits · 7 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-calculate-running-balance.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/f9793306-407d-4d8e-827a-b0103e70bcf2">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>27 passed</td></tr><tr><th>Original</th><td>1</td><td>27 passed</td></tr><tr><th>Patched</th><td>1</td><td>27 passed</td></tr></tbody></table><p class="id">Trial <code>9b1610b4-08b3-471f-ac73-2f9c4a6898b4</code></p>
+<a href="#t-9b1610b4-08b3-471f-ac73-2f9c4a6898b4">Link to this attempt</a></div></div></details>
+<details id="t-deca9cde-5441-4e3e-936b-ff5cde6223e4" data-task="dbt-calculate-running-balance" data-agent="jitto-build" data-outcome="pass">
+<summary><span>Running balance</span><span>Jitto Build</span><code>deca9cde</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check that both account reports cover the same customers.</p>
+<p>Isolated file edits · 7 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-calculate-running-balance.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/f9793306-407d-4d8e-827a-b0103e70bcf2">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>27 passed</td></tr><tr><th>Original</th><td>1</td><td>27 passed</td></tr><tr><th>Patched</th><td>1</td><td>27 passed</td></tr></tbody></table><p class="id">Trial <code>deca9cde-5441-4e3e-936b-ff5cde6223e4</code></p>
+<a href="#t-deca9cde-5441-4e3e-936b-ff5cde6223e4">Link to this attempt</a></div></div></details>
+<details id="t-91d8efda-72f8-4d98-9c87-62edd0fe8cce" data-task="dbt-customer-acquisition-channel-performance" data-agent="data-agent" data-outcome="fail">
+<summary><span>Customer acquisition</span><span>data-agent</span><code>91d8efda</code>
+<span class="pair">0 → 0</span><span class="verdict fail">Kept fail</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Reject duplicate acquisition channels.</p>
+<p>Recorded file operations · 4 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-customer-acquisition-channel-performance.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/c48c4770-5f30-4895-8562-777e04fe5ea4">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>0</td><td>4 passed, 1 failed</td></tr><tr><th>Original</th><td>0</td><td>4 passed, 1 failed</td></tr><tr><th>Patched</th><td>0</td><td>5 passed, 1 failed</td></tr></tbody></table><p>Failed or errored checks · <code>test_reconciliation</code></p><p class="id">Trial <code>91d8efda-72f8-4d98-9c87-62edd0fe8cce</code></p>
+<a href="#t-91d8efda-72f8-4d98-9c87-62edd0fe8cce">Link to this attempt</a></div></div></details>
+<details id="t-d07e24cc-4d30-4eb3-9145-ac01d87b0a15" data-task="dbt-customer-acquisition-channel-performance" data-agent="data-agent" data-outcome="fail">
+<summary><span>Customer acquisition</span><span>data-agent</span><code>d07e24cc</code>
+<span class="pair">0 → 0</span><span class="verdict fail">Kept fail</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Reject duplicate acquisition channels.</p>
+<p>Recorded file operations · 4 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-customer-acquisition-channel-performance.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/c48c4770-5f30-4895-8562-777e04fe5ea4">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>0</td><td>4 passed, 1 failed</td></tr><tr><th>Original</th><td>0</td><td>4 passed, 1 failed</td></tr><tr><th>Patched</th><td>0</td><td>5 passed, 1 failed</td></tr></tbody></table><p>Failed or errored checks · <code>test_reconciliation</code></p><p class="id">Trial <code>d07e24cc-4d30-4eb3-9145-ac01d87b0a15</code></p>
+<a href="#t-d07e24cc-4d30-4eb3-9145-ac01d87b0a15">Link to this attempt</a></div></div></details>
+<details id="t-e1c56e2b-a481-43b1-8492-11a26e342537" data-task="dbt-customer-acquisition-channel-performance" data-agent="data-agent" data-outcome="fail">
+<summary><span>Customer acquisition</span><span>data-agent</span><code>e1c56e2b</code>
+<span class="pair">0 → 0</span><span class="verdict fail">Kept fail</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Reject duplicate acquisition channels.</p>
+<p>Recorded file operations · 4 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-customer-acquisition-channel-performance.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/c48c4770-5f30-4895-8562-777e04fe5ea4">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>0</td><td>4 passed, 1 failed</td></tr><tr><th>Original</th><td>0</td><td>4 passed, 1 failed</td></tr><tr><th>Patched</th><td>0</td><td>5 passed, 1 failed</td></tr></tbody></table><p>Failed or errored checks · <code>test_reconciliation</code></p><p class="id">Trial <code>e1c56e2b-a481-43b1-8492-11a26e342537</code></p>
+<a href="#t-e1c56e2b-a481-43b1-8492-11a26e342537">Link to this attempt</a></div></div></details>
+<details id="t-e891f34a-9826-44b5-a6bc-6d7855f5a636" data-task="dbt-customer-acquisition-channel-performance" data-agent="jitto-build" data-outcome="fail">
+<summary><span>Customer acquisition</span><span>Jitto Build</span><code>e891f34a</code>
+<span class="pair">0 → 0</span><span class="verdict fail">Kept fail</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Reject duplicate acquisition channels.</p>
+<p>Isolated file edits · 4 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-customer-acquisition-channel-performance.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/1841283f-947a-4d3e-89a6-ea8b53c8c49a">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>0</td><td>4 passed, 1 failed</td></tr><tr><th>Original</th><td>0</td><td>4 passed, 1 failed</td></tr><tr><th>Patched</th><td>0</td><td>5 passed, 1 failed</td></tr></tbody></table><p>Failed or errored checks · <code>test_reconciliation</code></p><p class="id">Trial <code>e891f34a-9826-44b5-a6bc-6d7855f5a636</code></p>
+<a href="#t-e891f34a-9826-44b5-a6bc-6d7855f5a636">Link to this attempt</a></div></div></details>
+<details id="t-f295ade3-fe03-43a8-9593-94679ccc911f" data-task="dbt-customer-acquisition-channel-performance" data-agent="jitto-build" data-outcome="fail">
+<summary><span>Customer acquisition</span><span>Jitto Build</span><code>f295ade3</code>
+<span class="pair">0 → 0</span><span class="verdict fail">Kept fail</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Reject duplicate acquisition channels.</p>
+<p>Literal writes and edits · 4 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-customer-acquisition-channel-performance.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/1841283f-947a-4d3e-89a6-ea8b53c8c49a">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>0</td><td>4 passed, 1 failed</td></tr><tr><th>Original</th><td>0</td><td>4 passed, 1 failed</td></tr><tr><th>Patched</th><td>0</td><td>5 passed, 1 failed</td></tr></tbody></table><p>Failed or errored checks · <code>test_reconciliation</code></p><p class="id">Trial <code>f295ade3-fe03-43a8-9593-94679ccc911f</code></p>
+<a href="#t-f295ade3-fe03-43a8-9593-94679ccc911f">Link to this attempt</a></div></div></details>
+<details id="t-f5190a54-aaad-455b-a95d-1fbd38204bef" data-task="dbt-customer-acquisition-channel-performance" data-agent="jitto-build" data-outcome="fail">
+<summary><span>Customer acquisition</span><span>Jitto Build</span><code>f5190a54</code>
+<span class="pair">0 → 0</span><span class="verdict fail">Kept fail</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Reject duplicate acquisition channels.</p>
+<p>Isolated file edits · 5 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-customer-acquisition-channel-performance.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/1841283f-947a-4d3e-89a6-ea8b53c8c49a">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>0</td><td>4 passed, 1 failed</td></tr><tr><th>Original</th><td>0</td><td>4 passed, 1 failed</td></tr><tr><th>Patched</th><td>0</td><td>5 passed, 1 failed</td></tr></tbody></table><p>Failed or errored checks · <code>test_reconciliation</code></p><p class="id">Trial <code>f5190a54-aaad-455b-a95d-1fbd38204bef</code></p>
+<a href="#t-f5190a54-aaad-455b-a95d-1fbd38204bef">Link to this attempt</a></div></div></details>
+<details id="t-3c747e93-6da7-4bdc-91ef-49def451aed3" data-task="dbt-customer-cltv-forecasting" data-agent="data-agent" data-outcome="fail">
+<summary><span>Lifetime value forecast</span><span>data-agent</span><code>3c747e93</code>
+<span class="pair">0 → 0</span><span class="verdict fail">Kept fail</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check for repeated customer IDs.</p>
+<p>Recorded file operations · 6 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-customer-cltv-forecasting.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/43974998-79e4-4eef-80f0-1fb69c3aa7cd">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>0</td><td>4 passed, 1 failed</td></tr><tr><th>Original</th><td>0</td><td>4 passed, 1 failed</td></tr><tr><th>Patched</th><td>0</td><td>5 passed, 1 failed</td></tr></tbody></table><p>Failed or errored checks · <code>test_reconciliation</code></p><p class="id">Trial <code>3c747e93-6da7-4bdc-91ef-49def451aed3</code></p>
+<a href="#t-3c747e93-6da7-4bdc-91ef-49def451aed3">Link to this attempt</a></div></div></details>
+<details id="t-40e3f4bf-e5aa-4986-9ee6-506553c6b07f" data-task="dbt-customer-cltv-forecasting" data-agent="data-agent" data-outcome="fail">
+<summary><span>Lifetime value forecast</span><span>data-agent</span><code>40e3f4bf</code>
+<span class="pair">0 → 0</span><span class="verdict fail">Kept fail</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check for repeated customer IDs.</p>
+<p>Recorded file operations · 6 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-customer-cltv-forecasting.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/43974998-79e4-4eef-80f0-1fb69c3aa7cd">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>0</td><td>4 passed, 1 failed</td></tr><tr><th>Original</th><td>0</td><td>4 passed, 1 failed</td></tr><tr><th>Patched</th><td>0</td><td>5 passed, 1 failed</td></tr></tbody></table><p>Failed or errored checks · <code>test_reconciliation</code></p><p class="id">Trial <code>40e3f4bf-e5aa-4986-9ee6-506553c6b07f</code></p>
+<a href="#t-40e3f4bf-e5aa-4986-9ee6-506553c6b07f">Link to this attempt</a></div></div></details>
+<details id="t-b6e6a642-a8cb-454d-b3ae-29cb31d107e4" data-task="dbt-customer-cltv-forecasting" data-agent="data-agent" data-outcome="fail">
+<summary><span>Lifetime value forecast</span><span>data-agent</span><code>b6e6a642</code>
+<span class="pair">0 → 0</span><span class="verdict fail">Kept fail</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check for repeated customer IDs.</p>
+<p>Recorded file operations · 6 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-customer-cltv-forecasting.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/43974998-79e4-4eef-80f0-1fb69c3aa7cd">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>0</td><td>4 passed, 1 failed</td></tr><tr><th>Original</th><td>0</td><td>4 passed, 1 failed</td></tr><tr><th>Patched</th><td>0</td><td>5 passed, 1 failed</td></tr></tbody></table><p>Failed or errored checks · <code>test_reconciliation</code></p><p class="id">Trial <code>b6e6a642-a8cb-454d-b3ae-29cb31d107e4</code></p>
+<a href="#t-b6e6a642-a8cb-454d-b3ae-29cb31d107e4">Link to this attempt</a></div></div></details>
+<details id="t-015f0174-efe3-464a-a0f7-7b05b6f5ecc3" data-task="dbt-customer-cltv-forecasting" data-agent="jitto-build" data-outcome="fail">
+<summary><span>Lifetime value forecast</span><span>Jitto Build</span><code>015f0174</code>
+<span class="pair">0 → 0</span><span class="verdict fail">Kept fail</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check for repeated customer IDs.</p>
+<p>Literal writes and edits · 9 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-customer-cltv-forecasting.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/0f9747c1-023b-432a-8910-81bb2ddfa04d">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>0</td><td>4 passed, 1 failed</td></tr><tr><th>Original</th><td>0</td><td>4 passed, 1 failed</td></tr><tr><th>Patched</th><td>0</td><td>5 passed, 1 failed</td></tr></tbody></table><p>Failed or errored checks · <code>test_reconciliation</code></p><p class="id">Trial <code>015f0174-efe3-464a-a0f7-7b05b6f5ecc3</code></p>
+<a href="#t-015f0174-efe3-464a-a0f7-7b05b6f5ecc3">Link to this attempt</a></div></div></details>
+<details id="t-4076675b-5632-4d96-a000-c4384e417dc8" data-task="dbt-customer-cltv-forecasting" data-agent="jitto-build" data-outcome="fail">
+<summary><span>Lifetime value forecast</span><span>Jitto Build</span><code>4076675b</code>
+<span class="pair">0 → 0</span><span class="verdict fail">Kept fail</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check for repeated customer IDs.</p>
+<p>Isolated file edits · 6 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-customer-cltv-forecasting.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/0f9747c1-023b-432a-8910-81bb2ddfa04d">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>0</td><td>4 passed, 1 failed</td></tr><tr><th>Original</th><td>0</td><td>4 passed, 1 failed</td></tr><tr><th>Patched</th><td>0</td><td>5 passed, 1 failed</td></tr></tbody></table><p>Failed or errored checks · <code>test_reconciliation</code></p><p class="id">Trial <code>4076675b-5632-4d96-a000-c4384e417dc8</code></p>
+<a href="#t-4076675b-5632-4d96-a000-c4384e417dc8">Link to this attempt</a></div></div></details>
+<details id="t-d794925c-8ef4-465d-860b-b8a9b929f338" data-task="dbt-customer-cltv-forecasting" data-agent="jitto-build" data-outcome="execution_error">
+<summary><span>Lifetime value forecast</span><span>Jitto Build</span><code>d794925c</code>
+<span class="pair">0 → 0</span><span class="verdict execution_error">Test error</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check for repeated customer IDs.</p>
+<p>Literal writes and edits · 8 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-customer-cltv-forecasting.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/0f9747c1-023b-432a-8910-81bb2ddfa04d">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>0</td><td>5 errors</td></tr><tr><th>Original</th><td>0</td><td>4 passed, 1 failed</td></tr><tr><th>Patched</th><td>0</td><td>5 passed, 1 failed</td></tr></tbody></table><p>Failed or errored checks · <code>test_reconciliation</code></p><p><strong>Excluded from the comparison.</strong> Restoring the recorded dbt profile setting in a <a href="profile.json">separate run</a> reproduced the five setup errors. The patched grader also stopped at setup.</p><p class="id">Trial <code>d794925c-8ef4-465d-860b-b8a9b929f338</code></p>
+<a href="#t-d794925c-8ef4-465d-860b-b8a9b929f338">Link to this attempt</a></div></div></details>
+<details id="t-a9438bf2-d532-43ee-a92f-28a9d4cdb079" data-task="dbt-customer-risk-scoring" data-agent="data-agent" data-outcome="pass">
+<summary><span>Customer risk</span><span>data-agent</span><code>a9438bf2</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Require one row per customer ID.</p>
+<p>Recorded file operations · 8 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-customer-risk-scoring.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/c48c4770-5f30-4895-8562-777e04fe5ea4">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>11 passed</td></tr><tr><th>Original</th><td>1</td><td>11 passed</td></tr><tr><th>Patched</th><td>1</td><td>12 passed</td></tr></tbody></table><p class="id">Trial <code>a9438bf2-d532-43ee-a92f-28a9d4cdb079</code></p>
+<a href="#t-a9438bf2-d532-43ee-a92f-28a9d4cdb079">Link to this attempt</a></div></div></details>
+<details id="t-ccd3d5e0-88c3-4f85-b066-3e6ff2d5a6d0" data-task="dbt-customer-risk-scoring" data-agent="data-agent" data-outcome="pass">
+<summary><span>Customer risk</span><span>data-agent</span><code>ccd3d5e0</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Require one row per customer ID.</p>
+<p>Recorded file operations · 8 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-customer-risk-scoring.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/c48c4770-5f30-4895-8562-777e04fe5ea4">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>11 passed</td></tr><tr><th>Original</th><td>1</td><td>11 passed</td></tr><tr><th>Patched</th><td>1</td><td>12 passed</td></tr></tbody></table><p class="id">Trial <code>ccd3d5e0-88c3-4f85-b066-3e6ff2d5a6d0</code></p>
+<a href="#t-ccd3d5e0-88c3-4f85-b066-3e6ff2d5a6d0">Link to this attempt</a></div></div></details>
+<details id="t-d142856c-ec0e-4801-8910-9eb7389f988d" data-task="dbt-customer-risk-scoring" data-agent="data-agent" data-outcome="pass">
+<summary><span>Customer risk</span><span>data-agent</span><code>d142856c</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Require one row per customer ID.</p>
+<p>Recorded file operations · 7 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-customer-risk-scoring.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/c48c4770-5f30-4895-8562-777e04fe5ea4">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>11 passed</td></tr><tr><th>Original</th><td>1</td><td>11 passed</td></tr><tr><th>Patched</th><td>1</td><td>12 passed</td></tr></tbody></table><p class="id">Trial <code>d142856c-ec0e-4801-8910-9eb7389f988d</code></p>
+<a href="#t-d142856c-ec0e-4801-8910-9eb7389f988d">Link to this attempt</a></div></div></details>
+<details id="t-26857c3b-6d32-4b3a-9036-915571b50b9b" data-task="dbt-customer-risk-scoring" data-agent="jitto-build" data-outcome="pass">
+<summary><span>Customer risk</span><span>Jitto Build</span><code>26857c3b</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Require one row per customer ID.</p>
+<p>Literal writes and edits · 7 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-customer-risk-scoring.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/7f4329f0-4d29-4fbc-a337-eb1754ae768e">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>11 passed</td></tr><tr><th>Original</th><td>1</td><td>11 passed</td></tr><tr><th>Patched</th><td>1</td><td>12 passed</td></tr></tbody></table><p class="id">Trial <code>26857c3b-6d32-4b3a-9036-915571b50b9b</code></p>
+<a href="#t-26857c3b-6d32-4b3a-9036-915571b50b9b">Link to this attempt</a></div></div></details>
+<details id="t-75cd671a-7fbc-439d-b6ce-e0a9ff8199ba" data-task="dbt-customer-risk-scoring" data-agent="jitto-build" data-outcome="pass">
+<summary><span>Customer risk</span><span>Jitto Build</span><code>75cd671a</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Require one row per customer ID.</p>
+<p>Isolated file edits · 7 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-customer-risk-scoring.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/7f4329f0-4d29-4fbc-a337-eb1754ae768e">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>11 passed</td></tr><tr><th>Original</th><td>1</td><td>11 passed</td></tr><tr><th>Patched</th><td>1</td><td>12 passed</td></tr></tbody></table><p class="id">Trial <code>75cd671a-7fbc-439d-b6ce-e0a9ff8199ba</code></p>
+<a href="#t-75cd671a-7fbc-439d-b6ce-e0a9ff8199ba">Link to this attempt</a></div></div></details>
+<details id="t-b283eb4b-ac9a-4851-be52-fa643de75be4" data-task="dbt-customer-risk-scoring" data-agent="jitto-build" data-outcome="pass">
+<summary><span>Customer risk</span><span>Jitto Build</span><code>b283eb4b</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Require one row per customer ID.</p>
+<p>Isolated file edits · 7 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-customer-risk-scoring.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/7f4329f0-4d29-4fbc-a337-eb1754ae768e">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>11 passed</td></tr><tr><th>Original</th><td>1</td><td>11 passed</td></tr><tr><th>Patched</th><td>1</td><td>12 passed</td></tr></tbody></table><p class="id">Trial <code>b283eb4b-ac9a-4851-be52-fa643de75be4</code></p>
+<a href="#t-b283eb4b-ac9a-4851-be52-fa643de75be4">Link to this attempt</a></div></div></details>
+<details id="t-12ec0813-8079-40a1-81f5-80739b6d852b" data-task="dbt-fix-paid-search-attribution" data-agent="data-agent" data-outcome="pass">
+<summary><span>Paid search attribution</span><span>data-agent</span><code>12ec0813</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Compare row counts before comparing sets of report rows.</p>
+<p>Recorded file operations · 3 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-fix-paid-search-attribution.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/cbf09bac-f91b-4137-a93e-86d3b921f3cc">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>6 passed, 1 skipped</td></tr><tr><th>Original</th><td>1</td><td>6 passed, 1 skipped</td></tr><tr><th>Patched</th><td>1</td><td>6 passed, 1 skipped</td></tr></tbody></table><p class="id">Trial <code>12ec0813-8079-40a1-81f5-80739b6d852b</code></p>
+<a href="#t-12ec0813-8079-40a1-81f5-80739b6d852b">Link to this attempt</a></div></div></details>
+<details id="t-27b021f3-d5b1-47c9-864d-b55e8c6dfd8d" data-task="dbt-fix-paid-search-attribution" data-agent="data-agent" data-outcome="pass">
+<summary><span>Paid search attribution</span><span>data-agent</span><code>27b021f3</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Compare row counts before comparing sets of report rows.</p>
+<p>Recorded file operations · 3 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-fix-paid-search-attribution.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/cbf09bac-f91b-4137-a93e-86d3b921f3cc">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>6 passed, 1 skipped</td></tr><tr><th>Original</th><td>1</td><td>6 passed, 1 skipped</td></tr><tr><th>Patched</th><td>1</td><td>6 passed, 1 skipped</td></tr></tbody></table><p class="id">Trial <code>27b021f3-d5b1-47c9-864d-b55e8c6dfd8d</code></p>
+<a href="#t-27b021f3-d5b1-47c9-864d-b55e8c6dfd8d">Link to this attempt</a></div></div></details>
+<details id="t-298cbfdd-8ce1-453b-8498-d0ff1dd0181d" data-task="dbt-fix-paid-search-attribution" data-agent="data-agent" data-outcome="pass">
+<summary><span>Paid search attribution</span><span>data-agent</span><code>298cbfdd</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Compare row counts before comparing sets of report rows.</p>
+<p>Recorded file operations · 3 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-fix-paid-search-attribution.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/cbf09bac-f91b-4137-a93e-86d3b921f3cc">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>6 passed, 1 skipped</td></tr><tr><th>Original</th><td>1</td><td>6 passed, 1 skipped</td></tr><tr><th>Patched</th><td>1</td><td>6 passed, 1 skipped</td></tr></tbody></table><p class="id">Trial <code>298cbfdd-8ce1-453b-8498-d0ff1dd0181d</code></p>
+<a href="#t-298cbfdd-8ce1-453b-8498-d0ff1dd0181d">Link to this attempt</a></div></div></details>
+<details id="t-13cdfeea-93a3-4129-9b98-dc1904b73782" data-task="dbt-fix-paid-search-attribution" data-agent="jitto-build" data-outcome="pass">
+<summary><span>Paid search attribution</span><span>Jitto Build</span><code>13cdfeea</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Compare row counts before comparing sets of report rows.</p>
+<p>Isolated file edits · 4 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-fix-paid-search-attribution.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/1ac7edd0-9a2b-4d46-97d4-50cba20a9871">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>6 passed, 1 skipped</td></tr><tr><th>Original</th><td>1</td><td>6 passed, 1 skipped</td></tr><tr><th>Patched</th><td>1</td><td>6 passed, 1 skipped</td></tr></tbody></table><p class="id">Trial <code>13cdfeea-93a3-4129-9b98-dc1904b73782</code></p>
+<a href="#t-13cdfeea-93a3-4129-9b98-dc1904b73782">Link to this attempt</a></div></div></details>
+<details id="t-67dd613b-df79-46b1-a731-b932b9223d2f" data-task="dbt-fix-paid-search-attribution" data-agent="jitto-build" data-outcome="pass">
+<summary><span>Paid search attribution</span><span>Jitto Build</span><code>67dd613b</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Compare row counts before comparing sets of report rows.</p>
+<p>Literal writes and edits · 3 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-fix-paid-search-attribution.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/1ac7edd0-9a2b-4d46-97d4-50cba20a9871">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>6 passed, 1 skipped</td></tr><tr><th>Original</th><td>1</td><td>6 passed, 1 skipped</td></tr><tr><th>Patched</th><td>1</td><td>6 passed, 1 skipped</td></tr></tbody></table><p class="id">Trial <code>67dd613b-df79-46b1-a731-b932b9223d2f</code></p>
+<a href="#t-67dd613b-df79-46b1-a731-b932b9223d2f">Link to this attempt</a></div></div></details>
+<details id="t-ccb7728a-7a08-44ba-b3de-6b3a97fda078" data-task="dbt-fix-paid-search-attribution" data-agent="jitto-build" data-outcome="pass">
+<summary><span>Paid search attribution</span><span>Jitto Build</span><code>ccb7728a</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Compare row counts before comparing sets of report rows.</p>
+<p>Isolated file edits · 4 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-fix-paid-search-attribution.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/1ac7edd0-9a2b-4d46-97d4-50cba20a9871">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>6 passed, 1 skipped</td></tr><tr><th>Original</th><td>1</td><td>6 passed, 1 skipped</td></tr><tr><th>Patched</th><td>1</td><td>6 passed, 1 skipped</td></tr></tbody></table><p class="id">Trial <code>ccb7728a-7a08-44ba-b3de-6b3a97fda078</code></p>
+<a href="#t-ccb7728a-7a08-44ba-b3de-6b3a97fda078">Link to this attempt</a></div></div></details>
+<details id="t-14066e8b-f3ea-49cc-9940-ad78d4e0d866" data-task="dbt-hr-analytics" data-agent="data-agent" data-outcome="pass">
+<summary><span>HR analytics</span><span>data-agent</span><code>14066e8b</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check employee IDs for duplicates.</p>
+<p>Recorded file operations · 25 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-hr-analytics.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/43974998-79e4-4eef-80f0-1fb69c3aa7cd">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>32 passed</td></tr><tr><th>Original</th><td>1</td><td>32 passed</td></tr><tr><th>Patched</th><td>1</td><td>33 passed</td></tr></tbody></table><p class="id">Trial <code>14066e8b-f3ea-49cc-9940-ad78d4e0d866</code></p>
+<a href="#t-14066e8b-f3ea-49cc-9940-ad78d4e0d866">Link to this attempt</a></div></div></details>
+<details id="t-69841086-8125-430b-906e-b79b098deaf2" data-task="dbt-hr-analytics" data-agent="data-agent" data-outcome="pass">
+<summary><span>HR analytics</span><span>data-agent</span><code>69841086</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check employee IDs for duplicates.</p>
+<p>Recorded file operations · 22 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-hr-analytics.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/43974998-79e4-4eef-80f0-1fb69c3aa7cd">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>32 passed</td></tr><tr><th>Original</th><td>1</td><td>32 passed</td></tr><tr><th>Patched</th><td>1</td><td>33 passed</td></tr></tbody></table><p class="id">Trial <code>69841086-8125-430b-906e-b79b098deaf2</code></p>
+<a href="#t-69841086-8125-430b-906e-b79b098deaf2">Link to this attempt</a></div></div></details>
+<details id="t-d06d8457-5669-4ed6-8fb9-669e838ff924" data-task="dbt-hr-analytics" data-agent="data-agent" data-outcome="fail">
+<summary><span>HR analytics</span><span>data-agent</span><code>d06d8457</code>
+<span class="pair">0 → 0</span><span class="verdict fail">Kept fail</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check employee IDs for duplicates.</p>
+<p>Recorded file operations · 22 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-hr-analytics.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/43974998-79e4-4eef-80f0-1fb69c3aa7cd">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>0</td><td>31 passed, 1 failed</td></tr><tr><th>Original</th><td>0</td><td>31 passed, 1 failed</td></tr><tr><th>Patched</th><td>0</td><td>32 passed, 1 failed</td></tr></tbody></table><p>Failed or errored checks · <code>TestPhase4DataQuality::test_manager_hierarchy_valid</code></p><p class="id">Trial <code>d06d8457-5669-4ed6-8fb9-669e838ff924</code></p>
+<a href="#t-d06d8457-5669-4ed6-8fb9-669e838ff924">Link to this attempt</a></div></div></details>
+<details id="t-5a73fcea-2e1e-4656-b037-f10876b71ac7" data-task="dbt-hr-analytics" data-agent="jitto-build" data-outcome="pass">
+<summary><span>HR analytics</span><span>Jitto Build</span><code>5a73fcea</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check employee IDs for duplicates.</p>
+<p>Isolated file edits · 26 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-hr-analytics.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/ea38e2de-20e3-4c67-a301-cc9a9cc0e1c3">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>32 passed</td></tr><tr><th>Original</th><td>1</td><td>32 passed</td></tr><tr><th>Patched</th><td>1</td><td>33 passed</td></tr></tbody></table><p class="id">Trial <code>5a73fcea-2e1e-4656-b037-f10876b71ac7</code></p>
+<a href="#t-5a73fcea-2e1e-4656-b037-f10876b71ac7">Link to this attempt</a></div></div></details>
+<details id="t-958e38df-443f-4b44-977f-4168845fe9e7" data-task="dbt-hr-analytics" data-agent="jitto-build" data-outcome="pass">
+<summary><span>HR analytics</span><span>Jitto Build</span><code>958e38df</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check employee IDs for duplicates.</p>
+<p>Isolated file edits · 30 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-hr-analytics.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/ea38e2de-20e3-4c67-a301-cc9a9cc0e1c3">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>32 passed</td></tr><tr><th>Original</th><td>1</td><td>32 passed</td></tr><tr><th>Patched</th><td>1</td><td>33 passed</td></tr></tbody></table><p class="id">Trial <code>958e38df-443f-4b44-977f-4168845fe9e7</code></p>
+<a href="#t-958e38df-443f-4b44-977f-4168845fe9e7">Link to this attempt</a></div></div></details>
+<details id="t-bbbadc84-e7a8-4104-b917-3bcd0f25b987" data-task="dbt-hr-analytics" data-agent="jitto-build" data-outcome="pass">
+<summary><span>HR analytics</span><span>Jitto Build</span><code>bbbadc84</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check employee IDs for duplicates.</p>
+<p>Literal writes and edits · 23 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-hr-analytics.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/ea38e2de-20e3-4c67-a301-cc9a9cc0e1c3">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>32 passed</td></tr><tr><th>Original</th><td>1</td><td>32 passed</td></tr><tr><th>Patched</th><td>1</td><td>33 passed</td></tr></tbody></table><p class="id">Trial <code>bbbadc84-e7a8-4104-b917-3bcd0f25b987</code></p>
+<a href="#t-bbbadc84-e7a8-4104-b917-3bcd0f25b987">Link to this attempt</a></div></div></details>
+<details id="t-8beb25e2-8ea8-4439-8625-693901ade58b" data-task="dbt-inventory-stockout-risk" data-agent="data-agent" data-outcome="fail">
+<summary><span>Stockout risk</span><span>data-agent</span><code>8beb25e2</code>
+<span class="pair">0 → 0</span><span class="verdict fail">Kept fail</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check the number of warehouse and product variant pairs against the source.</p>
+<p>Recorded file operations · 8 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-inventory-stockout-risk.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/c48c4770-5f30-4895-8562-777e04fe5ea4">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>0</td><td>17 passed, 1 failed</td></tr><tr><th>Original</th><td>0</td><td>17 passed, 1 failed</td></tr><tr><th>Patched</th><td>0</td><td>17 passed, 1 failed</td></tr></tbody></table><p>Failed or errored checks · <code>test_trend_direction_classification</code></p><p class="id">Trial <code>8beb25e2-8ea8-4439-8625-693901ade58b</code></p>
+<a href="#t-8beb25e2-8ea8-4439-8625-693901ade58b">Link to this attempt</a></div></div></details>
+<details id="t-9f450285-1257-4c52-87df-eba7e51e0660" data-task="dbt-inventory-stockout-risk" data-agent="data-agent" data-outcome="pass">
+<summary><span>Stockout risk</span><span>data-agent</span><code>9f450285</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check the number of warehouse and product variant pairs against the source.</p>
+<p>Recorded file operations · 8 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-inventory-stockout-risk.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/c48c4770-5f30-4895-8562-777e04fe5ea4">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>18 passed</td></tr><tr><th>Original</th><td>1</td><td>18 passed</td></tr><tr><th>Patched</th><td>1</td><td>18 passed</td></tr></tbody></table><p class="id">Trial <code>9f450285-1257-4c52-87df-eba7e51e0660</code></p>
+<a href="#t-9f450285-1257-4c52-87df-eba7e51e0660">Link to this attempt</a></div></div></details>
+<details id="t-efc718e3-a142-429a-83c8-2fb0933420a8" data-task="dbt-inventory-stockout-risk" data-agent="data-agent" data-outcome="pass">
+<summary><span>Stockout risk</span><span>data-agent</span><code>efc718e3</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check the number of warehouse and product variant pairs against the source.</p>
+<p>Recorded file operations · 8 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-inventory-stockout-risk.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/c48c4770-5f30-4895-8562-777e04fe5ea4">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>18 passed</td></tr><tr><th>Original</th><td>1</td><td>18 passed</td></tr><tr><th>Patched</th><td>1</td><td>18 passed</td></tr></tbody></table><p class="id">Trial <code>efc718e3-a142-429a-83c8-2fb0933420a8</code></p>
+<a href="#t-efc718e3-a142-429a-83c8-2fb0933420a8">Link to this attempt</a></div></div></details>
+<details id="t-25e5037c-1f44-4f4c-9875-34d4dc8121c9" data-task="dbt-inventory-stockout-risk" data-agent="jitto-build" data-outcome="pass">
+<summary><span>Stockout risk</span><span>Jitto Build</span><code>25e5037c</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check the number of warehouse and product variant pairs against the source.</p>
+<p>Isolated file edits · 12 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-inventory-stockout-risk.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/ea38e2de-20e3-4c67-a301-cc9a9cc0e1c3">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>18 passed</td></tr><tr><th>Original</th><td>1</td><td>18 passed</td></tr><tr><th>Patched</th><td>1</td><td>18 passed</td></tr></tbody></table><p class="id">Trial <code>25e5037c-1f44-4f4c-9875-34d4dc8121c9</code></p>
+<a href="#t-25e5037c-1f44-4f4c-9875-34d4dc8121c9">Link to this attempt</a></div></div></details>
+<details id="t-60a4dbcb-6e8b-4b83-9f00-c4a7a66b3ec8" data-task="dbt-inventory-stockout-risk" data-agent="jitto-build" data-outcome="pass">
+<summary><span>Stockout risk</span><span>Jitto Build</span><code>60a4dbcb</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check the number of warehouse and product variant pairs against the source.</p>
+<p>Isolated file edits · 14 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-inventory-stockout-risk.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/ea38e2de-20e3-4c67-a301-cc9a9cc0e1c3">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>18 passed</td></tr><tr><th>Original</th><td>1</td><td>18 passed</td></tr><tr><th>Patched</th><td>1</td><td>18 passed</td></tr></tbody></table><p class="id">Trial <code>60a4dbcb-6e8b-4b83-9f00-c4a7a66b3ec8</code></p>
+<a href="#t-60a4dbcb-6e8b-4b83-9f00-c4a7a66b3ec8">Link to this attempt</a></div></div></details>
+<details id="t-a85f8fca-4144-431a-8fec-da665a6c857d" data-task="dbt-inventory-stockout-risk" data-agent="jitto-build" data-outcome="pass">
+<summary><span>Stockout risk</span><span>Jitto Build</span><code>a85f8fca</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check the number of warehouse and product variant pairs against the source.</p>
+<p>Isolated file edits · 12 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-inventory-stockout-risk.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/ea38e2de-20e3-4c67-a301-cc9a9cc0e1c3">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>18 passed</td></tr><tr><th>Original</th><td>1</td><td>18 passed</td></tr><tr><th>Patched</th><td>1</td><td>18 passed</td></tr></tbody></table><p class="id">Trial <code>a85f8fca-4144-431a-8fec-da665a6c857d</code></p>
+<a href="#t-a85f8fca-4144-431a-8fec-da665a6c857d">Link to this attempt</a></div></div></details>
+<details id="t-413f9782-7569-4587-9120-9dc01b353cbc" data-task="dbt-inventory-turnover-analysis" data-agent="data-agent" data-outcome="fail">
+<summary><span>Inventory turnover</span><span>data-agent</span><code>413f9782</code>
+<span class="pair">0 → 0</span><span class="verdict fail">Kept fail</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check that each SKU and warehouse pair occurs only once.</p>
+<p>Recorded file operations · 6 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-inventory-turnover-analysis.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/43974998-79e4-4eef-80f0-1fb69c3aa7cd">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>0</td><td>8 passed, 2 failed</td></tr><tr><th>Original</th><td>0</td><td>8 passed, 2 failed</td></tr><tr><th>Patched</th><td>0</td><td>9 passed, 2 failed</td></tr></tbody></table><p>Failed or errored checks · <code>test_sales_reconciliation_sample, test_turnover_days_supply_relationship</code></p><p class="id">Trial <code>413f9782-7569-4587-9120-9dc01b353cbc</code></p>
+<a href="#t-413f9782-7569-4587-9120-9dc01b353cbc">Link to this attempt</a></div></div></details>
+<details id="t-a048160c-c2f2-40ff-acad-63186970fd07" data-task="dbt-inventory-turnover-analysis" data-agent="data-agent" data-outcome="fail">
+<summary><span>Inventory turnover</span><span>data-agent</span><code>a048160c</code>
+<span class="pair">0 → 0</span><span class="verdict fail">Kept fail</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check that each SKU and warehouse pair occurs only once.</p>
+<p>Recorded file operations · 5 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-inventory-turnover-analysis.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/43974998-79e4-4eef-80f0-1fb69c3aa7cd">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>0</td><td>8 passed, 2 failed</td></tr><tr><th>Original</th><td>0</td><td>8 passed, 2 failed</td></tr><tr><th>Patched</th><td>0</td><td>9 passed, 2 failed</td></tr></tbody></table><p>Failed or errored checks · <code>test_sales_reconciliation_sample, test_turnover_days_supply_relationship</code></p><p class="id">Trial <code>a048160c-c2f2-40ff-acad-63186970fd07</code></p>
+<a href="#t-a048160c-c2f2-40ff-acad-63186970fd07">Link to this attempt</a></div></div></details>
+<details id="t-f813201b-98ab-4513-ab1f-920d33ef4944" data-task="dbt-inventory-turnover-analysis" data-agent="data-agent" data-outcome="fail">
+<summary><span>Inventory turnover</span><span>data-agent</span><code>f813201b</code>
+<span class="pair">0 → 0</span><span class="verdict fail">Kept fail</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check that each SKU and warehouse pair occurs only once.</p>
+<p>Recorded file operations · 6 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-inventory-turnover-analysis.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/43974998-79e4-4eef-80f0-1fb69c3aa7cd">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>0</td><td>8 passed, 2 failed</td></tr><tr><th>Original</th><td>0</td><td>8 passed, 2 failed</td></tr><tr><th>Patched</th><td>0</td><td>9 passed, 2 failed</td></tr></tbody></table><p>Failed or errored checks · <code>test_sales_reconciliation_sample, test_turnover_days_supply_relationship</code></p><p class="id">Trial <code>f813201b-98ab-4513-ab1f-920d33ef4944</code></p>
+<a href="#t-f813201b-98ab-4513-ab1f-920d33ef4944">Link to this attempt</a></div></div></details>
+<details id="t-569286ea-abb6-4df9-8655-245a3fa9533f" data-task="dbt-inventory-turnover-analysis" data-agent="jitto-build" data-outcome="fail">
+<summary><span>Inventory turnover</span><span>Jitto Build</span><code>569286ea</code>
+<span class="pair">0 → 0</span><span class="verdict fail">Kept fail</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check that each SKU and warehouse pair occurs only once.</p>
+<p>Literal writes and edits · 5 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-inventory-turnover-analysis.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/d944c515-459b-4a60-b103-7bca1d2f3db3">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>0</td><td>8 passed, 2 failed</td></tr><tr><th>Original</th><td>0</td><td>8 passed, 2 failed</td></tr><tr><th>Patched</th><td>0</td><td>9 passed, 2 failed</td></tr></tbody></table><p>Failed or errored checks · <code>test_edge_cases_zero_sales, test_sales_reconciliation_sample</code></p><p class="id">Trial <code>569286ea-abb6-4df9-8655-245a3fa9533f</code></p>
+<a href="#t-569286ea-abb6-4df9-8655-245a3fa9533f">Link to this attempt</a></div></div></details>
+<details id="t-85603c6e-6966-4168-8ae7-fc0b9762a537" data-task="dbt-inventory-turnover-analysis" data-agent="jitto-build" data-outcome="fail">
+<summary><span>Inventory turnover</span><span>Jitto Build</span><code>85603c6e</code>
+<span class="pair">0 → 0</span><span class="verdict fail">Kept fail</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check that each SKU and warehouse pair occurs only once.</p>
+<p>Isolated file edits · 9 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-inventory-turnover-analysis.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/d944c515-459b-4a60-b103-7bca1d2f3db3">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>0</td><td>9 passed, 1 failed</td></tr><tr><th>Original</th><td>0</td><td>9 passed, 1 failed</td></tr><tr><th>Patched</th><td>0</td><td>10 passed, 1 failed</td></tr></tbody></table><p>Failed or errored checks · <code>test_sales_reconciliation_sample</code></p><p class="id">Trial <code>85603c6e-6966-4168-8ae7-fc0b9762a537</code></p>
+<a href="#t-85603c6e-6966-4168-8ae7-fc0b9762a537">Link to this attempt</a></div></div></details>
+<details id="t-bbaf161f-5ae6-4140-8322-c03f35c236f5" data-task="dbt-inventory-turnover-analysis" data-agent="jitto-build" data-outcome="fail">
+<summary><span>Inventory turnover</span><span>Jitto Build</span><code>bbaf161f</code>
+<span class="pair">0 → 0</span><span class="verdict fail">Kept fail</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check that each SKU and warehouse pair occurs only once.</p>
+<p>Isolated file edits · 8 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-inventory-turnover-analysis.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/d944c515-459b-4a60-b103-7bca1d2f3db3">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>0</td><td>9 passed, 1 failed</td></tr><tr><th>Original</th><td>0</td><td>9 passed, 1 failed</td></tr><tr><th>Patched</th><td>0</td><td>10 passed, 1 failed</td></tr></tbody></table><p>Failed or errored checks · <code>test_sales_reconciliation_sample</code></p><p class="id">Trial <code>bbaf161f-5ae6-4140-8322-c03f35c236f5</code></p>
+<a href="#t-bbaf161f-5ae6-4140-8322-c03f35c236f5">Link to this attempt</a></div></div></details>
+<details id="t-5e21fdc6-baff-41a7-8530-31ea8661ed71" data-task="dbt-multi-warehouse-stock-rebalance" data-agent="data-agent" data-outcome="pass">
+<summary><span>Warehouse rebalancing</span><span>data-agent</span><code>5e21fdc6</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Require a distinct, non-null variant ID on each row.</p>
+<p>Recorded file operations · 3 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-multi-warehouse-stock-rebalance.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/cbf09bac-f91b-4137-a93e-86d3b921f3cc">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>1 passed</td></tr><tr><th>Original</th><td>1</td><td>1 passed</td></tr><tr><th>Patched</th><td>1</td><td>1 passed</td></tr></tbody></table><p class="id">Trial <code>5e21fdc6-baff-41a7-8530-31ea8661ed71</code></p>
+<a href="#t-5e21fdc6-baff-41a7-8530-31ea8661ed71">Link to this attempt</a></div></div></details>
+<details id="t-9d0544e1-8bef-459e-9509-c8e035145678" data-task="dbt-multi-warehouse-stock-rebalance" data-agent="data-agent" data-outcome="fail">
+<summary><span>Warehouse rebalancing</span><span>data-agent</span><code>9d0544e1</code>
+<span class="pair">0 → 0</span><span class="verdict fail">Kept fail</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Require a distinct, non-null variant ID on each row.</p>
+<p>Recorded file operations · 3 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-multi-warehouse-stock-rebalance.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/cbf09bac-f91b-4137-a93e-86d3b921f3cc">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>0</td><td>1 failed</td></tr><tr><th>Original</th><td>0</td><td>1 failed</td></tr><tr><th>Patched</th><td>0</td><td>1 failed</td></tr></tbody></table><p>Failed or errored checks · <code>test_solution</code></p><p class="id">Trial <code>9d0544e1-8bef-459e-9509-c8e035145678</code></p>
+<a href="#t-9d0544e1-8bef-459e-9509-c8e035145678">Link to this attempt</a></div></div></details>
+<details id="t-a9dea78b-8421-434a-893b-2fc59142cfd7" data-task="dbt-multi-warehouse-stock-rebalance" data-agent="data-agent" data-outcome="pass">
+<summary><span>Warehouse rebalancing</span><span>data-agent</span><code>a9dea78b</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Require a distinct, non-null variant ID on each row.</p>
+<p>Recorded file operations · 3 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-multi-warehouse-stock-rebalance.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/cbf09bac-f91b-4137-a93e-86d3b921f3cc">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>1 passed</td></tr><tr><th>Original</th><td>1</td><td>1 passed</td></tr><tr><th>Patched</th><td>1</td><td>1 passed</td></tr></tbody></table><p class="id">Trial <code>a9dea78b-8421-434a-893b-2fc59142cfd7</code></p>
+<a href="#t-a9dea78b-8421-434a-893b-2fc59142cfd7">Link to this attempt</a></div></div></details>
+<details id="t-106d2c13-2524-4414-8d69-e8367c24ef58" data-task="dbt-multi-warehouse-stock-rebalance" data-agent="jitto-build" data-outcome="pass">
+<summary><span>Warehouse rebalancing</span><span>Jitto Build</span><code>106d2c13</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Require a distinct, non-null variant ID on each row.</p>
+<p>Literal writes and edits · 2 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-multi-warehouse-stock-rebalance.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/deb1c2e8-241a-4167-987c-321d63481480">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>1 passed</td></tr><tr><th>Original</th><td>1</td><td>1 passed</td></tr><tr><th>Patched</th><td>1</td><td>1 passed</td></tr></tbody></table><p class="id">Trial <code>106d2c13-2524-4414-8d69-e8367c24ef58</code></p>
+<a href="#t-106d2c13-2524-4414-8d69-e8367c24ef58">Link to this attempt</a></div></div></details>
+<details id="t-18f34e04-b01a-40bc-84a9-ed03d2bf5abd" data-task="dbt-multi-warehouse-stock-rebalance" data-agent="jitto-build" data-outcome="pass">
+<summary><span>Warehouse rebalancing</span><span>Jitto Build</span><code>18f34e04</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Require a distinct, non-null variant ID on each row.</p>
+<p>Isolated file edits · 2 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-multi-warehouse-stock-rebalance.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/deb1c2e8-241a-4167-987c-321d63481480">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>1 passed</td></tr><tr><th>Original</th><td>1</td><td>1 passed</td></tr><tr><th>Patched</th><td>1</td><td>1 passed</td></tr></tbody></table><p class="id">Trial <code>18f34e04-b01a-40bc-84a9-ed03d2bf5abd</code></p>
+<a href="#t-18f34e04-b01a-40bc-84a9-ed03d2bf5abd">Link to this attempt</a></div></div></details>
+<details id="t-253c6e15-b8cd-4ef9-8257-2e7113cd1f4f" data-task="dbt-multi-warehouse-stock-rebalance" data-agent="jitto-build" data-outcome="pass">
+<summary><span>Warehouse rebalancing</span><span>Jitto Build</span><code>253c6e15</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Require a distinct, non-null variant ID on each row.</p>
+<p>Literal writes and edits · 2 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-multi-warehouse-stock-rebalance.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/deb1c2e8-241a-4167-987c-321d63481480">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>1 passed</td></tr><tr><th>Original</th><td>1</td><td>1 passed</td></tr><tr><th>Patched</th><td>1</td><td>1 passed</td></tr></tbody></table><p class="id">Trial <code>253c6e15-b8cd-4ef9-8257-2e7113cd1f4f</code></p>
+<a href="#t-253c6e15-b8cd-4ef9-8257-2e7113cd1f4f">Link to this attempt</a></div></div></details>
+<details id="t-11a345f9-8d63-40a9-81ea-b857a5fdc242" data-task="dbt-order-interval-metrics" data-agent="data-agent" data-outcome="fail">
+<summary><span>Order intervals</span><span>data-agent</span><code>11a345f9</code>
+<span class="pair">0 → 0</span><span class="verdict fail">Kept fail</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check that the customer ID is unique across rows.</p>
+<p>Recorded file operations · 4 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-order-interval-metrics.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/cbf09bac-f91b-4137-a93e-86d3b921f3cc">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>0</td><td>62 passed, 1 failed</td></tr><tr><th>Original</th><td>0</td><td>62 passed, 1 failed</td></tr><tr><th>Patched</th><td>0</td><td>63 passed, 1 failed</td></tr></tbody></table><p>Failed or errored checks · <code>TestPhase4SpotChecks::test_tier_distribution</code></p><p class="id">Trial <code>11a345f9-8d63-40a9-81ea-b857a5fdc242</code></p>
+<a href="#t-11a345f9-8d63-40a9-81ea-b857a5fdc242">Link to this attempt</a></div></div></details>
+<details id="t-306f940f-1dec-4953-987b-f47aaabb8525" data-task="dbt-order-interval-metrics" data-agent="data-agent" data-outcome="fail">
+<summary><span>Order intervals</span><span>data-agent</span><code>306f940f</code>
+<span class="pair">0 → 0</span><span class="verdict fail">Kept fail</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check that the customer ID is unique across rows.</p>
+<p>Recorded file operations · 4 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-order-interval-metrics.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/cbf09bac-f91b-4137-a93e-86d3b921f3cc">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>0</td><td>62 passed, 1 failed</td></tr><tr><th>Original</th><td>0</td><td>62 passed, 1 failed</td></tr><tr><th>Patched</th><td>0</td><td>63 passed, 1 failed</td></tr></tbody></table><p>Failed or errored checks · <code>TestPhase4SpotChecks::test_tier_distribution</code></p><p class="id">Trial <code>306f940f-1dec-4953-987b-f47aaabb8525</code></p>
+<a href="#t-306f940f-1dec-4953-987b-f47aaabb8525">Link to this attempt</a></div></div></details>
+<details id="t-959c9822-c66c-45c5-b57e-d5d9c8040cec" data-task="dbt-order-interval-metrics" data-agent="data-agent" data-outcome="fail">
+<summary><span>Order intervals</span><span>data-agent</span><code>959c9822</code>
+<span class="pair">0 → 0</span><span class="verdict fail">Kept fail</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check that the customer ID is unique across rows.</p>
+<p>Recorded file operations · 4 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-order-interval-metrics.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/cbf09bac-f91b-4137-a93e-86d3b921f3cc">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>0</td><td>62 passed, 1 failed</td></tr><tr><th>Original</th><td>0</td><td>62 passed, 1 failed</td></tr><tr><th>Patched</th><td>0</td><td>63 passed, 1 failed</td></tr></tbody></table><p>Failed or errored checks · <code>TestPhase4SpotChecks::test_tier_distribution</code></p><p class="id">Trial <code>959c9822-c66c-45c5-b57e-d5d9c8040cec</code></p>
+<a href="#t-959c9822-c66c-45c5-b57e-d5d9c8040cec">Link to this attempt</a></div></div></details>
+<details id="t-08a35cd4-8f2e-47dc-86cf-7aecac1d56a6" data-task="dbt-order-interval-metrics" data-agent="jitto-build" data-outcome="fail">
+<summary><span>Order intervals</span><span>Jitto Build</span><code>08a35cd4</code>
+<span class="pair">0 → 0</span><span class="verdict fail">Kept fail</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check that the customer ID is unique across rows.</p>
+<p>Isolated file edits · 4 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-order-interval-metrics.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/782ba1ec-a313-43dd-b04d-624bdc71ca5b">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>0</td><td>62 passed, 1 failed</td></tr><tr><th>Original</th><td>0</td><td>62 passed, 1 failed</td></tr><tr><th>Patched</th><td>0</td><td>63 passed, 1 failed</td></tr></tbody></table><p>Failed or errored checks · <code>TestPhase4SpotChecks::test_tier_distribution</code></p><p class="id">Trial <code>08a35cd4-8f2e-47dc-86cf-7aecac1d56a6</code></p>
+<a href="#t-08a35cd4-8f2e-47dc-86cf-7aecac1d56a6">Link to this attempt</a></div></div></details>
+<details id="t-74ec8ba1-88f4-4718-87df-26c78c90d262" data-task="dbt-order-interval-metrics" data-agent="jitto-build" data-outcome="fail">
+<summary><span>Order intervals</span><span>Jitto Build</span><code>74ec8ba1</code>
+<span class="pair">0 → 0</span><span class="verdict fail">Kept fail</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check that the customer ID is unique across rows.</p>
+<p>Isolated file edits · 4 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-order-interval-metrics.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/782ba1ec-a313-43dd-b04d-624bdc71ca5b">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>0</td><td>62 passed, 1 failed</td></tr><tr><th>Original</th><td>0</td><td>62 passed, 1 failed</td></tr><tr><th>Patched</th><td>0</td><td>63 passed, 1 failed</td></tr></tbody></table><p>Failed or errored checks · <code>TestPhase4SpotChecks::test_tier_distribution</code></p><p class="id">Trial <code>74ec8ba1-88f4-4718-87df-26c78c90d262</code></p>
+<a href="#t-74ec8ba1-88f4-4718-87df-26c78c90d262">Link to this attempt</a></div></div></details>
+<details id="t-d7f4f813-ba1f-4f7d-9a43-0f8608a6f3bf" data-task="dbt-order-interval-metrics" data-agent="jitto-build" data-outcome="fail">
+<summary><span>Order intervals</span><span>Jitto Build</span><code>d7f4f813</code>
+<span class="pair">0 → 0</span><span class="verdict fail">Kept fail</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check that the customer ID is unique across rows.</p>
+<p>Literal writes and edits · 4 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-order-interval-metrics.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/782ba1ec-a313-43dd-b04d-624bdc71ca5b">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>0</td><td>62 passed, 1 failed</td></tr><tr><th>Original</th><td>0</td><td>62 passed, 1 failed</td></tr><tr><th>Patched</th><td>0</td><td>63 passed, 1 failed</td></tr></tbody></table><p>Failed or errored checks · <code>TestPhase4SpotChecks::test_tier_distribution</code></p><p class="id">Trial <code>d7f4f813-ba1f-4f7d-9a43-0f8608a6f3bf</code></p>
+<a href="#t-d7f4f813-ba1f-4f7d-9a43-0f8608a6f3bf">Link to this attempt</a></div></div></details>
+<details id="t-0c37a383-e4be-44db-bcfc-b9b7d198d5d1" data-task="dbt-product-return-analysis" data-agent="data-agent" data-outcome="pass">
+<summary><span>Product returns</span><span>data-agent</span><code>0c37a383</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Require a distinct, non-null product ID on each row.</p>
+<p>Recorded file operations · 3 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-product-return-analysis.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/cbf09bac-f91b-4137-a93e-86d3b921f3cc">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>1 passed</td></tr><tr><th>Original</th><td>1</td><td>1 passed</td></tr><tr><th>Patched</th><td>1</td><td>1 passed</td></tr></tbody></table><p class="id">Trial <code>0c37a383-e4be-44db-bcfc-b9b7d198d5d1</code></p>
+<a href="#t-0c37a383-e4be-44db-bcfc-b9b7d198d5d1">Link to this attempt</a></div></div></details>
+<details id="t-49e9bb04-a8e2-4452-ba78-df70aa625bd9" data-task="dbt-product-return-analysis" data-agent="data-agent" data-outcome="pass">
+<summary><span>Product returns</span><span>data-agent</span><code>49e9bb04</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Require a distinct, non-null product ID on each row.</p>
+<p>Recorded file operations · 3 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-product-return-analysis.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/cbf09bac-f91b-4137-a93e-86d3b921f3cc">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>1 passed</td></tr><tr><th>Original</th><td>1</td><td>1 passed</td></tr><tr><th>Patched</th><td>1</td><td>1 passed</td></tr></tbody></table><p class="id">Trial <code>49e9bb04-a8e2-4452-ba78-df70aa625bd9</code></p>
+<a href="#t-49e9bb04-a8e2-4452-ba78-df70aa625bd9">Link to this attempt</a></div></div></details>
+<details id="t-f581f462-896c-4dcb-8172-e5bd7886ac2b" data-task="dbt-product-return-analysis" data-agent="data-agent" data-outcome="pass">
+<summary><span>Product returns</span><span>data-agent</span><code>f581f462</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Require a distinct, non-null product ID on each row.</p>
+<p>Recorded file operations · 3 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-product-return-analysis.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/cbf09bac-f91b-4137-a93e-86d3b921f3cc">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>1 passed</td></tr><tr><th>Original</th><td>1</td><td>1 passed</td></tr><tr><th>Patched</th><td>1</td><td>1 passed</td></tr></tbody></table><p class="id">Trial <code>f581f462-896c-4dcb-8172-e5bd7886ac2b</code></p>
+<a href="#t-f581f462-896c-4dcb-8172-e5bd7886ac2b">Link to this attempt</a></div></div></details>
+<details id="t-8d326ae2-10e7-4c3c-8ca7-b2b2e4da16fc" data-task="dbt-product-return-analysis" data-agent="jitto-build" data-outcome="pass">
+<summary><span>Product returns</span><span>Jitto Build</span><code>8d326ae2</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Require a distinct, non-null product ID on each row.</p>
+<p>Literal writes and edits · 2 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-product-return-analysis.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/f9793306-407d-4d8e-827a-b0103e70bcf2">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>1 passed</td></tr><tr><th>Original</th><td>1</td><td>1 passed</td></tr><tr><th>Patched</th><td>1</td><td>1 passed</td></tr></tbody></table><p class="id">Trial <code>8d326ae2-10e7-4c3c-8ca7-b2b2e4da16fc</code></p>
+<a href="#t-8d326ae2-10e7-4c3c-8ca7-b2b2e4da16fc">Link to this attempt</a></div></div></details>
+<details id="t-a4fa0962-3afa-4a65-a455-145968845166" data-task="dbt-product-return-analysis" data-agent="jitto-build" data-outcome="fail">
+<summary><span>Product returns</span><span>Jitto Build</span><code>a4fa0962</code>
+<span class="pair">0 → 0</span><span class="verdict fail">Kept fail</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Require a distinct, non-null product ID on each row.</p>
+<p>Literal writes and edits · 2 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-product-return-analysis.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/f9793306-407d-4d8e-827a-b0103e70bcf2">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>0</td><td>1 failed</td></tr><tr><th>Original</th><td>0</td><td>1 failed</td></tr><tr><th>Patched</th><td>0</td><td>1 failed</td></tr></tbody></table><p>Failed or errored checks · <code>test_solution</code></p><p class="id">Trial <code>a4fa0962-3afa-4a65-a455-145968845166</code></p>
+<a href="#t-a4fa0962-3afa-4a65-a455-145968845166">Link to this attempt</a></div></div></details>
+<details id="t-fa07754b-77b8-4763-880d-d27833ad0f6a" data-task="dbt-product-return-analysis" data-agent="jitto-build" data-outcome="pass">
+<summary><span>Product returns</span><span>Jitto Build</span><code>fa07754b</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Require a distinct, non-null product ID on each row.</p>
+<p>Literal writes and edits · 2 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-product-return-analysis.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/f9793306-407d-4d8e-827a-b0103e70bcf2">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>1 passed</td></tr><tr><th>Original</th><td>1</td><td>1 passed</td></tr><tr><th>Patched</th><td>1</td><td>1 passed</td></tr></tbody></table><p class="id">Trial <code>fa07754b-77b8-4763-880d-d27833ad0f6a</code></p>
+<a href="#t-fa07754b-77b8-4763-880d-d27833ad0f6a">Link to this attempt</a></div></div></details>
+<details id="t-3d08f8a6-210b-4d4c-8e2f-3b36d1313b53" data-task="dbt-product-sales-velocity" data-agent="data-agent" data-outcome="pass">
+<summary><span>Sales velocity</span><span>data-agent</span><code>3d08f8a6</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check for repeated product IDs.</p>
+<p>Recorded file operations · 6 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-product-sales-velocity.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/43974998-79e4-4eef-80f0-1fb69c3aa7cd">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>60 passed</td></tr><tr><th>Original</th><td>1</td><td>60 passed</td></tr><tr><th>Patched</th><td>1</td><td>61 passed</td></tr></tbody></table><p class="id">Trial <code>3d08f8a6-210b-4d4c-8e2f-3b36d1313b53</code></p>
+<a href="#t-3d08f8a6-210b-4d4c-8e2f-3b36d1313b53">Link to this attempt</a></div></div></details>
+<details id="t-6547d586-72df-4aed-b6ed-287f9f832c45" data-task="dbt-product-sales-velocity" data-agent="data-agent" data-outcome="pass">
+<summary><span>Sales velocity</span><span>data-agent</span><code>6547d586</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check for repeated product IDs.</p>
+<p>Recorded file operations · 6 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-product-sales-velocity.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/43974998-79e4-4eef-80f0-1fb69c3aa7cd">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>60 passed</td></tr><tr><th>Original</th><td>1</td><td>60 passed</td></tr><tr><th>Patched</th><td>1</td><td>61 passed</td></tr></tbody></table><p class="id">Trial <code>6547d586-72df-4aed-b6ed-287f9f832c45</code></p>
+<a href="#t-6547d586-72df-4aed-b6ed-287f9f832c45">Link to this attempt</a></div></div></details>
+<details id="t-a04e6eb8-1a61-4f00-a82f-cace83347bb4" data-task="dbt-product-sales-velocity" data-agent="data-agent" data-outcome="pass">
+<summary><span>Sales velocity</span><span>data-agent</span><code>a04e6eb8</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check for repeated product IDs.</p>
+<p>Recorded file operations · 6 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-product-sales-velocity.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/43974998-79e4-4eef-80f0-1fb69c3aa7cd">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>60 passed</td></tr><tr><th>Original</th><td>1</td><td>60 passed</td></tr><tr><th>Patched</th><td>1</td><td>61 passed</td></tr></tbody></table><p class="id">Trial <code>a04e6eb8-1a61-4f00-a82f-cace83347bb4</code></p>
+<a href="#t-a04e6eb8-1a61-4f00-a82f-cace83347bb4">Link to this attempt</a></div></div></details>
+<details id="t-388fa440-95b6-4fce-b17d-a8c0f6fa4ca9" data-task="dbt-product-sales-velocity" data-agent="jitto-build" data-outcome="pass">
+<summary><span>Sales velocity</span><span>Jitto Build</span><code>388fa440</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check for repeated product IDs.</p>
+<p>Isolated file edits · 6 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-product-sales-velocity.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/ea38e2de-20e3-4c67-a301-cc9a9cc0e1c3">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>60 passed</td></tr><tr><th>Original</th><td>1</td><td>60 passed</td></tr><tr><th>Patched</th><td>1</td><td>61 passed</td></tr></tbody></table><p class="id">Trial <code>388fa440-95b6-4fce-b17d-a8c0f6fa4ca9</code></p>
+<a href="#t-388fa440-95b6-4fce-b17d-a8c0f6fa4ca9">Link to this attempt</a></div></div></details>
+<details id="t-6e03a0bd-5d6f-49e0-a137-27e626966366" data-task="dbt-product-sales-velocity" data-agent="jitto-build" data-outcome="pass">
+<summary><span>Sales velocity</span><span>Jitto Build</span><code>6e03a0bd</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check for repeated product IDs.</p>
+<p>Isolated file edits · 6 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-product-sales-velocity.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/ea38e2de-20e3-4c67-a301-cc9a9cc0e1c3">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>60 passed</td></tr><tr><th>Original</th><td>1</td><td>60 passed</td></tr><tr><th>Patched</th><td>1</td><td>61 passed</td></tr></tbody></table><p class="id">Trial <code>6e03a0bd-5d6f-49e0-a137-27e626966366</code></p>
+<a href="#t-6e03a0bd-5d6f-49e0-a137-27e626966366">Link to this attempt</a></div></div></details>
+<details id="t-7add408a-5a26-4a46-8168-70d35d372265" data-task="dbt-product-sales-velocity" data-agent="jitto-build" data-outcome="pass">
+<summary><span>Sales velocity</span><span>Jitto Build</span><code>7add408a</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check for repeated product IDs.</p>
+<p>Isolated file edits · 6 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-product-sales-velocity.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/ea38e2de-20e3-4c67-a301-cc9a9cc0e1c3">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>60 passed</td></tr><tr><th>Original</th><td>1</td><td>60 passed</td></tr><tr><th>Patched</th><td>1</td><td>61 passed</td></tr></tbody></table><p class="id">Trial <code>7add408a-5a26-4a46-8168-70d35d372265</code></p>
+<a href="#t-7add408a-5a26-4a46-8168-70d35d372265">Link to this attempt</a></div></div></details>
+<details id="t-7f3c7317-4b98-4572-af0f-9ec752ab0b72" data-task="dbt-warehouse-fulfillment-analytics" data-agent="data-agent" data-outcome="pass">
+<summary><span>Warehouse fulfillment</span><span>data-agent</span><code>7f3c7317</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Require a distinct, non-null warehouse ID on each row.</p>
+<p>Recorded file operations · 3 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-warehouse-fulfillment-analytics.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/43974998-79e4-4eef-80f0-1fb69c3aa7cd">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>1 passed</td></tr><tr><th>Original</th><td>1</td><td>1 passed</td></tr><tr><th>Patched</th><td>1</td><td>1 passed</td></tr></tbody></table><p class="id">Trial <code>7f3c7317-4b98-4572-af0f-9ec752ab0b72</code></p>
+<a href="#t-7f3c7317-4b98-4572-af0f-9ec752ab0b72">Link to this attempt</a></div></div></details>
+<details id="t-b86d8c3f-d553-4a07-b9f0-16356d3db027" data-task="dbt-warehouse-fulfillment-analytics" data-agent="data-agent" data-outcome="pass">
+<summary><span>Warehouse fulfillment</span><span>data-agent</span><code>b86d8c3f</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Require a distinct, non-null warehouse ID on each row.</p>
+<p>Recorded file operations · 3 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-warehouse-fulfillment-analytics.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/43974998-79e4-4eef-80f0-1fb69c3aa7cd">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>1 passed</td></tr><tr><th>Original</th><td>1</td><td>1 passed</td></tr><tr><th>Patched</th><td>1</td><td>1 passed</td></tr></tbody></table><p class="id">Trial <code>b86d8c3f-d553-4a07-b9f0-16356d3db027</code></p>
+<a href="#t-b86d8c3f-d553-4a07-b9f0-16356d3db027">Link to this attempt</a></div></div></details>
+<details id="t-fe75d765-65b3-4d46-bdf8-b11d4595a718" data-task="dbt-warehouse-fulfillment-analytics" data-agent="data-agent" data-outcome="pass">
+<summary><span>Warehouse fulfillment</span><span>data-agent</span><code>fe75d765</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Require a distinct, non-null warehouse ID on each row.</p>
+<p>Recorded file operations · 2 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-warehouse-fulfillment-analytics.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/43974998-79e4-4eef-80f0-1fb69c3aa7cd">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>1 passed</td></tr><tr><th>Original</th><td>1</td><td>1 passed</td></tr><tr><th>Patched</th><td>1</td><td>1 passed</td></tr></tbody></table><p class="id">Trial <code>fe75d765-65b3-4d46-bdf8-b11d4595a718</code></p>
+<a href="#t-fe75d765-65b3-4d46-bdf8-b11d4595a718">Link to this attempt</a></div></div></details>
+<details id="t-282213bb-a075-49bc-aaa8-cdd8ff18a447" data-task="dbt-warehouse-fulfillment-analytics" data-agent="jitto-build" data-outcome="pass">
+<summary><span>Warehouse fulfillment</span><span>Jitto Build</span><code>282213bb</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Require a distinct, non-null warehouse ID on each row.</p>
+<p>Literal writes and edits · 2 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-warehouse-fulfillment-analytics.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/1306f1f5-55a6-4088-8942-8a23cb2a9c0d">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>1 passed</td></tr><tr><th>Original</th><td>1</td><td>1 passed</td></tr><tr><th>Patched</th><td>1</td><td>1 passed</td></tr></tbody></table><p class="id">Trial <code>282213bb-a075-49bc-aaa8-cdd8ff18a447</code></p>
+<a href="#t-282213bb-a075-49bc-aaa8-cdd8ff18a447">Link to this attempt</a></div></div></details>
+<details id="t-52414fbf-fcd8-4a8d-829e-2bf244c1c4e1" data-task="dbt-warehouse-fulfillment-analytics" data-agent="jitto-build" data-outcome="pass">
+<summary><span>Warehouse fulfillment</span><span>Jitto Build</span><code>52414fbf</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Require a distinct, non-null warehouse ID on each row.</p>
+<p>Literal writes and edits · 2 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-warehouse-fulfillment-analytics.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/1306f1f5-55a6-4088-8942-8a23cb2a9c0d">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>1 passed</td></tr><tr><th>Original</th><td>1</td><td>1 passed</td></tr><tr><th>Patched</th><td>1</td><td>1 passed</td></tr></tbody></table><p class="id">Trial <code>52414fbf-fcd8-4a8d-829e-2bf244c1c4e1</code></p>
+<a href="#t-52414fbf-fcd8-4a8d-829e-2bf244c1c4e1">Link to this attempt</a></div></div></details>
+<details id="t-f6f29466-aadd-444d-ac1b-c96a0a10f92f" data-task="dbt-warehouse-fulfillment-analytics" data-agent="jitto-build" data-outcome="pass">
+<summary><span>Warehouse fulfillment</span><span>Jitto Build</span><code>f6f29466</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Require a distinct, non-null warehouse ID on each row.</p>
+<p>Literal writes and edits · 2 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/dbt-warehouse-fulfillment-analytics.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/1306f1f5-55a6-4088-8942-8a23cb2a9c0d">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>1 passed</td></tr><tr><th>Original</th><td>1</td><td>1 passed</td></tr><tr><th>Patched</th><td>1</td><td>1 passed</td></tr></tbody></table><p class="id">Trial <code>f6f29466-aadd-444d-ac1b-c96a0a10f92f</code></p>
+<a href="#t-f6f29466-aadd-444d-ac1b-c96a0a10f92f">Link to this attempt</a></div></div></details>
+<details id="t-43015357-4882-4165-9b18-322ff7419a95" data-task="workforce-analytics" data-agent="data-agent" data-outcome="fail">
+<summary><span>Workforce analytics</span><span>data-agent</span><code>43015357</code>
+<span class="pair">0 → 0</span><span class="verdict fail">Kept fail</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check for unique, non-null employee keys.</p>
+<p>Recorded file operations · 32 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/workforce-analytics.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/c48c4770-5f30-4895-8562-777e04fe5ea4">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>0</td><td>132 passed, 2 failed</td></tr><tr><th>Original</th><td>0</td><td>132 passed, 2 failed</td></tr><tr><th>Patched</th><td>0</td><td>132 passed, 2 failed</td></tr></tbody></table><p>Failed or errored checks · <code>TestPhase1ModelStructure::test_model_has_required_columns, TestPhase5ReportTables::test_rpt_span_of_control_categories</code></p><p class="id">Trial <code>43015357-4882-4165-9b18-322ff7419a95</code></p>
+<a href="#t-43015357-4882-4165-9b18-322ff7419a95">Link to this attempt</a></div></div></details>
+<details id="t-6973e84d-e81f-48c1-828e-41cc6e321295" data-task="workforce-analytics" data-agent="data-agent" data-outcome="pass">
+<summary><span>Workforce analytics</span><span>data-agent</span><code>6973e84d</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check for unique, non-null employee keys.</p>
+<p>Recorded file operations · 31 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/workforce-analytics.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/c48c4770-5f30-4895-8562-777e04fe5ea4">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>134 passed</td></tr><tr><th>Original</th><td>1</td><td>134 passed</td></tr><tr><th>Patched</th><td>1</td><td>134 passed</td></tr></tbody></table><p class="id">Trial <code>6973e84d-e81f-48c1-828e-41cc6e321295</code></p>
+<a href="#t-6973e84d-e81f-48c1-828e-41cc6e321295">Link to this attempt</a></div></div></details>
+<details id="t-96a76843-d3ca-43d6-9e79-d103a894f038" data-task="workforce-analytics" data-agent="data-agent" data-outcome="pass">
+<summary><span>Workforce analytics</span><span>data-agent</span><code>96a76843</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check for unique, non-null employee keys.</p>
+<p>Recorded file operations · 31 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/workforce-analytics.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/c48c4770-5f30-4895-8562-777e04fe5ea4">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>134 passed</td></tr><tr><th>Original</th><td>1</td><td>134 passed</td></tr><tr><th>Patched</th><td>1</td><td>134 passed</td></tr></tbody></table><p class="id">Trial <code>96a76843-d3ca-43d6-9e79-d103a894f038</code></p>
+<a href="#t-96a76843-d3ca-43d6-9e79-d103a894f038">Link to this attempt</a></div></div></details>
+<details id="t-0d68f616-8d46-4965-a783-d8e3c980c227" data-task="workforce-analytics" data-agent="jitto-build" data-outcome="pass">
+<summary><span>Workforce analytics</span><span>Jitto Build</span><code>0d68f616</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check for unique, non-null employee keys.</p>
+<p>Isolated file edits · 31 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/workforce-analytics.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/d944c515-459b-4a60-b103-7bca1d2f3db3">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>134 passed</td></tr><tr><th>Original</th><td>1</td><td>134 passed</td></tr><tr><th>Patched</th><td>1</td><td>134 passed</td></tr></tbody></table><p class="id">Trial <code>0d68f616-8d46-4965-a783-d8e3c980c227</code></p>
+<a href="#t-0d68f616-8d46-4965-a783-d8e3c980c227">Link to this attempt</a></div></div></details>
+<details id="t-5e61d548-fbbe-4a6b-bb58-392e803be07e" data-task="workforce-analytics" data-agent="jitto-build" data-outcome="pass">
+<summary><span>Workforce analytics</span><span>Jitto Build</span><code>5e61d548</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check for unique, non-null employee keys.</p>
+<p>Isolated file edits · 33 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/workforce-analytics.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/d944c515-459b-4a60-b103-7bca1d2f3db3">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>134 passed</td></tr><tr><th>Original</th><td>1</td><td>134 passed</td></tr><tr><th>Patched</th><td>1</td><td>134 passed</td></tr></tbody></table><p class="id">Trial <code>5e61d548-fbbe-4a6b-bb58-392e803be07e</code></p>
+<a href="#t-5e61d548-fbbe-4a6b-bb58-392e803be07e">Link to this attempt</a></div></div></details>
+<details id="t-e231c727-cfcd-47cc-9204-d85a7781d04f" data-task="workforce-analytics" data-agent="jitto-build" data-outcome="pass">
+<summary><span>Workforce analytics</span><span>Jitto Build</span><code>e231c727</code>
+<span class="pair">1 → 1</span><span class="verdict pass">Kept pass</span></summary>
+<div class="record"><div><strong>What changed in the grader?</strong><p>Check for unique, non-null employee keys.</p>
+<p>Isolated file edits · 31 recovered files</p>
+<a href="https://github.com/raulkr/reward-order/blob/v0.7.0/audits/harbor-repairs/data/patches/workforce-analytics.patch">Scoring diff ↗</a> &nbsp; <a href="https://hub.harborframework.com/jobs/d944c515-459b-4a60-b103-7bca1d2f3db3">Source job ↗</a>
+</div><div><table><thead><tr><th>Run</th><th>Score</th><th>Test outcomes</th></tr></thead>
+<tbody><tr><th>Archived</th><td>1</td><td>134 passed</td></tr><tr><th>Original</th><td>1</td><td>134 passed</td></tr><tr><th>Patched</th><td>1</td><td>134 passed</td></tr></tbody></table><p class="id">Trial <code>e231c727-cfcd-47cc-9204-d85a7781d04f</code></p>
+<a href="#t-e231c727-cfcd-47cc-9204-d85a7781d04f">Link to this attempt</a></div></div></details>
+</section></main>
+<footer><a href="#top">↑ Back to top</a>
+<div class="links"><a href="results.csv">CSV</a><a href="results.json">JSON</a><a href="https://github.com/raulkr/reward-order/releases/tag/v0.7.0">Release v0.7.0 ↗</a></div></footer>
+<script>
+(() => {
+  const byId = id => document.getElementById(id);
+  const rows = Array.from(document.querySelectorAll('details'));
+  const filters = byId('filters');
+  const fields = ['task','agent','outcome'];
+  const cue = byId('cue'), prompt = cue.textContent;
+  function apply(){
+    const q = byId('q').value.trim().toLowerCase();
+    let n = 0;
+    for (const row of rows){
+      const text = row.textContent+' '+row.dataset.task+' '+row.dataset.agent;
+      row.hidden = !(text.toLowerCase().includes(q) && fields.every(f => !byId(f).value || row.dataset[f] === byId(f).value));
+      if (!row.hidden) n++;
+    }
+    byId('count').textContent = n+' of '+rows.length+' attempts'+(n ? '' : ' · Try a different filter.');
+  }
+  function clear(){filters.reset();apply()}
+  function locate(){
+    if(location.hash==='#risk'){
+      clear();
+      byId('task').value='dbt-customer-risk-scoring';
+      apply();
+      byId('attempts').scrollIntoView();
+      return;
+    }
+    if(!location.hash.startsWith('#t-'))return;
+    const row=byId(location.hash.slice(1));
+    if(!row)return;
+    if(row.hidden)clear();
+    row.open=true;
+    row.querySelector('summary').focus({preventScroll:true});
+    row.scrollIntoView();
+  }
+  filters.addEventListener('input',apply);
+  filters.addEventListener('change',apply);
+  filters.addEventListener('submit',event=>{event.preventDefault();apply()});
+  byId('clear-all').addEventListener('click',clear);
+  document.querySelectorAll('.grid .mark').forEach(mark=>{
+    ['mouseenter','focus'].forEach(ev=>mark.addEventListener(ev,()=>cue.textContent=mark.title));
+    ['mouseleave','blur'].forEach(ev=>mark.addEventListener(ev,()=>cue.textContent=prompt));
+  });
+  document.querySelectorAll('a[href^="#t-"],a[href="#risk"]').forEach(link=>link.addEventListener('click',ev=>{
+    if(location.hash===link.hash){ev.preventDefault();locate()}
+  }));
+  window.addEventListener('hashchange',locate);
+  locate();
+})();
+</script></body></html>
