@@ -55,6 +55,9 @@ def batch(paths, out, jobs=2):
             KeyError,
         ) as exc:
             report = {"error": type(exc).__name__}
+            # RuntimeError messages come from the adapter, never task logs.
+            if type(exc) is RuntimeError:
+                report["detail"] = str(exc)
         report.update(id=name, state=classify(report))
         write(out / (name + ".json"), report)
         print(

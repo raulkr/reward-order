@@ -87,6 +87,12 @@ def _stage(task, dest):
         if script.count(HEREDOC) != 1 or b"\nEOF\n" not in script:
             raise RuntimeError("Unsupported BigCodeBench answer layout")
     (dest / "solution/solve.sh").write_bytes(script)
+    # Linux bind mounts preserve the runner UID. The container drops all
+    # capabilities, so it needs explicit read/traverse access. The outer
+    # TemporaryDirectory stays private to the runner user.
+    dest.chmod(0o755)
+    for item in dest.rglob("*"):
+        item.chmod(0o755 if item.is_dir() else 0o644)
     return unit
 
 
@@ -222,7 +228,8 @@ def _recheck(scores):
 def evaluate(task: Path, out: Path) -> dict:
     """Replay one supported task, returning only v0.5.0 probe observations."""
     with tempfile.TemporaryDirectory(dir=out.resolve()) as scratch:
-        inputs = Path(scratch)
+        inputs = Path(scratch) / "inputs"
+        inputs.mkdir()
         unit = _stage(task, inputs)
         first = _invoke(inputs, unit)
         flags, modes = _recheck(first)
