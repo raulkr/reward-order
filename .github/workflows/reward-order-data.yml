@@ -1,0 +1,68 @@
+Ignoring ffi-1.15.5 because its extensions are not built. Try: gem pristine ffi --version 1.15.5
+name: Replay the other 23 Harbor graders
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/reward-order-data.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Snowflake-Labs/data-eng-bench
+          ref: 74d4bcd4192e1959754f683841f9f602b8bc86e1
+          persist-credentials: false
+          sparse-checkout: tasks
+          path: sources/dbt
+        env:
+          GIT_LFS_SKIP_SMUDGE: '1'
+      - uses: actions/checkout@v4
+        with:
+          repository: open-thought/reasoning-gym
+          ref: e6afae9dd186f1590addfc58262f6d8fad031ba6
+          persist-credentials: false
+          path: sources/gym
+      - name: Fetch pinned data and logic tasks
+        run: python3 -EsB integration/download.py inputs --families dbt gym
+      - name: Score the 17 data verifiers and six logic scorers
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -EsB integration/pinned.py dbt inputs run/dbt --source sources/dbt/tasks --jobs 3 &
+          sql_pid=$!
+          python3 -EsB -c 'import sys; sys.path.insert(0,"integration"); from check import build, ROOT; build(ROOT/"audits/harbor-repairs/reasoning", "reward-order:reasoning-gym")'
+          python3 -EsB integration/pinned.py gym inputs run/gym --source sources/gym
+          wait "$sql_pid"
+      - name: Summarize all 23 observations including incomplete controls
+        run: |
+          python3 -EsB - <<'PY'
+          import sys
+          from pathlib import Path
+          sys.path.insert(0, "integration")
+          from pinned import locked
+          from combine import dbt, reasoning
+          from check import summary
+          groups = {"dbt": dbt, "gym": reasoning}
+          records = []
+          for entry in locked()["tasks"]:
+              f = entry["family"]
+              if f in groups:
+                  records.append(dict(family=f, **groups[f](Path("run")/f, entry)))
+          if len(records) != 23:
+              raise ValueError("Wrong number of observations")
+          # This job records measurements. A completed job may have failed controls.
+          summary(records, Path("run/report.json"), "advisory")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: data-observations
+          path: run/report.json
+          if-no-files-found: error
