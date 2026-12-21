@@ -1,0 +1,65 @@
+name: Reward Order
+description: Run frozen Harbor grader probes and report reproducible score discrepancies
+author: Reward Order
+branding:
+  color: red
+  icon: check-circle
+inputs:
+  task-root:
+    description: Directory with Harbor task folders relative to the checkout
+    default: tasks
+  base-sha:
+    description: Full base commit ID for changed tasks only. Fetch both histories first.
+    default: ''
+  mode:
+    description: Choose tasks, holdout-python, or holdout-all
+    default: tasks
+  policy:
+    description: Advisory reports observations. Strict fails on alerts or missing coverage.
+    default: advisory
+  jobs:
+    description: Concurrent containers from 1 to 4
+    default: '2'
+  dbt-source:
+    description: Pinned upstream Data Engineering Bench tasks path for holdout-all
+    default: ''
+  gym-source:
+    description: Pinned upstream Reasoning Gym checkout for holdout-all
+    default: ''
+outputs:
+  report:
+    description: Absolute filename of the JSON report on this runner
+    value: ${{ steps.scan.outputs.report }}
+  total:
+    description: Number of tasks considered
+    value: ${{ steps.scan.outputs.total }}
+  alerts:
+    description: Tasks with candidate grading discrepancies
+    value: ${{ steps.scan.outputs.alerts }}
+  incomplete:
+    description: Count of incomplete or unsupported cases
+    value: ${{ steps.scan.outputs.incomplete }}
+  verdict:
+    description: Advisory result
+    value: ${{ steps.scan.outputs.verdict }}
+runs:
+  using: composite
+  steps:
+    - name: Check Harbor graders
+      id: scan
+      shell: bash
+      env:
+        RO_ROOT: ${{ inputs.task-root }}
+        RO_BASE: ${{ inputs.base-sha }}
+        RO_MODE: ${{ inputs.mode }}
+        RO_JOBS: ${{ inputs.jobs }}
+        RO_POLICY: ${{ inputs.policy }}
+        RO_DBT: ${{ inputs.dbt-source }}
+        RO_GYM: ${{ inputs.gym-source }}
+      run: |
+        set -euo pipefail
+        jobdir=$(mktemp -d "$RUNNER_TEMP/reward-order.XXXXXXXX")
+        opts=(--mode="$RO_MODE" --base="$RO_BASE" --tasks="$RO_ROOT" --jobs="$RO_JOBS" --policy="$RO_POLICY")
+        if [[ -n "$RO_DBT" ]]; then opts+=(--dbt-source="$RO_DBT"); fi
+        if [[ -n "$RO_GYM" ]]; then opts+=(--gym-source="$RO_GYM"); fi
+        python3 -EsB "$GITHUB_ACTION_PATH/integration/check.py" --workspace "$GITHUB_WORKSPACE" --build --out "$jobdir/run" "${opts[@]}"
