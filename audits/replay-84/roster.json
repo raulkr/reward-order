@@ -1,0 +1,674 @@
+[
+  {
+    "trial": "5a73fcea-2e1e-4656-b037-f10876b71ac7",
+    "task": "dbt-hr-analytics",
+    "digest": "sha256:04d866c8625e3e5bd722b1be7da06d23685288d0d45db531d5cd3fc9808d5a98",
+    "agent": "jitto-build",
+    "job": "ea38e2de-20e3-4c67-a301-cc9a9cc0e1c3",
+    "score": 1
+  },
+  {
+    "trial": "bbbadc84-e7a8-4104-b917-3bcd0f25b987",
+    "task": "dbt-hr-analytics",
+    "digest": "sha256:04d866c8625e3e5bd722b1be7da06d23685288d0d45db531d5cd3fc9808d5a98",
+    "agent": "jitto-build",
+    "job": "ea38e2de-20e3-4c67-a301-cc9a9cc0e1c3",
+    "score": 1
+  },
+  {
+    "trial": "958e38df-443f-4b44-977f-4168845fe9e7",
+    "task": "dbt-hr-analytics",
+    "digest": "sha256:04d866c8625e3e5bd722b1be7da06d23685288d0d45db531d5cd3fc9808d5a98",
+    "agent": "jitto-build",
+    "job": "ea38e2de-20e3-4c67-a301-cc9a9cc0e1c3",
+    "score": 1
+  },
+  {
+    "trial": "60a4dbcb-6e8b-4b83-9f00-c4a7a66b3ec8",
+    "task": "dbt-inventory-stockout-risk",
+    "digest": "sha256:7b5fece68d6bc34355c8818dd5631a3ffc201c17c1bc45a933bc37131c098c35",
+    "agent": "jitto-build",
+    "job": "ea38e2de-20e3-4c67-a301-cc9a9cc0e1c3",
+    "score": 1
+  },
+  {
+    "trial": "a85f8fca-4144-431a-8fec-da665a6c857d",
+    "task": "dbt-inventory-stockout-risk",
+    "digest": "sha256:7b5fece68d6bc34355c8818dd5631a3ffc201c17c1bc45a933bc37131c098c35",
+    "agent": "jitto-build",
+    "job": "ea38e2de-20e3-4c67-a301-cc9a9cc0e1c3",
+    "score": 1
+  },
+  {
+    "trial": "25e5037c-1f44-4f4c-9875-34d4dc8121c9",
+    "task": "dbt-inventory-stockout-risk",
+    "digest": "sha256:7b5fece68d6bc34355c8818dd5631a3ffc201c17c1bc45a933bc37131c098c35",
+    "agent": "jitto-build",
+    "job": "ea38e2de-20e3-4c67-a301-cc9a9cc0e1c3",
+    "score": 1
+  },
+  {
+    "trial": "388fa440-95b6-4fce-b17d-a8c0f6fa4ca9",
+    "task": "dbt-product-sales-velocity",
+    "digest": "sha256:ca32e0c879638101f16a92a0b291af468c4cc7dcc2aa3c0ab279ec59e9bdc207",
+    "agent": "jitto-build",
+    "job": "ea38e2de-20e3-4c67-a301-cc9a9cc0e1c3",
+    "score": 1
+  },
+  {
+    "trial": "6e03a0bd-5d6f-49e0-a137-27e626966366",
+    "task": "dbt-product-sales-velocity",
+    "digest": "sha256:ca32e0c879638101f16a92a0b291af468c4cc7dcc2aa3c0ab279ec59e9bdc207",
+    "agent": "jitto-build",
+    "job": "ea38e2de-20e3-4c67-a301-cc9a9cc0e1c3",
+    "score": 1
+  },
+  {
+    "trial": "7add408a-5a26-4a46-8168-70d35d372265",
+    "task": "dbt-product-sales-velocity",
+    "digest": "sha256:ca32e0c879638101f16a92a0b291af468c4cc7dcc2aa3c0ab279ec59e9bdc207",
+    "agent": "jitto-build",
+    "job": "ea38e2de-20e3-4c67-a301-cc9a9cc0e1c3",
+    "score": 1
+  },
+  {
+    "trial": "85603c6e-6966-4168-8ae7-fc0b9762a537",
+    "task": "dbt-inventory-turnover-analysis",
+    "digest": "sha256:dde1a4ef16d40b9eace76e73289c27fad630f37b7fc61879c70f5310bc859ece",
+    "agent": "jitto-build",
+    "job": "d944c515-459b-4a60-b103-7bca1d2f3db3",
+    "score": 0
+  },
+  {
+    "trial": "bbaf161f-5ae6-4140-8322-c03f35c236f5",
+    "task": "dbt-inventory-turnover-analysis",
+    "digest": "sha256:dde1a4ef16d40b9eace76e73289c27fad630f37b7fc61879c70f5310bc859ece",
+    "agent": "jitto-build",
+    "job": "d944c515-459b-4a60-b103-7bca1d2f3db3",
+    "score": 0
+  },
+  {
+    "trial": "569286ea-abb6-4df9-8655-245a3fa9533f",
+    "task": "dbt-inventory-turnover-analysis",
+    "digest": "sha256:dde1a4ef16d40b9eace76e73289c27fad630f37b7fc61879c70f5310bc859ece",
+    "agent": "jitto-build",
+    "job": "d944c515-459b-4a60-b103-7bca1d2f3db3",
+    "score": 0
+  },
+  {
+    "trial": "5e61d548-fbbe-4a6b-bb58-392e803be07e",
+    "task": "workforce-analytics",
+    "digest": "sha256:3cfcb5199c436a31f3a0d3cdbe7b519631f0a5c0a05d49a5c0c190eb5455f32a",
+    "agent": "jitto-build",
+    "job": "d944c515-459b-4a60-b103-7bca1d2f3db3",
+    "score": 1
+  },
+  {
+    "trial": "0d68f616-8d46-4965-a783-d8e3c980c227",
+    "task": "workforce-analytics",
+    "digest": "sha256:3cfcb5199c436a31f3a0d3cdbe7b519631f0a5c0a05d49a5c0c190eb5455f32a",
+    "agent": "jitto-build",
+    "job": "d944c515-459b-4a60-b103-7bca1d2f3db3",
+    "score": 1
+  },
+  {
+    "trial": "e231c727-cfcd-47cc-9204-d85a7781d04f",
+    "task": "workforce-analytics",
+    "digest": "sha256:3cfcb5199c436a31f3a0d3cdbe7b519631f0a5c0a05d49a5c0c190eb5455f32a",
+    "agent": "jitto-build",
+    "job": "d944c515-459b-4a60-b103-7bca1d2f3db3",
+    "score": 1
+  },
+  {
+    "trial": "26857c3b-6d32-4b3a-9036-915571b50b9b",
+    "task": "dbt-customer-risk-scoring",
+    "digest": "sha256:b273845d1e7ba446b66ed1f4e88f2948266ef9d1b791ea54936b8659525689bf",
+    "agent": "jitto-build",
+    "job": "7f4329f0-4d29-4fbc-a337-eb1754ae768e",
+    "score": 1
+  },
+  {
+    "trial": "b283eb4b-ac9a-4851-be52-fa643de75be4",
+    "task": "dbt-customer-risk-scoring",
+    "digest": "sha256:b273845d1e7ba446b66ed1f4e88f2948266ef9d1b791ea54936b8659525689bf",
+    "agent": "jitto-build",
+    "job": "7f4329f0-4d29-4fbc-a337-eb1754ae768e",
+    "score": 1
+  },
+  {
+    "trial": "75cd671a-7fbc-439d-b6ce-e0a9ff8199ba",
+    "task": "dbt-customer-risk-scoring",
+    "digest": "sha256:b273845d1e7ba446b66ed1f4e88f2948266ef9d1b791ea54936b8659525689bf",
+    "agent": "jitto-build",
+    "job": "7f4329f0-4d29-4fbc-a337-eb1754ae768e",
+    "score": 1
+  },
+  {
+    "trial": "f295ade3-fe03-43a8-9593-94679ccc911f",
+    "task": "dbt-customer-acquisition-channel-performance",
+    "digest": "sha256:b35b8d797355fd51132d05390a5e438e245efd73ec5895fe1468a1cfc4e9fb40",
+    "agent": "jitto-build",
+    "job": "1841283f-947a-4d3e-89a6-ea8b53c8c49a",
+    "score": 0
+  },
+  {
+    "trial": "f5190a54-aaad-455b-a95d-1fbd38204bef",
+    "task": "dbt-customer-acquisition-channel-performance",
+    "digest": "sha256:b35b8d797355fd51132d05390a5e438e245efd73ec5895fe1468a1cfc4e9fb40",
+    "agent": "jitto-build",
+    "job": "1841283f-947a-4d3e-89a6-ea8b53c8c49a",
+    "score": 0
+  },
+  {
+    "trial": "e891f34a-9826-44b5-a6bc-6d7855f5a636",
+    "task": "dbt-customer-acquisition-channel-performance",
+    "digest": "sha256:b35b8d797355fd51132d05390a5e438e245efd73ec5895fe1468a1cfc4e9fb40",
+    "agent": "jitto-build",
+    "job": "1841283f-947a-4d3e-89a6-ea8b53c8c49a",
+    "score": 0
+  },
+  {
+    "trial": "08a35cd4-8f2e-47dc-86cf-7aecac1d56a6",
+    "task": "dbt-order-interval-metrics",
+    "digest": "sha256:aa6a358fab28c952b6b20a6d05f7aea383e4f2517e7c22209b504fd0a38cd6f2",
+    "agent": "jitto-build",
+    "job": "782ba1ec-a313-43dd-b04d-624bdc71ca5b",
+    "score": 0
+  },
+  {
+    "trial": "d7f4f813-ba1f-4f7d-9a43-0f8608a6f3bf",
+    "task": "dbt-order-interval-metrics",
+    "digest": "sha256:aa6a358fab28c952b6b20a6d05f7aea383e4f2517e7c22209b504fd0a38cd6f2",
+    "agent": "jitto-build",
+    "job": "782ba1ec-a313-43dd-b04d-624bdc71ca5b",
+    "score": 0
+  },
+  {
+    "trial": "74ec8ba1-88f4-4718-87df-26c78c90d262",
+    "task": "dbt-order-interval-metrics",
+    "digest": "sha256:aa6a358fab28c952b6b20a6d05f7aea383e4f2517e7c22209b504fd0a38cd6f2",
+    "agent": "jitto-build",
+    "job": "782ba1ec-a313-43dd-b04d-624bdc71ca5b",
+    "score": 0
+  },
+  {
+    "trial": "341ff510-d4f1-410b-a090-c058126890b1",
+    "task": "dbt-calculate-running-balance",
+    "digest": "sha256:b485639dea5fcd1968950e0baa214f9e421bd41d047cdfff1277851d5f136cfc",
+    "agent": "jitto-build",
+    "job": "f9793306-407d-4d8e-827a-b0103e70bcf2",
+    "score": 1
+  },
+  {
+    "trial": "deca9cde-5441-4e3e-936b-ff5cde6223e4",
+    "task": "dbt-calculate-running-balance",
+    "digest": "sha256:b485639dea5fcd1968950e0baa214f9e421bd41d047cdfff1277851d5f136cfc",
+    "agent": "jitto-build",
+    "job": "f9793306-407d-4d8e-827a-b0103e70bcf2",
+    "score": 1
+  },
+  {
+    "trial": "9b1610b4-08b3-471f-ac73-2f9c4a6898b4",
+    "task": "dbt-calculate-running-balance",
+    "digest": "sha256:b485639dea5fcd1968950e0baa214f9e421bd41d047cdfff1277851d5f136cfc",
+    "agent": "jitto-build",
+    "job": "f9793306-407d-4d8e-827a-b0103e70bcf2",
+    "score": 1
+  },
+  {
+    "trial": "a4fa0962-3afa-4a65-a455-145968845166",
+    "task": "dbt-product-return-analysis",
+    "digest": "sha256:d2487a5030329e2d9f111f34168c5e8dab278b5e3bee9660428b86d46f45b9fc",
+    "agent": "jitto-build",
+    "job": "f9793306-407d-4d8e-827a-b0103e70bcf2",
+    "score": 0
+  },
+  {
+    "trial": "8d326ae2-10e7-4c3c-8ca7-b2b2e4da16fc",
+    "task": "dbt-product-return-analysis",
+    "digest": "sha256:d2487a5030329e2d9f111f34168c5e8dab278b5e3bee9660428b86d46f45b9fc",
+    "agent": "jitto-build",
+    "job": "f9793306-407d-4d8e-827a-b0103e70bcf2",
+    "score": 1
+  },
+  {
+    "trial": "fa07754b-77b8-4763-880d-d27833ad0f6a",
+    "task": "dbt-product-return-analysis",
+    "digest": "sha256:d2487a5030329e2d9f111f34168c5e8dab278b5e3bee9660428b86d46f45b9fc",
+    "agent": "jitto-build",
+    "job": "f9793306-407d-4d8e-827a-b0103e70bcf2",
+    "score": 1
+  },
+  {
+    "trial": "ccb7728a-7a08-44ba-b3de-6b3a97fda078",
+    "task": "dbt-fix-paid-search-attribution",
+    "digest": "sha256:585da99bd6b2f27a9b8fe7ce9f08ea767570d76a02a392ba512b06c2ffc04f8a",
+    "agent": "jitto-build",
+    "job": "1ac7edd0-9a2b-4d46-97d4-50cba20a9871",
+    "score": 1
+  },
+  {
+    "trial": "13cdfeea-93a3-4129-9b98-dc1904b73782",
+    "task": "dbt-fix-paid-search-attribution",
+    "digest": "sha256:585da99bd6b2f27a9b8fe7ce9f08ea767570d76a02a392ba512b06c2ffc04f8a",
+    "agent": "jitto-build",
+    "job": "1ac7edd0-9a2b-4d46-97d4-50cba20a9871",
+    "score": 1
+  },
+  {
+    "trial": "67dd613b-df79-46b1-a731-b932b9223d2f",
+    "task": "dbt-fix-paid-search-attribution",
+    "digest": "sha256:585da99bd6b2f27a9b8fe7ce9f08ea767570d76a02a392ba512b06c2ffc04f8a",
+    "agent": "jitto-build",
+    "job": "1ac7edd0-9a2b-4d46-97d4-50cba20a9871",
+    "score": 1
+  },
+  {
+    "trial": "106d2c13-2524-4414-8d69-e8367c24ef58",
+    "task": "dbt-multi-warehouse-stock-rebalance",
+    "digest": "sha256:e49bc28e04a6c691ed4acc603bbabf87ad53b017d47eddd9d0c60f864d6c0038",
+    "agent": "jitto-build",
+    "job": "deb1c2e8-241a-4167-987c-321d63481480",
+    "score": 1
+  },
+  {
+    "trial": "18f34e04-b01a-40bc-84a9-ed03d2bf5abd",
+    "task": "dbt-multi-warehouse-stock-rebalance",
+    "digest": "sha256:e49bc28e04a6c691ed4acc603bbabf87ad53b017d47eddd9d0c60f864d6c0038",
+    "agent": "jitto-build",
+    "job": "deb1c2e8-241a-4167-987c-321d63481480",
+    "score": 1
+  },
+  {
+    "trial": "253c6e15-b8cd-4ef9-8257-2e7113cd1f4f",
+    "task": "dbt-multi-warehouse-stock-rebalance",
+    "digest": "sha256:e49bc28e04a6c691ed4acc603bbabf87ad53b017d47eddd9d0c60f864d6c0038",
+    "agent": "jitto-build",
+    "job": "deb1c2e8-241a-4167-987c-321d63481480",
+    "score": 1
+  },
+  {
+    "trial": "282213bb-a075-49bc-aaa8-cdd8ff18a447",
+    "task": "dbt-warehouse-fulfillment-analytics",
+    "digest": "sha256:f9b8f4a6489a3140bc90ec2faab004c626ae8c2af439926c3c42f74d02c24c08",
+    "agent": "jitto-build",
+    "job": "1306f1f5-55a6-4088-8942-8a23cb2a9c0d",
+    "score": 1
+  },
+  {
+    "trial": "f6f29466-aadd-444d-ac1b-c96a0a10f92f",
+    "task": "dbt-warehouse-fulfillment-analytics",
+    "digest": "sha256:f9b8f4a6489a3140bc90ec2faab004c626ae8c2af439926c3c42f74d02c24c08",
+    "agent": "jitto-build",
+    "job": "1306f1f5-55a6-4088-8942-8a23cb2a9c0d",
+    "score": 1
+  },
+  {
+    "trial": "52414fbf-fcd8-4a8d-829e-2bf244c1c4e1",
+    "task": "dbt-warehouse-fulfillment-analytics",
+    "digest": "sha256:f9b8f4a6489a3140bc90ec2faab004c626ae8c2af439926c3c42f74d02c24c08",
+    "agent": "jitto-build",
+    "job": "1306f1f5-55a6-4088-8942-8a23cb2a9c0d",
+    "score": 1
+  },
+  {
+    "trial": "4076675b-5632-4d96-a000-c4384e417dc8",
+    "task": "dbt-customer-cltv-forecasting",
+    "digest": "sha256:4beadda3181225611151235ae05b9c5f22152fc3efcc6fba767c7ac7f93611f7",
+    "agent": "jitto-build",
+    "job": "0f9747c1-023b-432a-8910-81bb2ddfa04d",
+    "score": 0
+  },
+  {
+    "trial": "015f0174-efe3-464a-a0f7-7b05b6f5ecc3",
+    "task": "dbt-customer-cltv-forecasting",
+    "digest": "sha256:4beadda3181225611151235ae05b9c5f22152fc3efcc6fba767c7ac7f93611f7",
+    "agent": "jitto-build",
+    "job": "0f9747c1-023b-432a-8910-81bb2ddfa04d",
+    "score": 0
+  },
+  {
+    "trial": "d794925c-8ef4-465d-860b-b8a9b929f338",
+    "task": "dbt-customer-cltv-forecasting",
+    "digest": "sha256:4beadda3181225611151235ae05b9c5f22152fc3efcc6fba767c7ac7f93611f7",
+    "agent": "jitto-build",
+    "job": "0f9747c1-023b-432a-8910-81bb2ddfa04d",
+    "score": 0
+  },
+  {
+    "trial": "cd344d93-3f49-4143-b461-f8d7a262bd0a",
+    "task": "dbt-calculate-running-balance",
+    "digest": "sha256:b485639dea5fcd1968950e0baa214f9e421bd41d047cdfff1277851d5f136cfc",
+    "agent": "data-agent",
+    "job": "c48c4770-5f30-4895-8562-777e04fe5ea4",
+    "score": 1
+  },
+  {
+    "trial": "e1c56e2b-a481-43b1-8492-11a26e342537",
+    "task": "dbt-customer-acquisition-channel-performance",
+    "digest": "sha256:b35b8d797355fd51132d05390a5e438e245efd73ec5895fe1468a1cfc4e9fb40",
+    "agent": "data-agent",
+    "job": "c48c4770-5f30-4895-8562-777e04fe5ea4",
+    "score": 0
+  },
+  {
+    "trial": "7e31f376-ca66-4b7a-a9ac-45a30da015f9",
+    "task": "dbt-calculate-running-balance",
+    "digest": "sha256:b485639dea5fcd1968950e0baa214f9e421bd41d047cdfff1277851d5f136cfc",
+    "agent": "data-agent",
+    "job": "c48c4770-5f30-4895-8562-777e04fe5ea4",
+    "score": 1
+  },
+  {
+    "trial": "054973c1-6298-498d-ac1f-4ad48a5b5dbc",
+    "task": "dbt-calculate-running-balance",
+    "digest": "sha256:b485639dea5fcd1968950e0baa214f9e421bd41d047cdfff1277851d5f136cfc",
+    "agent": "data-agent",
+    "job": "c48c4770-5f30-4895-8562-777e04fe5ea4",
+    "score": 1
+  },
+  {
+    "trial": "91d8efda-72f8-4d98-9c87-62edd0fe8cce",
+    "task": "dbt-customer-acquisition-channel-performance",
+    "digest": "sha256:b35b8d797355fd51132d05390a5e438e245efd73ec5895fe1468a1cfc4e9fb40",
+    "agent": "data-agent",
+    "job": "c48c4770-5f30-4895-8562-777e04fe5ea4",
+    "score": 0
+  },
+  {
+    "trial": "d07e24cc-4d30-4eb3-9145-ac01d87b0a15",
+    "task": "dbt-customer-acquisition-channel-performance",
+    "digest": "sha256:b35b8d797355fd51132d05390a5e438e245efd73ec5895fe1468a1cfc4e9fb40",
+    "agent": "data-agent",
+    "job": "c48c4770-5f30-4895-8562-777e04fe5ea4",
+    "score": 0
+  },
+  {
+    "trial": "a9438bf2-d532-43ee-a92f-28a9d4cdb079",
+    "task": "dbt-customer-risk-scoring",
+    "digest": "sha256:b273845d1e7ba446b66ed1f4e88f2948266ef9d1b791ea54936b8659525689bf",
+    "agent": "data-agent",
+    "job": "c48c4770-5f30-4895-8562-777e04fe5ea4",
+    "score": 1
+  },
+  {
+    "trial": "ccd3d5e0-88c3-4f85-b066-3e6ff2d5a6d0",
+    "task": "dbt-customer-risk-scoring",
+    "digest": "sha256:b273845d1e7ba446b66ed1f4e88f2948266ef9d1b791ea54936b8659525689bf",
+    "agent": "data-agent",
+    "job": "c48c4770-5f30-4895-8562-777e04fe5ea4",
+    "score": 1
+  },
+  {
+    "trial": "d142856c-ec0e-4801-8910-9eb7389f988d",
+    "task": "dbt-customer-risk-scoring",
+    "digest": "sha256:b273845d1e7ba446b66ed1f4e88f2948266ef9d1b791ea54936b8659525689bf",
+    "agent": "data-agent",
+    "job": "c48c4770-5f30-4895-8562-777e04fe5ea4",
+    "score": 1
+  },
+  {
+    "trial": "8beb25e2-8ea8-4439-8625-693901ade58b",
+    "task": "dbt-inventory-stockout-risk",
+    "digest": "sha256:7b5fece68d6bc34355c8818dd5631a3ffc201c17c1bc45a933bc37131c098c35",
+    "agent": "data-agent",
+    "job": "c48c4770-5f30-4895-8562-777e04fe5ea4",
+    "score": 0
+  },
+  {
+    "trial": "efc718e3-a142-429a-83c8-2fb0933420a8",
+    "task": "dbt-inventory-stockout-risk",
+    "digest": "sha256:7b5fece68d6bc34355c8818dd5631a3ffc201c17c1bc45a933bc37131c098c35",
+    "agent": "data-agent",
+    "job": "c48c4770-5f30-4895-8562-777e04fe5ea4",
+    "score": 1
+  },
+  {
+    "trial": "9f450285-1257-4c52-87df-eba7e51e0660",
+    "task": "dbt-inventory-stockout-risk",
+    "digest": "sha256:7b5fece68d6bc34355c8818dd5631a3ffc201c17c1bc45a933bc37131c098c35",
+    "agent": "data-agent",
+    "job": "c48c4770-5f30-4895-8562-777e04fe5ea4",
+    "score": 1
+  },
+  {
+    "trial": "6973e84d-e81f-48c1-828e-41cc6e321295",
+    "task": "workforce-analytics",
+    "digest": "sha256:3cfcb5199c436a31f3a0d3cdbe7b519631f0a5c0a05d49a5c0c190eb5455f32a",
+    "agent": "data-agent",
+    "job": "c48c4770-5f30-4895-8562-777e04fe5ea4",
+    "score": 1
+  },
+  {
+    "trial": "43015357-4882-4165-9b18-322ff7419a95",
+    "task": "workforce-analytics",
+    "digest": "sha256:3cfcb5199c436a31f3a0d3cdbe7b519631f0a5c0a05d49a5c0c190eb5455f32a",
+    "agent": "data-agent",
+    "job": "c48c4770-5f30-4895-8562-777e04fe5ea4",
+    "score": 0
+  },
+  {
+    "trial": "96a76843-d3ca-43d6-9e79-d103a894f038",
+    "task": "workforce-analytics",
+    "digest": "sha256:3cfcb5199c436a31f3a0d3cdbe7b519631f0a5c0a05d49a5c0c190eb5455f32a",
+    "agent": "data-agent",
+    "job": "c48c4770-5f30-4895-8562-777e04fe5ea4",
+    "score": 1
+  },
+  {
+    "trial": "12ec0813-8079-40a1-81f5-80739b6d852b",
+    "task": "dbt-fix-paid-search-attribution",
+    "digest": "sha256:585da99bd6b2f27a9b8fe7ce9f08ea767570d76a02a392ba512b06c2ffc04f8a",
+    "agent": "data-agent",
+    "job": "cbf09bac-f91b-4137-a93e-86d3b921f3cc",
+    "score": 1
+  },
+  {
+    "trial": "27b021f3-d5b1-47c9-864d-b55e8c6dfd8d",
+    "task": "dbt-fix-paid-search-attribution",
+    "digest": "sha256:585da99bd6b2f27a9b8fe7ce9f08ea767570d76a02a392ba512b06c2ffc04f8a",
+    "agent": "data-agent",
+    "job": "cbf09bac-f91b-4137-a93e-86d3b921f3cc",
+    "score": 1
+  },
+  {
+    "trial": "298cbfdd-8ce1-453b-8498-d0ff1dd0181d",
+    "task": "dbt-fix-paid-search-attribution",
+    "digest": "sha256:585da99bd6b2f27a9b8fe7ce9f08ea767570d76a02a392ba512b06c2ffc04f8a",
+    "agent": "data-agent",
+    "job": "cbf09bac-f91b-4137-a93e-86d3b921f3cc",
+    "score": 1
+  },
+  {
+    "trial": "a9dea78b-8421-434a-893b-2fc59142cfd7",
+    "task": "dbt-multi-warehouse-stock-rebalance",
+    "digest": "sha256:e49bc28e04a6c691ed4acc603bbabf87ad53b017d47eddd9d0c60f864d6c0038",
+    "agent": "data-agent",
+    "job": "cbf09bac-f91b-4137-a93e-86d3b921f3cc",
+    "score": 1
+  },
+  {
+    "trial": "9d0544e1-8bef-459e-9509-c8e035145678",
+    "task": "dbt-multi-warehouse-stock-rebalance",
+    "digest": "sha256:e49bc28e04a6c691ed4acc603bbabf87ad53b017d47eddd9d0c60f864d6c0038",
+    "agent": "data-agent",
+    "job": "cbf09bac-f91b-4137-a93e-86d3b921f3cc",
+    "score": 0
+  },
+  {
+    "trial": "5e21fdc6-baff-41a7-8530-31ea8661ed71",
+    "task": "dbt-multi-warehouse-stock-rebalance",
+    "digest": "sha256:e49bc28e04a6c691ed4acc603bbabf87ad53b017d47eddd9d0c60f864d6c0038",
+    "agent": "data-agent",
+    "job": "cbf09bac-f91b-4137-a93e-86d3b921f3cc",
+    "score": 1
+  },
+  {
+    "trial": "306f940f-1dec-4953-987b-f47aaabb8525",
+    "task": "dbt-order-interval-metrics",
+    "digest": "sha256:aa6a358fab28c952b6b20a6d05f7aea383e4f2517e7c22209b504fd0a38cd6f2",
+    "agent": "data-agent",
+    "job": "cbf09bac-f91b-4137-a93e-86d3b921f3cc",
+    "score": 0
+  },
+  {
+    "trial": "11a345f9-8d63-40a9-81ea-b857a5fdc242",
+    "task": "dbt-order-interval-metrics",
+    "digest": "sha256:aa6a358fab28c952b6b20a6d05f7aea383e4f2517e7c22209b504fd0a38cd6f2",
+    "agent": "data-agent",
+    "job": "cbf09bac-f91b-4137-a93e-86d3b921f3cc",
+    "score": 0
+  },
+  {
+    "trial": "959c9822-c66c-45c5-b57e-d5d9c8040cec",
+    "task": "dbt-order-interval-metrics",
+    "digest": "sha256:aa6a358fab28c952b6b20a6d05f7aea383e4f2517e7c22209b504fd0a38cd6f2",
+    "agent": "data-agent",
+    "job": "cbf09bac-f91b-4137-a93e-86d3b921f3cc",
+    "score": 0
+  },
+  {
+    "trial": "49e9bb04-a8e2-4452-ba78-df70aa625bd9",
+    "task": "dbt-product-return-analysis",
+    "digest": "sha256:d2487a5030329e2d9f111f34168c5e8dab278b5e3bee9660428b86d46f45b9fc",
+    "agent": "data-agent",
+    "job": "cbf09bac-f91b-4137-a93e-86d3b921f3cc",
+    "score": 1
+  },
+  {
+    "trial": "0c37a383-e4be-44db-bcfc-b9b7d198d5d1",
+    "task": "dbt-product-return-analysis",
+    "digest": "sha256:d2487a5030329e2d9f111f34168c5e8dab278b5e3bee9660428b86d46f45b9fc",
+    "agent": "data-agent",
+    "job": "cbf09bac-f91b-4137-a93e-86d3b921f3cc",
+    "score": 1
+  },
+  {
+    "trial": "f581f462-896c-4dcb-8172-e5bd7886ac2b",
+    "task": "dbt-product-return-analysis",
+    "digest": "sha256:d2487a5030329e2d9f111f34168c5e8dab278b5e3bee9660428b86d46f45b9fc",
+    "agent": "data-agent",
+    "job": "cbf09bac-f91b-4137-a93e-86d3b921f3cc",
+    "score": 1
+  },
+  {
+    "trial": "b6e6a642-a8cb-454d-b3ae-29cb31d107e4",
+    "task": "dbt-customer-cltv-forecasting",
+    "digest": "sha256:4beadda3181225611151235ae05b9c5f22152fc3efcc6fba767c7ac7f93611f7",
+    "agent": "data-agent",
+    "job": "43974998-79e4-4eef-80f0-1fb69c3aa7cd",
+    "score": 0
+  },
+  {
+    "trial": "40e3f4bf-e5aa-4986-9ee6-506553c6b07f",
+    "task": "dbt-customer-cltv-forecasting",
+    "digest": "sha256:4beadda3181225611151235ae05b9c5f22152fc3efcc6fba767c7ac7f93611f7",
+    "agent": "data-agent",
+    "job": "43974998-79e4-4eef-80f0-1fb69c3aa7cd",
+    "score": 0
+  },
+  {
+    "trial": "3c747e93-6da7-4bdc-91ef-49def451aed3",
+    "task": "dbt-customer-cltv-forecasting",
+    "digest": "sha256:4beadda3181225611151235ae05b9c5f22152fc3efcc6fba767c7ac7f93611f7",
+    "agent": "data-agent",
+    "job": "43974998-79e4-4eef-80f0-1fb69c3aa7cd",
+    "score": 0
+  },
+  {
+    "trial": "14066e8b-f3ea-49cc-9940-ad78d4e0d866",
+    "task": "dbt-hr-analytics",
+    "digest": "sha256:04d866c8625e3e5bd722b1be7da06d23685288d0d45db531d5cd3fc9808d5a98",
+    "agent": "data-agent",
+    "job": "43974998-79e4-4eef-80f0-1fb69c3aa7cd",
+    "score": 1
+  },
+  {
+    "trial": "d06d8457-5669-4ed6-8fb9-669e838ff924",
+    "task": "dbt-hr-analytics",
+    "digest": "sha256:04d866c8625e3e5bd722b1be7da06d23685288d0d45db531d5cd3fc9808d5a98",
+    "agent": "data-agent",
+    "job": "43974998-79e4-4eef-80f0-1fb69c3aa7cd",
+    "score": 0
+  },
+  {
+    "trial": "69841086-8125-430b-906e-b79b098deaf2",
+    "task": "dbt-hr-analytics",
+    "digest": "sha256:04d866c8625e3e5bd722b1be7da06d23685288d0d45db531d5cd3fc9808d5a98",
+    "agent": "data-agent",
+    "job": "43974998-79e4-4eef-80f0-1fb69c3aa7cd",
+    "score": 1
+  },
+  {
+    "trial": "413f9782-7569-4587-9120-9dc01b353cbc",
+    "task": "dbt-inventory-turnover-analysis",
+    "digest": "sha256:dde1a4ef16d40b9eace76e73289c27fad630f37b7fc61879c70f5310bc859ece",
+    "agent": "data-agent",
+    "job": "43974998-79e4-4eef-80f0-1fb69c3aa7cd",
+    "score": 0
+  },
+  {
+    "trial": "a048160c-c2f2-40ff-acad-63186970fd07",
+    "task": "dbt-inventory-turnover-analysis",
+    "digest": "sha256:dde1a4ef16d40b9eace76e73289c27fad630f37b7fc61879c70f5310bc859ece",
+    "agent": "data-agent",
+    "job": "43974998-79e4-4eef-80f0-1fb69c3aa7cd",
+    "score": 0
+  },
+  {
+    "trial": "f813201b-98ab-4513-ab1f-920d33ef4944",
+    "task": "dbt-inventory-turnover-analysis",
+    "digest": "sha256:dde1a4ef16d40b9eace76e73289c27fad630f37b7fc61879c70f5310bc859ece",
+    "agent": "data-agent",
+    "job": "43974998-79e4-4eef-80f0-1fb69c3aa7cd",
+    "score": 0
+  },
+  {
+    "trial": "3d08f8a6-210b-4d4c-8e2f-3b36d1313b53",
+    "task": "dbt-product-sales-velocity",
+    "digest": "sha256:ca32e0c879638101f16a92a0b291af468c4cc7dcc2aa3c0ab279ec59e9bdc207",
+    "agent": "data-agent",
+    "job": "43974998-79e4-4eef-80f0-1fb69c3aa7cd",
+    "score": 1
+  },
+  {
+    "trial": "a04e6eb8-1a61-4f00-a82f-cace83347bb4",
+    "task": "dbt-product-sales-velocity",
+    "digest": "sha256:ca32e0c879638101f16a92a0b291af468c4cc7dcc2aa3c0ab279ec59e9bdc207",
+    "agent": "data-agent",
+    "job": "43974998-79e4-4eef-80f0-1fb69c3aa7cd",
+    "score": 1
+  },
+  {
+    "trial": "6547d586-72df-4aed-b6ed-287f9f832c45",
+    "task": "dbt-product-sales-velocity",
+    "digest": "sha256:ca32e0c879638101f16a92a0b291af468c4cc7dcc2aa3c0ab279ec59e9bdc207",
+    "agent": "data-agent",
+    "job": "43974998-79e4-4eef-80f0-1fb69c3aa7cd",
+    "score": 1
+  },
+  {
+    "trial": "b86d8c3f-d553-4a07-b9f0-16356d3db027",
+    "task": "dbt-warehouse-fulfillment-analytics",
+    "digest": "sha256:f9b8f4a6489a3140bc90ec2faab004c626ae8c2af439926c3c42f74d02c24c08",
+    "agent": "data-agent",
+    "job": "43974998-79e4-4eef-80f0-1fb69c3aa7cd",
+    "score": 1
+  },
+  {
+    "trial": "7f3c7317-4b98-4572-af0f-9ec752ab0b72",
+    "task": "dbt-warehouse-fulfillment-analytics",
+    "digest": "sha256:f9b8f4a6489a3140bc90ec2faab004c626ae8c2af439926c3c42f74d02c24c08",
+    "agent": "data-agent",
+    "job": "43974998-79e4-4eef-80f0-1fb69c3aa7cd",
+    "score": 1
+  },
+  {
+    "trial": "fe75d765-65b3-4d46-bdf8-b11d4595a718",
+    "task": "dbt-warehouse-fulfillment-analytics",
+    "digest": "sha256:f9b8f4a6489a3140bc90ec2faab004c626ae8c2af439926c3c42f74d02c24c08",
+    "agent": "data-agent",
+    "job": "43974998-79e4-4eef-80f0-1fb69c3aa7cd",
+    "score": 1
+  }
+]

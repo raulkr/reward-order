@@ -1,0 +1,212 @@
+{
+  "dataset": "snowflake-labs/data-eng-bench",
+  "dataset_sha256": "de31878dba7e5a9aad85dc8276820b0a20ab593aed46ff93dfbbbdb6007ec995",
+  "upstream_commit": "74d4bcd4192e1959754f683841f9f602b8bc86e1",
+  "target": "tests/test_outputs.py",
+  "method": "One unique byte-exact full hunk per file, applied to Hub v1.0.0",
+  "tasks": {
+    "dbt-calculate-running-balance": {
+      "task_sha256": "b485639dea5fcd1968950e0baa214f9e421bd41d047cdfff1277851d5f136cfc",
+      "patch_sha256": "b1384e8783f85f81a05b3cc954fa83acc50f67778577ff6bd3d036ada465bc95",
+      "baseline_sha256": "6d224e097c729f90c39f920d2c80026bedce207fa4329fac7007055a5cd964ae",
+      "candidate_sha256": "83d075fee8e949cb26019ed226bba7a1412a186a2a5e97c73cf623cf84919ae4",
+      "hub_hunk_line": 505,
+      "upstream_hunk_line": 505,
+      "upstream_sha256": "29896eada2f55772d7cf22863b9a41ab0376497910721a284759d1614ee72382",
+      "upstream_patched_sha256": "06354515b8c0f22be0b929c246d068388fe26624356bf3314a6cc50a88ed967a",
+      "upstream_files_differing_from_hub_among_checked_paths": [
+        "instruction.md",
+        "solution/solve.sh",
+        "tests/test_outputs.py"
+      ]
+    },
+    "dbt-customer-acquisition-channel-performance": {
+      "task_sha256": "b35b8d797355fd51132d05390a5e438e245efd73ec5895fe1468a1cfc4e9fb40",
+      "patch_sha256": "59dde91d54e132b76cd376291a5012676e90c4b8cfa7d88bb67fb748a1757f98",
+      "baseline_sha256": "2f228486517abc4180478043136712d56cb064060b6c42f2eff32b45bb56cc44",
+      "candidate_sha256": "893670802d3a5173d4f428857178d6cec7b4801cc9fb4ee7aa2c2278e44f33f4",
+      "hub_hunk_line": 286,
+      "upstream_hunk_line": 286,
+      "upstream_sha256": "44c5d4c891480d661d7c0be3a374ca2110d7ebb9c056a768ae68d7920e69b828",
+      "upstream_patched_sha256": "64447e35356fd0d736fe2324a2e5d23269fdabe7196c2a9afe176966479d64d1",
+      "upstream_files_differing_from_hub_among_checked_paths": [
+        "tests/test_outputs.py"
+      ]
+    },
+    "dbt-customer-cltv-forecasting": {
+      "task_sha256": "4beadda3181225611151235ae05b9c5f22152fc3efcc6fba767c7ac7f93611f7",
+      "patch_sha256": "12d83681460ddf17430838093f974cbabe88747b1ce6a428e011d31fa3c79782",
+      "baseline_sha256": "eeaa0900a35474c53d1a68a890dd19af4f2b11e5199f5129f432c51237dd542b",
+      "candidate_sha256": "3b795273fff620b4cceb99094d304609d241f9a72ee6dab8a9d1b7629a5eb7ab",
+      "hub_hunk_line": 318,
+      "upstream_hunk_line": 318,
+      "upstream_sha256": "9e719b84a018e75cd18b5aca842cb96ee6fb37004b7cf7451248b481b642cd23",
+      "upstream_patched_sha256": "80ed6ab7b8d42559e60eb4dd60772770442d025e9899d06e8cf285abbdd3508c",
+      "upstream_files_differing_from_hub_among_checked_paths": [
+        "instruction.md",
+        "solution/solve.sh",
+        "tests/test_outputs.py"
+      ]
+    },
+    "dbt-customer-risk-scoring": {
+      "task_sha256": "b273845d1e7ba446b66ed1f4e88f2948266ef9d1b791ea54936b8659525689bf",
+      "patch_sha256": "c55fce54212f632bbb1653edbc78df73d048bb0ea68ac3ced648f803b0b566c5",
+      "baseline_sha256": "5532bfa66d113f4ed5f4afc05a23b0b09c4b415479a50f0c159a3873af787927",
+      "candidate_sha256": "cb63faf8e5191486827e25595302fa3145a4a8bde33b3f1403318b274f95602a",
+      "hub_hunk_line": 246,
+      "upstream_hunk_line": 246,
+      "upstream_sha256": "dc262e02fa771d213d703dddc97c19d94021641d958f65516c54eb75f293aa63",
+      "upstream_patched_sha256": "9560773093e13f93fbf427f1ef30407016a3321065e486b7ef6eef79b50ea933",
+      "upstream_files_differing_from_hub_among_checked_paths": [
+        "instruction.md",
+        "tests/test_outputs.py"
+      ]
+    },
+    "dbt-fix-paid-search-attribution": {
+      "task_sha256": "585da99bd6b2f27a9b8fe7ce9f08ea767570d76a02a392ba512b06c2ffc04f8a",
+      "patch_sha256": "5089f7932dec78fb267fdef4041c91c70f74bc019913e6436f58ac2353b70f26",
+      "baseline_sha256": "6b4d35306eb2a63784f59279ced4cc65b7335b591037d05e9500679025d210e2",
+      "candidate_sha256": "4f7200f71628b89add84941fb05759e0930433170d7e4b1e3f10eb801072c161",
+      "hub_hunk_line": 562,
+      "upstream_hunk_line": 562,
+      "upstream_sha256": "cd407fdb99d704713f926f04b643c95ba91c77da425893b358bc2265d1e8d32d",
+      "upstream_patched_sha256": "2828957ad60f59524a03f8c9b9d2e15b200b1ea843c86bdda4d1c1a0a539b086",
+      "upstream_files_differing_from_hub_among_checked_paths": [
+        "instruction.md",
+        "solution/solve.sh",
+        "tests/test_outputs.py"
+      ]
+    },
+    "dbt-hr-analytics": {
+      "task_sha256": "04d866c8625e3e5bd722b1be7da06d23685288d0d45db531d5cd3fc9808d5a98",
+      "patch_sha256": "9e2649d778f79f522e3572bbdc3b990b6a0f6a25738f7dc28aaae83f620e907c",
+      "baseline_sha256": "2853c0353f3f7d37e6c901b9f741000e6b3cec77a0244cf6389676747c5ebd9a",
+      "candidate_sha256": "d67f689fc497f644e0055ebd8f74d4c4ae838275fe648b130b56f063a8a285e9",
+      "hub_hunk_line": 494,
+      "upstream_hunk_line": 494,
+      "upstream_sha256": "b2a369c4ab51977e68aad95966d0ef37de04d442a1b8e31f5325dda90e8c1cda",
+      "upstream_patched_sha256": "20ce5f80f4cf424cf3e8526f5d4b63940a2d2c3e226dbe2967d519842b2f59ff",
+      "upstream_files_differing_from_hub_among_checked_paths": [
+        "instruction.md",
+        "tests/test_outputs.py"
+      ]
+    },
+    "dbt-inventory-stockout-risk": {
+      "task_sha256": "7b5fece68d6bc34355c8818dd5631a3ffc201c17c1bc45a933bc37131c098c35",
+      "patch_sha256": "786be023db2e27e6155f2fc8057901ad2b722104c11b541b9c39764d9a63ae8e",
+      "baseline_sha256": "db04437054c896a81f932ac8f6a734c616038b98b2d89fc6d51ee892d72065bc",
+      "candidate_sha256": "f8f991e15d8c67a2a323cd49a393282a2e728493687b3be9a0beb36f4d36b3ca",
+      "hub_hunk_line": 552,
+      "upstream_hunk_line": 552,
+      "upstream_sha256": "27be74de78f05a49fa26c1209b99786ae5c560b521e1daf34b2e7ecff61f44cb",
+      "upstream_patched_sha256": "a46d517eae63f8ff5d0c743b706b673abfde262a60f8c288d7a28b7821c879f0",
+      "upstream_files_differing_from_hub_among_checked_paths": [
+        "instruction.md",
+        "solution/solve.sh",
+        "tests/test_outputs.py"
+      ]
+    },
+    "dbt-inventory-turnover-analysis": {
+      "task_sha256": "dde1a4ef16d40b9eace76e73289c27fad630f37b7fc61879c70f5310bc859ece",
+      "patch_sha256": "eca399aced71127e0d5f033eb47ae63abe573bc8def801da429498c273eb11d8",
+      "baseline_sha256": "0eefd24b4774d92a8a8746ed517fbc98f321924980f75a201f0b29cbeb8a9038",
+      "candidate_sha256": "041fdad3c72ef388bbfed6ce0327836c070c7338e14596bd9b030e34be613911",
+      "hub_hunk_line": 283,
+      "upstream_hunk_line": 283,
+      "upstream_sha256": "ccd71da594818a3174d8d810c45c7b4d40a6bf646070dbb3d7aadc7a1541a84d",
+      "upstream_patched_sha256": "5d12199de1dc938f2effbc5e62ba4109a1676dfbe019caa17d7c5d510de64745",
+      "upstream_files_differing_from_hub_among_checked_paths": [
+        "instruction.md",
+        "solution/solve.sh",
+        "tests/test_outputs.py"
+      ]
+    },
+    "dbt-multi-warehouse-stock-rebalance": {
+      "task_sha256": "e49bc28e04a6c691ed4acc603bbabf87ad53b017d47eddd9d0c60f864d6c0038",
+      "patch_sha256": "ead79821a56a039713fc3da41f8dd5d6e17a188b636cfad75ddeeb7ff4a65411",
+      "baseline_sha256": "0970e7a6dcb6baa2224c8ce5245043260546e2889ca279b988fdba3595e1e905",
+      "candidate_sha256": "44a48f54bc01dfedaf79fb95847d9723fdb0b7bdaa56502a51593751ebc0fd6b",
+      "hub_hunk_line": 191,
+      "upstream_hunk_line": 191,
+      "upstream_sha256": "21aa505efd876f2731e82a663945b99a571202fabdb577b230baa548f154e7ae",
+      "upstream_patched_sha256": "10368f9f7ebed817c8039bab83bc35639363cfbf0d811bc71903d2f68837e5ce",
+      "upstream_files_differing_from_hub_among_checked_paths": [
+        "instruction.md",
+        "tests/test_outputs.py"
+      ]
+    },
+    "dbt-order-interval-metrics": {
+      "task_sha256": "aa6a358fab28c952b6b20a6d05f7aea383e4f2517e7c22209b504fd0a38cd6f2",
+      "patch_sha256": "79d08dabea83f230b8069d266b668b11ff002157776f7a01148439b61fcd5162",
+      "baseline_sha256": "103ffe96e480aec8614bfad993f7d7616567c147c3f4abf81aef80e0b73ef535",
+      "candidate_sha256": "9b6dcf66e7b791073a949c8f58742ecb53fca9835f1e49d8b19f520bfc279c61",
+      "hub_hunk_line": 485,
+      "upstream_hunk_line": 485,
+      "upstream_sha256": "64e2ae138870e7052ffcfc37bbd3dce4df563ed16e2eea23d915403c3f5ae8de",
+      "upstream_patched_sha256": "d3b98495cc0aecf5659f3a0ab1cfca09bfd8f2ade132d1fb3a497740d555bfb8",
+      "upstream_files_differing_from_hub_among_checked_paths": [
+        "instruction.md",
+        "solution/solve.sh",
+        "tests/test_outputs.py"
+      ]
+    },
+    "dbt-product-return-analysis": {
+      "task_sha256": "d2487a5030329e2d9f111f34168c5e8dab278b5e3bee9660428b86d46f45b9fc",
+      "patch_sha256": "0e88aa3809ccbecfc9beda689bd4f0de24844e1aef292bcdba5b34d68f3552dd",
+      "baseline_sha256": "7ab04a0a36b7d1a01f3fb2c416ed72dc5751724fd241b37cd48e533b6dfd41ad",
+      "candidate_sha256": "923465f13fa283721a8efcd1afa1be34c391f6e54589badc9ce27ba033a1235c",
+      "hub_hunk_line": 208,
+      "upstream_hunk_line": 208,
+      "upstream_sha256": "e868a372bdd0965ccf0053ba3eafa19b60599e92e1632e4314a74c13a809ce57",
+      "upstream_patched_sha256": "a5a556989e0213584a59b6d52f6a8b2534d116924c9e23055c1d10922920f108",
+      "upstream_files_differing_from_hub_among_checked_paths": [
+        "instruction.md",
+        "tests/test_outputs.py"
+      ]
+    },
+    "dbt-product-sales-velocity": {
+      "task_sha256": "ca32e0c879638101f16a92a0b291af468c4cc7dcc2aa3c0ab279ec59e9bdc207",
+      "patch_sha256": "6027ff4a3c16e4dc6d644425873019c68c3c131bc2113cd304cc0d41c38df48a",
+      "baseline_sha256": "d24e09831419cddbdd6f2d7cc3c52634bf77f3aa00072d72b8d64f6ed2c4adfd",
+      "candidate_sha256": "f1523d0690927bb410327cae447dc5911b46fd33be6d0374cab5ddde85c64081",
+      "hub_hunk_line": 468,
+      "upstream_hunk_line": 468,
+      "upstream_sha256": "40e8abdba25e165cbb8acc227b2b3bbe4a78877897ac931c05f201471fd2e5c2",
+      "upstream_patched_sha256": "f585c8bf0ea6faf64cf429427daaa2bb88678957dd2372c073da05cf9694770d",
+      "upstream_files_differing_from_hub_among_checked_paths": [
+        "instruction.md",
+        "solution/solve.sh",
+        "tests/test_outputs.py"
+      ]
+    },
+    "dbt-warehouse-fulfillment-analytics": {
+      "task_sha256": "f9b8f4a6489a3140bc90ec2faab004c626ae8c2af439926c3c42f74d02c24c08",
+      "patch_sha256": "c0b1f6ba36686bc0875a9b1d5b3784cef17faf2b52e40de324ae3b80b3642b2e",
+      "baseline_sha256": "19a84bc673f1c5a0ea9d87d54ee905cb67849b0a57e055640fecc56dc863d585",
+      "candidate_sha256": "145347ce317580b23fe8c460c2e1d92e5c841f285df1cc071e6aabbec170fe17",
+      "hub_hunk_line": 219,
+      "upstream_hunk_line": 219,
+      "upstream_sha256": "8cd24e61d16743600a9e8a3ca7c4642a5dd1da14e96d6d008a56d5e3edc86e6b",
+      "upstream_patched_sha256": "c417b4a67a14c03e5ab34eab94b6658fd0af2853a3af8ba05c5d43f264310d92",
+      "upstream_files_differing_from_hub_among_checked_paths": [
+        "instruction.md",
+        "tests/test_outputs.py"
+      ]
+    },
+    "workforce-analytics": {
+      "task_sha256": "3cfcb5199c436a31f3a0d3cdbe7b519631f0a5c0a05d49a5c0c190eb5455f32a",
+      "patch_sha256": "f1202621a9b350a1dbbb67442ef2672b791775905d591f40b972485cab33def4",
+      "baseline_sha256": "e5bb7379d995ce3804e7d78eeb5de70b78832aa1358d5990d18798646851d182",
+      "candidate_sha256": "8606e48ebe4bbfc2909bf91a714c782ba8e554877fcf0a8009b2c20cdf84e2f1",
+      "hub_hunk_line": 538,
+      "upstream_hunk_line": 538,
+      "upstream_sha256": "6701b74a32b4b402b4390e813d705878f70a47975aa8de30e3ecf7f38b6378d8",
+      "upstream_patched_sha256": "d9f66cbd3c23eeefc50757213f03e7a186f0d33087a3e012c1e19b37531c7445",
+      "upstream_files_differing_from_hub_among_checked_paths": [
+        "instruction.md",
+        "solution/solve.sh",
+        "tests/test_outputs.py"
+      ]
+    }
+  }
+}
