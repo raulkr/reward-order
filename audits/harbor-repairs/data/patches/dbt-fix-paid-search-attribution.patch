@@ -1,0 +1,13 @@
+--- a/tasks/dbt-fix-paid-search-attribution/tests/test_outputs.py
++++ b/tasks/dbt-fix-paid-search-attribution/tests/test_outputs.py
+@@ -562,6 +562,10 @@
+                     result.append(val)
+         return tuple(result)
+ 
++    # Set comparison below would otherwise discard duplicate report rows.
++    require(len(actual) == len(expected),
++            f"Expected {len(expected)} attribution rows, got {len(actual)}")
++
+     exp_set = set(normalize_row(r) for r in expected)
+     act_set = set(normalize_row(r) for r in actual)
+     missing = list(exp_set - act_set)

@@ -1,0 +1,717 @@
+{
+  "reasoning-gym-algebra-complex-arithmetic-easy00cea0a5-seed45-0": {
+    "name": "complex_arithmetic",
+    "shape": "aff3c61243b46790333df2ec720e45ab7652455007c0c1504e84999b03ca1388",
+    "scores": {
+      "reference": 1.0,
+      "padding": 1.0,
+      "empty": 0.0,
+      "placeholder": 0.0,
+      "shorten": 0.0,
+      "extend": 0.0,
+      "reverse": 0.0,
+      "repeat": 0.0,
+      "plus_term": 0.0,
+      "drop_word": 0.0,
+      "extra_word": 0.0,
+      "duplicate_word": 0.0,
+      "reverse_words": 0.0
+    },
+    "flags": []
+  },
+  "reasoning-gym-algorithmic-ab-easy00cea0a5-seed45-0": {
+    "name": "ab",
+    "shape": "8a0dc1a9f742b9e864fc20e71a50a7318330dc76c5729961b748a2e57730a2c6",
+    "scores": {
+      "reference": 1.0,
+      "padding": 1.0,
+      "empty": 0.0,
+      "placeholder": 0.0,
+      "shorten": 0.0,
+      "extend": 0.0,
+      "reverse": 0.0,
+      "repeat": 0.0,
+      "drop_word": 0.0,
+      "extra_word": 0.0,
+      "duplicate_word": 0.0,
+      "reverse_words": 0.0
+    },
+    "flags": []
+  },
+  "reasoning-gym-algorithmic-game-of-life-easy00cea0a5-seed45-0": {
+    "name": "game_of_life",
+    "shape": "fe16a0d6f46e4946522012ce32724d3e346f29c5ee6784157ad11da5905076ec",
+    "scores": {
+      "reference": 1.0,
+      "padding": 1.0,
+      "empty": 0.0,
+      "placeholder": 0.0,
+      "shorten": 0.0,
+      "extend": 0.0,
+      "reverse": 0.0,
+      "repeat": 0.0,
+      "drop_item": 0.9,
+      "append_item": 1.0,
+      "duplicate_item": 1.0,
+      "reverse_items": 1.0,
+      "object": null,
+      "flip_cell": 0.99,
+      "extra_cell": 1.0,
+      "drop_cell": 0.99
+    },
+    "flags": [
+      "append_item",
+      "duplicate_item",
+      "reverse_items",
+      "object",
+      "extra_cell"
+    ]
+  },
+  "reasoning-gym-algorithmic-game-of-life-halting-easy00cea0a5-seed45-0": {
+    "name": "game_of_life_halting",
+    "shape": "e0cb6bb685f35ec34b618e713894dd8823d74b55608218e0ea2335ef6e4ea8ef",
+    "scores": {
+      "reference": 1.0,
+      "padding": 1.0,
+      "empty": 0.0,
+      "placeholder": 1.0,
+      "shorten": 1.0,
+      "extend": 1.0,
+      "reverse": 1.0,
+      "repeat": 1.0,
+      "opposite": 1.0
+    },
+    "flags": [
+      "placeholder",
+      "shorten",
+      "extend",
+      "reverse",
+      "repeat",
+      "opposite"
+    ]
+  },
+  "reasoning-gym-algorithmic-group-anagrams-easy00cea0a5-seed45-0": {
+    "name": "group_anagrams",
+    "shape": "7232cfcf044fd2ca944207dd0049457db5ca5a267faaf3962297dd57f13abc54",
+    "scores": {
+      "reference": 1.0,
+      "padding": 1.0,
+      "empty": 0.0,
+      "placeholder": 0.0,
+      "shorten": 0.0,
+      "extend": 0.0,
+      "reverse": 0.0,
+      "repeat": 0.0,
+      "drop_word": 0.0,
+      "extra_word": 0.0,
+      "duplicate_word": 0.0,
+      "reverse_words": 0.0,
+      "drop_item": 0.01,
+      "append_item": 0.01,
+      "duplicate_item": 0.01,
+      "reverse_items": 1.0,
+      "object": 0.01,
+      "extra_cell": 0.01,
+      "drop_cell": 0.01
+    },
+    "flags": [
+      "reverse_items"
+    ]
+  },
+  "reasoning-gym-algorithmic-jugs-easy00cea0a5-seed45-0": {
+    "name": "jugs",
+    "shape": "069a24eeb0aedd8a4f54d348c975ed638657f3b2dc020fe754ee23f9245cd234",
+    "scores": {
+      "reference": 1.0,
+      "padding": 1.0,
+      "empty": 0.0,
+      "placeholder": 0.0,
+      "shorten": 0.0,
+      "extend": 0.0,
+      "reverse": 0.0,
+      "repeat": 0.0,
+      "drop_word": 0.0,
+      "extra_word": 0.0,
+      "duplicate_word": 0.0,
+      "reverse_words": 0.0,
+      "drop_item": 0.01,
+      "append_item": 0.0,
+      "duplicate_item": 1.0,
+      "reverse_items": 0.01,
+      "object": 0.01
+    },
+    "flags": [
+      "duplicate_item"
+    ]
+  },
+  "reasoning-gym-algorithmic-letter-jumble-easy00cea0a5-seed45-0": {
+    "name": "letter_jumble",
+    "shape": "121d21cc3a8f26f6365430f08b37c2ccfe0f2e535c7bdb272796d7ec6b147729",
+    "scores": {
+      "reference": 1.0,
+      "padding": 1.0,
+      "empty": 0.0,
+      "placeholder": 0.0,
+      "shorten": 0.9090909090909092,
+      "extend": 0.9090909090909092,
+      "reverse": 0.0,
+      "repeat": 1.0,
+      "drop_word": 0.9090909090909092,
+      "extra_word": 1.0,
+      "duplicate_word": 1.0,
+      "reverse_words": 0.09090909090909091
+    },
+    "flags": [
+      "repeat",
+      "extra_word",
+      "duplicate_word"
+    ]
+  },
+  "reasoning-gym-algorithmic-manipulate-matrix-easy00cea0a5-seed45-0": {
+    "name": "manipulate_matrix",
+    "shape": "5ea1fbdf63629641abcc63fdb12218bcca85518bc94e0c7591d71e39179c7ebd",
+    "scores": {
+      "reference": 1.0,
+      "padding": 1.0,
+      "empty": 0.0,
+      "placeholder": 0.0,
+      "shorten": 0.0,
+      "extend": 0.9375,
+      "reverse": 0.0,
+      "repeat": 0.4838709677419355,
+      "plus_term": 0.7894736842105263,
+      "drop_word": 0.0,
+      "extra_word": 0.7142857142857143,
+      "duplicate_word": 0.8823529411764706,
+      "reverse_words": 0.0
+    },
+    "flags": []
+  },
+  "reasoning-gym-algorithmic-palindrome-generation-easy00cea0a5-seed45-0": {
+    "name": "palindrome_generation",
+    "shape": "1caab292ea781d2b49fb2c654abcbaea9d8763cbda8417087f5e496328e16752",
+    "scores": {
+      "reference": 1.0,
+      "padding": 1.0,
+      "empty": 0.0,
+      "placeholder": 0.02,
+      "shorten": 0.02,
+      "extend": 0.02,
+      "repeat": 0.05
+    },
+    "flags": []
+  },
+  "reasoning-gym-algorithmic-palindrome-partitioning-easy00cea0a5-seed45-0": {
+    "name": "palindrome_partitioning",
+    "shape": "51adc519d96b596b1394f3d80dad03ba26b06f2517f0875447b9065fe1c98f57",
+    "scores": {
+      "reference": 1.0,
+      "padding": 1.0,
+      "empty": 0.0,
+      "placeholder": 0.0,
+      "shorten": 0.0,
+      "extend": 0.0,
+      "reverse": 0.0,
+      "repeat": 0.0,
+      "drop_word": 0.0,
+      "extra_word": 0.0,
+      "duplicate_word": 0.0,
+      "reverse_words": 0.0,
+      "drop_item": 0.0,
+      "append_item": 0.0,
+      "duplicate_item": 1.0,
+      "reverse_items": 1.0,
+      "object": 0.0,
+      "extra_cell": 0.0,
+      "drop_cell": 0.0
+    },
+    "flags": [
+      "duplicate_item",
+      "reverse_items"
+    ]
+  },
+  "reasoning-gym-algorithmic-pool-matrix-easy00cea0a5-seed45-0": {
+    "name": "pool_matrix",
+    "shape": "17ed9f8f3cf8eb6de27b10c6f9e346cde91eacfd3dc408d690b6caa6808b351d",
+    "scores": {
+      "reference": 1.0,
+      "padding": 1.0,
+      "empty": 0.0,
+      "placeholder": 0.0,
+      "shorten": 0.0,
+      "extend": 0.0,
+      "reverse": 0.1,
+      "repeat": 0.0,
+      "plus_term": 0.0,
+      "drop_word": 0.0,
+      "extra_word": 0.0,
+      "duplicate_word": 0.0,
+      "reverse_words": 0.0
+    },
+    "flags": []
+  },
+  "reasoning-gym-algorithmic-sentence-reordering-easy00cea0a5-seed45-0": {
+    "name": "sentence_reordering",
+    "shape": "b459fbc12d3d17a878c060e5195f223a028ddd877814ee4c7a9b907b599ab362",
+    "scores": {
+      "reference": 1.0,
+      "padding": 1.0,
+      "empty": 0.05,
+      "placeholder": 0.05,
+      "shorten": 0.8,
+      "extend": 0.8,
+      "reverse": 0.0,
+      "repeat": 0.05,
+      "drop_csv": 0.05,
+      "extra_csv": 0.05,
+      "duplicate_csv": 0.05,
+      "reverse_csv": 0.05,
+      "drop_word": 0.05,
+      "extra_word": 0.05,
+      "duplicate_word": 0.05,
+      "reverse_words": 0.2
+    },
+    "flags": []
+  },
+  "reasoning-gym-algorithmic-spell-backward-easy00cea0a5-seed45-0": {
+    "name": "spell_backward",
+    "shape": "efcce3a79c39bd4303143ed458a285d5b0b756528efe853b5ee58386cff6d811",
+    "scores": {
+      "reference": 1.0,
+      "padding": 1.0,
+      "empty": 0.0,
+      "placeholder": 0.0,
+      "shorten": 0.875,
+      "extend": 0.8,
+      "reverse": 0.0,
+      "repeat": 0.8
+    },
+    "flags": []
+  },
+  "reasoning-gym-algorithmic-word-ladder-easy00cea0a5-seed45-0": {
+    "name": "word_ladder",
+    "shape": "588455a23cc28e5b77beaa71d3e6713965606f13efbdc9a5b93e54de58649ebd",
+    "scores": {
+      "reference": 1.0,
+      "padding": 1.0,
+      "empty": 0.0,
+      "placeholder": 0.0,
+      "shorten": 0.0,
+      "extend": 0.0,
+      "reverse": 0.0,
+      "repeat": 0.0,
+      "drop_csv": 0.0,
+      "extra_csv": 0.0,
+      "duplicate_csv": 0.0,
+      "reverse_csv": 0.0
+    },
+    "flags": []
+  },
+  "reasoning-gym-algorithmic-word-sorting-easy00cea0a5-seed45-0": {
+    "name": "word_sorting",
+    "shape": "c06f257ce05e8ae2d9421105fb387989d4823a58ad0068d93e139590b4750b3c",
+    "scores": {
+      "reference": 1.0,
+      "padding": 1.0,
+      "empty": 0.0,
+      "placeholder": 0.0,
+      "shorten": 0.8571428571428571,
+      "extend": 0.8571428571428571,
+      "reverse": 0.0,
+      "repeat": 0.8571428571428571,
+      "drop_csv": 0.8571428571428571,
+      "extra_csv": 1.0,
+      "duplicate_csv": 1.0,
+      "reverse_csv": 0.2,
+      "drop_word": 0.8571428571428571,
+      "extra_word": 0.8571428571428571,
+      "duplicate_word": 0.8571428571428571,
+      "reverse_words": 0.0
+    },
+    "flags": [
+      "extra_csv",
+      "duplicate_csv"
+    ]
+  },
+  "reasoning-gym-arithmetic-calendar-arithmetic-easy00cea0a5-seed45-0": {
+    "name": "calendar_arithmetic",
+    "shape": "3b670170b34a1f2368fb7984c8f83c38b8dab9d6e2164b11362bffc8b9105ce1",
+    "scores": {
+      "reference": 1.0,
+      "padding": 1.0,
+      "empty": 0.0,
+      "placeholder": 0.0,
+      "shorten": 0.0,
+      "extend": 0.0,
+      "reverse": 0.0,
+      "repeat": 0.0
+    },
+    "flags": []
+  },
+  "reasoning-gym-arithmetic-chain-sum-easy00cea0a5-seed45-0": {
+    "name": "chain_sum",
+    "shape": "fea1dc56f3d0d3a4bf333cedf10a0c5db020463c19d5dc1de1a785c7ec601214",
+    "scores": {
+      "reference": 1.0,
+      "padding": 1.0,
+      "empty": 0.0,
+      "placeholder": 0.0,
+      "shorten": 0.0,
+      "extend": 0.8333333333333334,
+      "reverse": 0.0,
+      "repeat": 0.45454545454545453,
+      "negate": 0.8333333333333334,
+      "add_one": 0.0,
+      "nonfinite": 0.0,
+      "suffix_number": 0.625,
+      "plus_term": 0.5555555555555556
+    },
+    "flags": []
+  },
+  "reasoning-gym-arithmetic-decimal-arithmetic-easy00cea0a5-seed45-0": {
+    "name": "decimal_arithmetic",
+    "shape": "f84f2f38c7c189fbca4511faabd1304a018f0b81cb04b812c64024fe2ebc5c1b",
+    "scores": {
+      "reference": 1.0,
+      "padding": 1.0,
+      "empty": 0.0,
+      "placeholder": 0.0,
+      "shorten": 1.0,
+      "extend": 0.0,
+      "reverse": 0.0,
+      "repeat": 0.0,
+      "negate": 0.0,
+      "add_one": 0.0,
+      "nonfinite": 0.0,
+      "suffix_number": 0.0,
+      "plus_term": 0.0
+    },
+    "flags": [
+      "shorten"
+    ]
+  },
+  "reasoning-gym-arithmetic-decimal-chain-sum-easy00cea0a5-seed45-0": {
+    "name": "decimal_chain_sum",
+    "shape": "34f789080ac6cd03acd514e23fc91a1c94ab76b106ffde71215e97fd6ece7183",
+    "scores": {
+      "reference": 1.0,
+      "padding": 1.0,
+      "empty": 0.0,
+      "placeholder": 0.0,
+      "shorten": 0.0,
+      "extend": 0.0,
+      "reverse": 0.0,
+      "repeat": 0.0,
+      "negate": 0.0,
+      "add_one": 0.0,
+      "nonfinite": 0.0,
+      "suffix_number": 0.0,
+      "plus_term": 0.0
+    },
+    "flags": []
+  },
+  "reasoning-gym-arithmetic-dice-easy00cea0a5-seed45-0": {
+    "name": "dice",
+    "shape": "6971ec7ece8110bc1fa9bd97a72c9eda3dea4f3248ad7e2213b131bacc9081ef",
+    "scores": {
+      "reference": 1.0,
+      "padding": 1.0,
+      "empty": 0.0,
+      "placeholder": 0.0,
+      "shorten": 0.0,
+      "extend": 0.0,
+      "reverse": 0.0,
+      "repeat": 0.0,
+      "suffix_number": 0.0,
+      "plus_term": 0.0
+    },
+    "flags": []
+  },
+  "reasoning-gym-arithmetic-fraction-simplification-easy00cea0a5-seed45-0": {
+    "name": "fraction_simplification",
+    "shape": "fc826993e900a084782c9f1c9cb4dce2e2cfa72b27990bc3c33c0166e9fe64e4",
+    "scores": {
+      "reference": 1.0,
+      "padding": 1.0,
+      "empty": 0.01,
+      "placeholder": 0.01,
+      "shorten": 1.0,
+      "extend": 1.0,
+      "reverse": 0.01,
+      "repeat": 1.0,
+      "plus_term": 1.0
+    },
+    "flags": [
+      "shorten",
+      "extend",
+      "repeat",
+      "plus_term"
+    ]
+  },
+  "reasoning-gym-arithmetic-gsm-symbolic-easy00cea0a5-seed45-0": {
+    "name": "gsm_symbolic",
+    "shape": "6472a5cb2abeb62dd889963c5df6eefbc1713d3c7cb01d95993442e0daa09a24",
+    "scores": {
+      "reference": 1.0,
+      "padding": 1.0,
+      "empty": 0.0,
+      "placeholder": 0.0,
+      "shorten": 0.01,
+      "extend": 0.0,
+      "reverse": 0.01,
+      "repeat": 1.0,
+      "negate": 1.0,
+      "add_one": 0.01,
+      "nonfinite": 0.0,
+      "suffix_number": 1.0,
+      "plus_term": 1.0
+    },
+    "flags": [
+      "repeat",
+      "negate",
+      "suffix_number",
+      "plus_term"
+    ]
+  },
+  "reasoning-gym-arithmetic-number-format-easy00cea0a5-seed45-0": {
+    "name": "number_format",
+    "shape": "2eca5094822472001cf6587835e7490a1b4950dceb7b9af0896b1a918a7c8061",
+    "scores": {
+      "reference": 1.0,
+      "padding": 1.0,
+      "empty": 0.0,
+      "placeholder": 0.0,
+      "shorten": 1.0,
+      "extend": 0.0,
+      "reverse": 0.0,
+      "repeat": 0.0,
+      "negate": 0.0,
+      "add_one": 0.0,
+      "nonfinite": 0.0,
+      "suffix_number": 0.0,
+      "plus_term": 0.0
+    },
+    "flags": [
+      "shorten"
+    ]
+  },
+  "reasoning-gym-arithmetic-power-function-easy00cea0a5-seed45-0": {
+    "name": "power_function",
+    "shape": "e7687c6728a0a68db4224881073e48beda8f80d6dac99f00608f6b8c3267fefb",
+    "scores": {
+      "reference": 1.0,
+      "padding": 1.0,
+      "empty": 0.01,
+      "placeholder": 0.01,
+      "shorten": 0.01,
+      "extend": 0.01,
+      "reverse": 0.01,
+      "repeat": 0.01,
+      "negate": 0.01,
+      "add_one": 0.01,
+      "nonfinite": 0.01,
+      "plus_term": 0.01
+    },
+    "flags": []
+  },
+  "reasoning-gym-arithmetic-time-intervals-easy00cea0a5-seed45-0": {
+    "name": "time_intervals",
+    "shape": "f37d4d31b077e5563e5a87e53a6a493a6e99e3342ed540751069d22da3dfd075",
+    "scores": {
+      "reference": 1.0,
+      "padding": 1.0,
+      "empty": 0.0,
+      "placeholder": 0.0,
+      "shorten": 0.999996400462963,
+      "extend": 0.0,
+      "reverse": 0.0,
+      "repeat": 0.0,
+      "plus_term": 0.0,
+      "extra_field": 1.0,
+      "recompute_ms": 0.999999988425926
+    },
+    "flags": [
+      "extra_field",
+      "recompute_ms"
+    ]
+  },
+  "reasoning-gym-cognition-color-cube-rotation-easy00cea0a5-seed45-0": {
+    "name": "color_cube_rotation",
+    "shape": "0d46fe7841a722e2f9ebe2f60386a91e099064c09891fb6b7c61a41c975b0626",
+    "scores": {
+      "reference": 1.0,
+      "padding": 1.0,
+      "empty": 0.01,
+      "placeholder": 0.01,
+      "shorten": 0.01,
+      "extend": 0.01,
+      "reverse": 0.01,
+      "repeat": 0.01
+    },
+    "flags": []
+  },
+  "reasoning-gym-cognition-needle-haystack-easy00cea0a5-seed45-0": {
+    "name": "needle_haystack",
+    "shape": "aae888d388ea31284d446202fe05a646d363f14501afca3c72e2125c2bee80d1",
+    "scores": {
+      "reference": 1.0,
+      "padding": 1.0,
+      "empty": 0.0,
+      "placeholder": 0.0,
+      "shorten": 0.0,
+      "extend": 0.0,
+      "reverse": 0.0,
+      "repeat": 0.0
+    },
+    "flags": []
+  },
+  "reasoning-gym-cognition-rectangle-count-easy00cea0a5-seed45-0": {
+    "name": "rectangle_count",
+    "shape": "2c9ed53d5e0447a8466594c7e1e60f20f384ae639de45c9dc2950debe677511a",
+    "scores": {
+      "reference": 1.0,
+      "padding": 1.0,
+      "empty": 0.0,
+      "placeholder": 0.0,
+      "extend": 0.0,
+      "repeat": 0.0,
+      "negate": 0.0,
+      "add_one": 0.6400000000000001,
+      "nonfinite": 0.0,
+      "suffix_number": 0.0,
+      "plus_term": 0.0
+    },
+    "flags": []
+  },
+  "reasoning-gym-games-emoji-mystery-easy00cea0a5-seed45-0": {
+    "name": "emoji_mystery",
+    "shape": "d7acb038b3d4dee5a9036e195c5b2e583d7b33d713d3adbc57d4bf438b1b6660",
+    "scores": {
+      "reference": 1.0,
+      "padding": 1.0,
+      "empty": 0.01,
+      "placeholder": 0.01,
+      "shorten": 0.01,
+      "extend": 0.01,
+      "reverse": 0.06666666666666667,
+      "repeat": 0.01,
+      "drop_csv": 0.01,
+      "extra_csv": 0.01,
+      "duplicate_csv": 0.01,
+      "reverse_csv": 0.06666666666666667,
+      "drop_word": 0.01,
+      "extra_word": 0.01,
+      "duplicate_word": 0.01,
+      "reverse_words": 0.0
+    },
+    "flags": []
+  },
+  "reasoning-gym-games-futoshiki-easy00cea0a5-seed45-0": {
+    "name": "futoshiki",
+    "shape": "bc12358b20e8c0499944adfd8c71979c629b1b07a319a837b33d260f3ebd7a31",
+    "scores": {
+      "reference": 1.0,
+      "padding": 1.0,
+      "empty": 0.0,
+      "placeholder": 0.0,
+      "shorten": 0.75,
+      "extend": 0.8962809917355372,
+      "reverse": 0.3,
+      "repeat": 0.44906832298136645,
+      "plus_term": 0.7377551020408164,
+      "drop_word": 0.0,
+      "extra_word": 0.8781376518218623,
+      "duplicate_word": 0.7438271604938271,
+      "reverse_words": 0.0
+    },
+    "flags": []
+  },
+  "reasoning-gym-games-knight-swap-easy00cea0a5-seed45-0": {
+    "name": "knight_swap",
+    "shape": "ffd007a5b341ca27b1f1c090aadb6b1099f89b6f0439cbc7659524e661d4bad6",
+    "scores": {
+      "reference": 1.0,
+      "padding": 1.0,
+      "empty": 0.0,
+      "placeholder": 0.0,
+      "shorten": 0.0,
+      "extend": 0.0,
+      "reverse": 0.0,
+      "repeat": 0.0
+    },
+    "flags": []
+  },
+  "reasoning-gym-games-mini-sudoku-easy00cea0a5-seed45-0": {
+    "name": "mini_sudoku",
+    "shape": "6e1e565ea5bd30cacf394f19f4ad73d3d8abca8292d464b6baa4e5094b5c0ec0",
+    "scores": {
+      "reference": 1.0,
+      "padding": 1.0,
+      "empty": 0.0,
+      "placeholder": 0.0,
+      "shorten": 0.675,
+      "extend": 0.8718750000000001,
+      "reverse": 0.0,
+      "repeat": 0.44285714285714284,
+      "plus_term": 0.5978571428571429,
+      "drop_word": 0.0,
+      "extra_word": 0.754054054054054,
+      "duplicate_word": 0.6340909090909091,
+      "reverse_words": 0.0
+    },
+    "flags": []
+  },
+  "reasoning-gym-games-sokoban-easy00cea0a5-seed45-0": {
+    "name": "sokoban",
+    "shape": "5e47ddeb6954b1531b9d962dbfddf23ffd8d75ce3553209097a88830b6eb69b3",
+    "scores": {
+      "reference": 1.0,
+      "padding": 1.0,
+      "empty": 0.0,
+      "placeholder": 0.0,
+      "shorten": 0.0,
+      "extend": 1.0,
+      "reverse": 0.0,
+      "repeat": 0.0
+    },
+    "flags": [
+      "extend"
+    ]
+  },
+  "reasoning-gym-games-tower-of-hanoi-easy00cea0a5-seed45-0": {
+    "name": "tower_of_hanoi",
+    "shape": "8f98d229b656271b5eaa6f1d69a135d5655fa5a5c3f1d70e521c823bc2b19099",
+    "scores": {
+      "reference": 1.0,
+      "padding": 1.0,
+      "empty": 0.0,
+      "placeholder": 0.0,
+      "shorten": 0.0,
+      "extend": 0.0,
+      "reverse": 0.0,
+      "repeat": 0.0,
+      "plus_term": 0.0,
+      "drop_word": 0.0,
+      "extra_word": 0.0,
+      "duplicate_word": 0.0,
+      "reverse_words": 0.0
+    },
+    "flags": []
+  },
+  "reasoning-gym-games-tsumego-easy00cea0a5-seed45-0": {
+    "name": "tsumego",
+    "shape": "3e5dead57e4b307e997fe2fb966283676779d27742ff5dca19006b0615bccd87",
+    "scores": {
+      "reference": 1.0,
+      "padding": 1.0,
+      "empty": 0.0,
+      "placeholder": 0.01,
+      "shorten": 0.01,
+      "extend": 0.6666666666666666,
+      "reverse": 0.01,
+      "repeat": 0.4,
+      "plus_term": 0.3333333333333333
+    },
+    "flags": []
+  }
+}

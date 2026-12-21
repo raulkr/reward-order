@@ -1,0 +1,41 @@
+diff --git a/reasoning_gym/arithmetic/time_intervals.py b/reasoning_gym/arithmetic/time_intervals.py
+index 393bc58..dd5640a 100644
+--- a/reasoning_gym/arithmetic/time_intervals.py
++++ b/reasoning_gym/arithmetic/time_intervals.py
+@@ -118,7 +118,7 @@ class TimeIntervalsDataset(ProceduralDataset):
+             answer = f"{int(total_seconds // 3600):02d}:{int((total_seconds % 3600) // 60):02d}:{int(total_seconds % 60):02d}"
+         elif expected_format == "HH:MM:SS.mmm":
+             total_seconds = difference.total_seconds()
+-            ms = int((total_seconds % 1) * 1000)
++            ms = difference.microseconds // 1000
+             answer = f"{int(total_seconds // 3600):02d}:{int((total_seconds % 3600) // 60):02d}:{int(total_seconds % 60):02d}.{ms:03d}"
+         elif expected_format == "D days":
+             answer = f"{difference.days} days"
+@@ -280,6 +280,8 @@ class TimeIntervalsDataset(ProceduralDataset):
+                 # Parse times into total seconds for comparison
+                 def parse_time(t):
+                     parts = t.strip().split(":")
++                    if len(parts) not in (2, 3):
++                        raise ValueError("Expected hours, minutes and optional seconds")
+                     seconds = int(parts[0]) * 3600 + int(parts[1]) * 60
+                     if len(parts) > 2:
+                         if "." in parts[2]:  # Has milliseconds
+diff --git a/tests/test_time_intervals.py b/tests/test_time_intervals.py
+index f73bde5..8e62edc 100644
+--- a/tests/test_time_intervals.py
++++ b/tests/test_time_intervals.py
+@@ -146,3 +146,14 @@ def test_time_intervals_curriculum():
+     partially_decreased_cfg = curriculum.generate_configuration(base_value)
+     assert partially_decreased_cfg.max_time_difference_seconds == 60
+     assert partially_decreased_cfg.max_date_difference_days == 7
++
++
++def test_time_intervals_keep_milliseconds(monkeypatch):
++    dataset = TimeIntervalsDataset(TimeIntervalsConfig(seed=42, size=1, task_types=["time_ms"]))
++    times = ("10:00:00.000", "10:00:01.001", "%H:%M:%S.%f", "HH:MM:SS.mmm")
++    monkeypatch.setattr(dataset, "_generate_times", lambda rng, task_type: times)
++
++    item = dataset[0]
++    assert item["answer"] == "00:00:01.001"
++    assert dataset.score_answer(item["answer"], item) == 1.0
++    assert dataset.score_answer(item["answer"] + ":20", item) == 0.0

@@ -1,0 +1,31 @@
+diff --git a/reasoning_gym/arithmetic/gsm_symbolic/gsm_symbolic.py b/reasoning_gym/arithmetic/gsm_symbolic/gsm_symbolic.py
+index 962f5f5..b04fcf8 100644
+--- a/reasoning_gym/arithmetic/gsm_symbolic/gsm_symbolic.py
++++ b/reasoning_gym/arithmetic/gsm_symbolic/gsm_symbolic.py
+@@ -163,7 +163,7 @@ class GSMSymbolicDataset(ProceduralDataset):
+             return reward
+         try:
+             # Extract number using regex with search
+-            match = re.search(r"\b-?\d+(?:\.\d+)?\b", answer)
++            match = re.search(r"-?\b\d+(?:\.\d+)?\b", answer)
+             if not match:
+                 return reward
+ 
+diff --git a/tests/test_gsm_symbolic.py b/tests/test_gsm_symbolic.py
+index cb8590c..e267808 100644
+--- a/tests/test_gsm_symbolic.py
++++ b/tests/test_gsm_symbolic.py
+@@ -101,3 +101,13 @@ def test_gsm_symbolic_score_answer():
+         item = dataset[i]
+         score = dataset.score_answer(item["answer"], item)
+         assert score == 1.0
++
++
++def test_gsm_symbolic_preserves_sign():
++    dataset = GSMSymbolicDataset(GSMSymbolicDatasetConfig(seed=42, size=1))
++    for value in ["17", "-17", "4.5", "-4.5"]:
++        entry = {"answer": value}
++        assert dataset.score_answer(value, entry) == 1.0
++        assert dataset.score_answer("Answer is " + value, entry) == 1.0
++        opposite = value[1:] if value.startswith("-") else "-" + value
++        assert dataset.score_answer(opposite, entry) < 1.0

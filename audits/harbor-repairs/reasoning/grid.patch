@@ -1,0 +1,38 @@
+diff --git a/reasoning_gym/algorithmic/game_of_life.py b/reasoning_gym/algorithmic/game_of_life.py
+index 4e56a20..17361e1 100644
+--- a/reasoning_gym/algorithmic/game_of_life.py
++++ b/reasoning_gym/algorithmic/game_of_life.py
+@@ -126,7 +126,13 @@ class GameOfLifeDataset(ProceduralDataset):
+         # Determine if the array is 2D (i.e. a list of lists)
+         is_2d = correct_arr and isinstance(correct_arr[0], list)
+ 
++        if not isinstance(ans_arr, list) or len(ans_arr) > len(correct_arr):
++            return 0.0
+         if is_2d:
++            if any(
++                not isinstance(row, list) or len(row) > len(expected) for row, expected in zip(ans_arr, correct_arr)
++            ):
++                return 0.0
+             # Iterate over rows and columns of the expected grid.
+             for i, expected_row in enumerate(correct_arr):
+                 for j, expected_value in enumerate(expected_row):
+diff --git a/tests/test_game_of_life.py b/tests/test_game_of_life.py
+index 9b8a2b5..5e089f2 100644
+--- a/tests/test_game_of_life.py
++++ b/tests/test_game_of_life.py
+@@ -160,3 +160,15 @@ def test_game_of_life_curriculum():
+     assert lower_bound_cfg.filled_cells_weights == 0.1
+     assert lower_bound_cfg.filled_cells <= lower_bound_cfg.grid_size_x * lower_bound_cfg.grid_size_y
+     assert lower_bound_cfg.simulation_steps == 1
++
++
++def test_game_of_life_invalid_dimensions():
++    dataset = GameOfLifeDataset(GameOfLifeConfig(seed=42, size=1))
++    item = dataset[0]
++    board = json.loads(item["answer"])
++
++    assert dataset.score_answer(item["answer"], item) == 1.0
++    assert dataset.score_answer("{}", item) == 0.0
++    assert dataset.score_answer(json.dumps(board + [board[-1]]), item) == 0.0
++    assert dataset.score_answer(json.dumps([board[0] + [0], *board[1:]]), item) == 0.0
++    assert 0 < dataset.score_answer(json.dumps(board[:-1]), item) < 1

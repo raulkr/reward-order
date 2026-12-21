@@ -4,6 +4,14 @@ Does an agent grader give a better plan more credit? This small Python tool chec
 
 Try the [test scheduling problem](tasks/ci-budget/instruction.md). Two different plans cover 53 risk points in 18 minutes. A third plan covers 52. A grader that rewards every feasible plan gives them the same score. A grader that accepts just one reference plan rejects a second optimum. Both would pass a reference solution and an empty submission.
 
+## Repairing Harbor graders
+
+[New audit](https://raulkr.github.io/reward-order/harbor-repairs/) · [Method and source](audits/harbor-repairs/) · [JSON evidence](docs/harbor-repairs/results.json) · [CSV](docs/harbor-repairs/results.csv)
+
+We tested 65 Snowflake Data Engineering Bench verifiers and 35 Reasoning Gym scoring functions. We confirmed 20 grading gaps. Scripts generated 13 fixes and we wrote 7 individually. All 20 preserved full credit for the original answer and reduced credit for an incorrect answer on the pinned upstream code. Four pull requests cover 18 graders. A [separate change](https://github.com/Snowflake-Labs/data-eng-bench/pull/29) addresses project selection.
+
+The sample shares no IDs with the earlier 210 tasks. Repair rules were developed on the sample. Run `python3 audits/harbor-repairs/verify.py` for the offline checks.
+
 ## 100 different Harbor graders
 
 [Interactive study](https://raulkr.github.io/reward-order/graders-100/) · [Method and source](audits/graders-100/) · [JSON evidence](docs/graders-100/results.json) · [CSV](docs/graders-100/results.csv)

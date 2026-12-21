@@ -1,0 +1,34 @@
+diff --git a/reasoning_gym/arithmetic/fraction_simplification.py b/reasoning_gym/arithmetic/fraction_simplification.py
+index 75a1996..073046f 100644
+--- a/reasoning_gym/arithmetic/fraction_simplification.py
++++ b/reasoning_gym/arithmetic/fraction_simplification.py
+@@ -135,7 +135,7 @@ class FractionSimplificationDataset(ProceduralDataset):
+     def _extract_fraction(self, answer: Optional[str]):
+         try:
+             cleaned = answer.strip().strip("$").strip()
+-            latex_match = re.match(r"\\(?:frac|dfrac)\s*{\s*(\d+)\s*}\s*{\s*(\d+)\s*}", cleaned, re.IGNORECASE)
++            latex_match = re.fullmatch(r"\\(?:frac|dfrac)\s*{\s*(\d+)\s*}\s*{\s*(\d+)\s*}", cleaned, re.IGNORECASE)
+             if latex_match:
+                 return int(latex_match.group(1)), int(latex_match.group(2))
+             if "/" in cleaned:
+diff --git a/tests/test_fraction_simplification.py b/tests/test_fraction_simplification.py
+index 49437d1..bca4f0b 100644
+--- a/tests/test_fraction_simplification.py
++++ b/tests/test_fraction_simplification.py
+@@ -158,3 +158,16 @@ def test_fraction_simplification_curriculum():
+     partially_decreased_cfg = curriculum.generate_configuration(base_value)
+     assert partially_decreased_cfg.min_value == 1 and partially_decreased_cfg.max_value == 100
+     assert partially_decreased_cfg.min_factor == 1 and partially_decreased_cfg.max_factor == 100
++
++
++def test_fraction_latex_extra_terms():
++    dataset = FractionSimplificationDataset(FractionSimplificationConfig(seed=42, size=1))
++    item = dataset[0]
++    numerator = item["metadata"]["simplified_numerator"]
++    denominator = item["metadata"]["simplified_denominator"]
++    answer = rf"\frac{{{numerator}}}{{{denominator}}}"
++
++    assert dataset.score_answer(answer, item) == 1.0
++    assert dataset.score_answer(f"${answer}$", item) == 1.0
++    assert dataset.score_answer(answer + " + 1", item) < 1.0
++    assert dataset.score_answer(f"${answer}$ + 1", item) < 1.0

@@ -1,5 +1,16 @@
 # Reward Order
 
+## Grader repairs on 100 new Harbor tasks
+
+We tested 65 Snowflake Data Engineering Bench verifiers and 35 Reasoning Gym scoring functions. We confirmed 20 grading gaps. Scripts generated 13 fixes and we wrote 7 individually. All 20 preserved full credit for the original answer and reduced credit for an incorrect answer on the pinned upstream code. Four pull requests cover 18 graders. A [separate change](https://github.com/Snowflake-Labs/data-eng-bench/pull/29) addresses project selection.
+
+- [Study and task explorer](https://raulkr.github.io/reward-order/harbor-repairs/)
+- [Detailed JSON with scoring traces, review decisions and PR links](https://raulkr.github.io/reward-order/harbor-repairs/results.json)
+- [CSV with one comparison per grader](https://raulkr.github.io/reward-order/harbor-repairs/results.csv)
+- [Selection criteria, replay instructions, patch generation and offline verification](https://github.com/raulkr/reward-order/tree/v0.5.0/audits/harbor-repairs)
+
+## Earlier audit of Python test suites
+
 The mutation audit covers 100 distinct Python test suites from two benchmarks. 20 reviewed findings. This sample does not measure model accuracy or an overall failure rate.
 
 - [100 distinct Harbor grading suites](https://raulkr.github.io/reward-order/graders-100/)

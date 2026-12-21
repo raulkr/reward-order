@@ -1,0 +1,68 @@
+diff --git a/reasoning_gym/algorithmic/letter_jumble.py b/reasoning_gym/algorithmic/letter_jumble.py
+index 55e4d8f..5e8f802 100644
+--- a/reasoning_gym/algorithmic/letter_jumble.py
++++ b/reasoning_gym/algorithmic/letter_jumble.py
+@@ -125,8 +125,8 @@ class LetterJumbleDataset(ProceduralDataset):
+         expected_words = expected_answer.split()
+         model_words = model_answer.split()
+ 
+-        # Each word in the expected answer is worth an equal fraction of 1.0
+-        total_words = len(expected_words)
++        # Count both missing and extra words as unmatched positions.
++        total_words = max(len(expected_words), len(model_words))
+         score_per_word = 1.0 / total_words if total_words > 0 else 0
+ 
+         # Calculate scores word by word
+diff --git a/reasoning_gym/algorithmic/word_sorting.py b/reasoning_gym/algorithmic/word_sorting.py
+index b83c880..3688d92 100644
+--- a/reasoning_gym/algorithmic/word_sorting.py
++++ b/reasoning_gym/algorithmic/word_sorting.py
+@@ -138,7 +138,7 @@ class WordSortingDataset(ProceduralDataset):
+             1 for i, word in enumerate(parsed_answer) if i < len(oracle_answer) and word == oracle_answer[i]
+         )
+ 
+-        partial_score = correct_positions / len(oracle_answer)
++        partial_score = correct_positions / max(len(oracle_answer), len(parsed_answer))
+ 
+         if sorted(parsed_answer) == sorted(oracle_answer):
+             partial_score = max(partial_score, 0.2)
+diff --git a/tests/test_letter_jumble.py b/tests/test_letter_jumble.py
+index 8b8c984..ac7ef1f 100644
+--- a/tests/test_letter_jumble.py
++++ b/tests/test_letter_jumble.py
+@@ -157,3 +157,15 @@ def test_letter_jumble_curriculum():
+     assert partially_decreased_cfg.min_word_len == 5 and partially_decreased_cfg.max_word_len == 15
+     assert partially_decreased_cfg.min_words == 5 and partially_decreased_cfg.max_words == 10
+     assert partially_decreased_cfg.min_corruption_level == 0.1 and partially_decreased_cfg.max_corruption_level == 0.6
++
++
++def test_extra_words_reduce_partial_credit():
++    dataset = LetterJumbleDataset(LetterJumbleConfig(seed=42, size=1))
++    item = dataset[0]
++    answer = item["answer"]
++    words = answer.split(" ")
++    n = len(words)
++
++    assert dataset.score_answer(answer, item) == 1.0
++    assert dataset.score_answer(answer + " " + words[-1], item) == pytest.approx(n / (n + 1))
++    assert dataset.score_answer(" ".join(words[:-1]), item) == pytest.approx((n - 1) / n)
+diff --git a/tests/test_word_sorting.py b/tests/test_word_sorting.py
+index e81266d..0edc107 100644
+--- a/tests/test_word_sorting.py
++++ b/tests/test_word_sorting.py
+@@ -194,3 +194,15 @@ def test_word_sorting_curriculum():
+         curriculum.increment_attr_level("num_words")
+     max_level_cfg = curriculum.generate_configuration(base_value)
+     assert max_level_cfg.min_words == 5 and max_level_cfg.max_words == 100  # Should be at the highest level
++
++
++def test_extra_words_reduce_partial_credit():
++    dataset = WordSortingDataset(WordSortingConfig(seed=42, size=1))
++    item = dataset[0]
++    answer = item["answer"]
++    words = answer.split(", ")
++    n = len(words)
++
++    assert dataset.score_answer(answer, item) == 1.0
++    assert dataset.score_answer(answer + ", " + words[-1], item) == pytest.approx(n / (n + 1))
++    assert dataset.score_answer(", ".join(words[:-1]), item) == pytest.approx((n - 1) / n)

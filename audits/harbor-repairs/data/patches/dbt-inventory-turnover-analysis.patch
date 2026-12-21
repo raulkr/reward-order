@@ -1,0 +1,22 @@
+--- a/tasks/dbt-inventory-turnover-analysis/tests/test_outputs.py
++++ b/tasks/dbt-inventory-turnover-analysis/tests/test_outputs.py
+@@ -283,6 +283,19 @@
+     require(int(neg_days_supply) == 0, f"Negative days_of_supply rows: {neg_days_supply}")
+     require(int(neg_est_days) == 0, f"Negative estimated_days_until_stockout rows: {neg_est_days}")
+     require(int(neg_current_qty) == 0, f"Negative current_quantity_on_hand rows: {neg_current_qty}")
++
++
++def test_unique_sku_warehouse_id(conn):
++    c, db_type = conn
++    duplicates = execute_scalar(c, db_type, """
++        SELECT COUNT(*) FROM (
++            SELECT sku, warehouse_id
++            FROM analytics.rpt_inventory_turnover_analysis
++            GROUP BY sku, warehouse_id
++            HAVING COUNT(*) > 1
++        ) AS duplicate_keys
++    """)
++    require(duplicates == 0, f"Found {duplicates} duplicate sku, warehouse_id keys")
+ 
+ 
+ def test_analysis_period_bounds(conn):

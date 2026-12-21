@@ -1,0 +1,61 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1,035 customers, one ID · Reward Order</title>
+<meta name="description" content="Audit of 100 more Harbor graders from Snowflake Data Engineering Bench and Reasoning Gym. Reproducible scores, automated patch generation and upstream pull requests.">
+<link rel="canonical" href="https://raulkr.github.io/reward-order/harbor-repairs/">
+<link rel="alternate" href="https://raulkr.github.io/reward-order/harbor-repairs/results.json" type="application/json"><link rel="icon" href="data:,">
+<style>
+:root{--paper:#faf9f4;--ink:#172420;--muted:#516159;--line:#c6cdc4;--red:#b53520;--light:#f6e4da;--good:#486b5b;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box}body,h1,h2,h3,p,figure{margin:0}html{color:var(--ink);background:var(--paper);font:17px/1.5 system-ui,sans-serif;scroll-padding-top:14px}body{max-width:1280px;padding:0 4vw;margin:auto}header,nav,footer,.row,.actions,.filters{display:flex;align-items:center;justify-content:space-between;gap:20px}header{border-bottom:1px solid;padding:22px 0}.brand{display:flex;align-items:center;gap:10px;font-size:22px;font-weight:740;letter-spacing:-.04em}svg{width:31px}nav,footer{font-size:14px}a{color:inherit;text-decoration-color:#9ba49c;text-underline-offset:.22em}a:hover,summary:hover{color:var(--red)}header a,.button{text-decoration:none}button,input,select{color:inherit;background:var(--paper);font:inherit;border-radius:3px;border:1px solid #97a59a;padding:10px 12px}button,summary,select{cursor:pointer}button:hover,select:hover{border-color:var(--red)}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--red);outline-offset:4px}.cap{font:600 12px/1.4 var(--mono);letter-spacing:.083em;text-transform:uppercase;color:var(--muted)}.lead{display:grid;grid-template-columns:49fr 44fr;gap:7%;padding:65px 0 57px;align-items:center}h1,h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.03;letter-spacing:-.045em}h1{font-size:clamp(58px,5.55vw,78px);margin:21px 0}em,#delta,.accent{color:var(--red)}.lead p{font-size:20px;max-width:510px;line-height:1.46}.lead p.note,.note{font-size:14px;color:var(--muted)}.actions{justify-content:flex-start;flex-wrap:wrap;margin-top:25px;font-size:15px;font-weight:560}.button{background:var(--ink);color:var(--paper);padding:12px 16px;border-radius:2px}.button:hover{background:var(--red);color:white}figure{font-family:var(--mono);padding-top:6px}figcaption{padding:0 0 12px;border-bottom:1.5px solid}figure .row{gap:6px}.columns,.paperline{display:grid;grid-template-columns:1fr .22fr 1fr;gap:8px;align-items:center}.columns{padding:13px 0 6px}.columns span:last-child{grid-column:3}.paperline{font-size:clamp(16px,1.6vw,21px);padding:3px 0;border-bottom:1px solid var(--line);color:var(--muted)}.paperline b{font-weight:500;color:var(--ink);letter-spacing:-.045em}.paperline b:last-child{padding-left:8px}.changed b:last-child{color:var(--red);background:var(--light)}.before .changed b:last-child{color:var(--ink);background:none}.reward{padding:12px 0;border-bottom:1px solid;font-size:14px}.reward strong{font-size:17px}.switch{padding:10px 0 0;gap:12px}.switch .note{font:13px/1.4 system-ui,sans-serif;max-width:310px}.switch button{flex-shrink:0;font:600 13px system-ui,sans-serif;padding:8px 10px}.proof{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4%;padding:27px 0 40px;border-top:2px solid}.proof h3{font-size:32px;margin-bottom:12px}.proof .cap{margin-bottom:12px;color:var(--red)}.proof p,.detail p{font-size:16px}.study,.detail{border-top:2px solid;padding:32px 0}h2{font-size:clamp(38px,4vw,54px);margin-bottom:12px}.filters{padding:19px 0 14px;justify-content:start;flex-wrap:wrap;font-size:15px;gap:12px}.filters input{flex:1;min-width:155px}.num{font:14px var(--mono)}.result{border-bottom:1px solid var(--line)}summary{list-style:none;display:grid;grid-template-columns:1.25fr 2.2fr 1.3fr 1fr 20px;align-items:center;padding:14px 0;gap:15px;font-size:15px}summary::-webkit-details-marker{display:none}summary:after{content:'+';text-align:center;font-size:20px;line-height:1}.result[open] summary:after{content:'−'}summary strong{overflow-wrap:anywhere;font-weight:610}summary small{font-size:14px;color:var(--muted)}summary span{font-size:14px}.result[open]{padding-bottom:22px}.result[open] summary{color:var(--red)}.result[open] .body{animation:arrive .25s ease-out}.body{margin-left:20%;padding:4px 0;max-width:765px;font-size:16px}.body p+p{margin-top:10px}.links{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px;margin:12px 0}.table{overflow:auto;width:100%;margin:16px 0}table{width:100%;font:14px/1.55 var(--mono);text-align:right;border-collapse:collapse}td,th{padding:5px 4px;border-bottom:1px solid var(--line)}td:first-child,th:first-child{text-align:left}th{font-weight:600}td{font-variant-numeric:tabular-nums}td:first-child{overflow-wrap:anywhere}.bar{padding:6px 0 14px;border-bottom:1px solid}#clear{border:0;padding:4px;font-size:14px;text-decoration:underline;text-underline-offset:4px}.detail{display:grid;grid-template-columns:1fr 1.7fr;gap:7%}.detail p,.detail li{margin-bottom:12px}li{font-size:16px}ul{padding-left:20px}.detail h3{font-size:29px;margin:25px 0 13px}footer{border-top:1px solid;padding:20px 0 32px}.lead figure{animation:arrive .5s ease-out}.paperline b:last-child{transition:background-color .22s,color .22s}@keyframes arrive{from{opacity:.5;transform:translateY(4px)}}[hidden]{display:none!important}
+@media(max-width:940px){.lead{gap:4%;padding:39px 0}.lead p{font-size:18px}h1{font-size:53px}.proof h3{font-size:28px}summary{grid-template-columns:1fr 1.8fr 1.2fr 1fr 18px;gap:10px}.body{margin-left:12%}.columns{font-size:11px}.switch .note{font-size:12px}}
+@media(max-width:760px){.lead,.proof,.detail{display:block}.lead{padding:32px 0}figure{margin-top:36px;max-width:500px}.proof{padding:0 0 30px}.proof article{margin-top:24px}.proof .cap{margin-bottom:6px}.proof h3{font-size:32px;margin-bottom:7px}.lead h1{font-size:clamp(48px,10vw,65px)}.lead p{max-width:580px}.paperline{font-size:18px}.brand{font-size:19px}header{padding:17px 0}header nav{gap:12px}header nav a:first-child{display:none}.body{margin-left:0}.filters{display:grid;grid-template-columns:1fr 1fr;gap:8px}.filters input{grid-column:1/3}select{width:100%;min-width:0}.detail .intro{margin-bottom:22px}summary{grid-template-columns:1fr 1fr 20px;column-gap:10px;row-gap:4px}summary small{grid-column:1;grid-row:1;font-size:12px}summary strong{grid-column:1;grid-row:2}summary span{text-align:right;grid-column:2;font-size:13px}summary:after{grid-row:1/3;grid-column:3}footer{flex-wrap:wrap;gap:10px}.cap{font-size:11px}body{padding:0 5vw}.actions{gap:15px}.study{padding:20px 0 30px}.table table{font-size:12px}}
+@media(max-width:400px){.lead h1{font-size:44px}.actions{font-size:14px}header nav{font-size:13px}.brand{font-size:17px;gap:6px}svg{width:23px}.paperline{font-size:16px}.switch .note{max-width:62%}.filters{font-size:14px}.filters select{padding:10px 4px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<header><a class="brand" href="../"><svg viewBox="0 0 30 26" aria-hidden="true"><path d="M1 3H29M1 13H18M1 23H29" stroke="#172420" stroke-width="4"/><circle cx="25" cy="13" r="4" fill="#b53520"/></svg>Reward Order</a>
+<nav><a href="#records">Results</a><a href="#method">Method</a><a href="results.json">JSON ↗</a></nav></header>
+<main><section class="lead"><div><div class="cap">Study 04 &nbsp; / &nbsp; 100 more Harbor graders</div>
+<h1>1,035 customers.<br><em>One ID.</em><br>Full credit.</h1>
+<p>The task asked for one row per customer. We gave every row the same ID. All 11 tests still passed.</p>
+<div class="actions"><a class="button" id="find" href="#records">See the @@GAPS@@ findings ↓</a><a href="#fixes">View the fixes</a></div></div>
+<figure id="sample"><figcaption class="row cap"><span>Snowflake &nbsp; / &nbsp; Customer risk</span><span>DuckDB</span></figcaption>
+<div class="columns cap"><span>Original ID</span><span>Submitted ID</span></div>
+<div id="rows">@@IDS@@</div>
+<div class="row reward"><span>Distinct IDs</span><strong id="delta">1 / 1,035</strong></div>
+<div class="row reward"><span>Score before fix</span><strong>1 / 1</strong></div>
+<div class="row reward"><span>Score after fix</span><strong id="after">0 / 1</strong></div>
+<div class="row switch"><div class="note">Illustrative IDs. Scores come from the full 1,035-row table on current source.</div><button id="toggle" type="button">Restore IDs</button></div>
+</figure></section>
+<section class="proof">@@PROOF@@</section>
+<section class="study" id="records"><h2>Inspect the results</h2>
+<p class="note">Open any grader to see what changed. <a href="results.csv">Download CSV</a> or <a href="results.json">get all recorded scores as JSON</a>.</p>
+<div class="filters">
+<input id="q" type="search" placeholder="Search tasks and findings" aria-label="Search tasks and findings">
+<select id="family" aria-label="Benchmark"><option value="">Both benchmarks</option><option>Data Engineering Bench</option><option>Reasoning Gym</option></select>
+<select id="status" aria-label="Outcome"><option value="">All outcomes</option>@@FILTERS@@</select></div>
+<div class="row bar"><span class="num" id="count" aria-live="polite">100 of 100 graders</span><button type="button" id="clear">Clear filters</button></div>
+<div id="list">@@RECORDS@@</div></section>
+<section class="detail" id="fixes"><div class="intro"><h2>What we fixed</h2><p class="note">Proposed changes as of 21 December 2026. Follow each pull request for its current status.</p></div><div>@@PATCHES@@</div></section>
+<section class="detail" id="method"><div class="intro"><h2>How we tested</h2><a href="@@CODE@@">Reproduce the study ↗</a></div>
+<div>@@METHOD@@</div></section></main>
+<footer><a href="../graders-100/">← Previous 100 graders</a><a href="@@CODE@@">Source and validation ↗</a><a href="../llms.txt">For agents</a></footer>
+<script>
+const el=id=>document.getElementById(id), items=[...document.querySelectorAll('.result')], q=el('q'),statusBox=el('status'),family=el('family');
+function filter(){
+ const term=q.value.trim().toLowerCase();let n=0;
+ for(const item of items){
+  const d=item.dataset;item.hidden=!!((family.value&&family.value!==d.family)||(statusBox.value&&statusBox.value!==d.status)||!d.search.includes(term));
+  if(!item.hidden)n++;
+ }
+ el('count').textContent=n+' of '+items.length+' graders';
+}
+q.addEventListener('input',filter);statusBox.addEventListener('change',filter);family.addEventListener('change',filter);
+function reset(status=''){q.value='';family.value='';statusBox.value=status;filter()}
+el('find').onclick=()=>reset('gap');el('clear').onclick=()=>reset();
+el('toggle').onclick=()=>{const original=el('sample').classList.toggle('before');
+ for(const row of document.querySelectorAll('.paperline'))row.lastElementChild.textContent=original?row.firstElementChild.textContent:'C-0001';
+ el('delta').textContent=original?'1,035 / 1,035':'1 / 1,035';el('after').textContent=original?'1 / 1':'0 / 1';
+ el('toggle').textContent=original?'Repeat one ID':'Restore IDs'};
+function reveal(){const item=el(location.hash.slice(1));if(item&&item.classList.contains('result')){reset();item.open=true;item.scrollIntoView()}}
+filter();reveal();window.addEventListener('hashchange',reveal);
+</script></body></html>
