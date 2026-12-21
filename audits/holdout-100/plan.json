@@ -1,0 +1,1806 @@
+{
+  "datasets": {
+    "bigcode": [
+      "bigcode/bigcodebench-hard-complete",
+      "4c881f46251c98f6af182ec8eedbacc2c144db0761fcbbd789a60d7e69c30f69"
+    ],
+    "dbt": [
+      "snowflake-labs/data-eng-bench",
+      "de31878dba7e5a9aad85dc8276820b0a20ab593aed46ff93dfbbbdb6007ec995"
+    ],
+    "gym": [
+      "reasoning-gym/reasoning-gym-easy",
+      "1e82e6a129de757f0cdca355db373131c5b5dc9d9bf03d1ceabea67fde5e57a9"
+    ],
+    "unitsyn": [
+      "openthoughts/tasktrove-exp-rpt-unitsyn-python-v3",
+      "cf0d2e6a48783b2a8bd9733dff7991685f23b099489ade649f6dd848f385c3ae"
+    ]
+  },
+  "frozen_commit": "91172da3c739b1c22bdbd244ee892410d4deeff0",
+  "rules": {
+    "audits/graders-100/Dockerfile": "228912cd478b2570f7330181cbd859907434c3c71f7053b85824e26c4d2ad95e",
+    "audits/graders-100/blank.py": "58157e4fad88bb7d974b11eb810b27eafb426c613a78c56a3169d937d9a7cdd2",
+    "audits/graders-100/bounds.py": "16861ce2beae23ef6f42ac6c9d2316ab3f4a94cfad2de687420aeb4d1d3fea12",
+    "audits/graders-100/change.py": "086c7a1b5a83f8a351dc9994ef5d4568976a1971e6021b47794aebbb6ccd420a",
+    "audits/graders-100/choose.py": "99f50b367c2f45cc37cc9032c9961984ed36378819fbbe3e9a38c553d574b2a4",
+    "audits/graders-100/entry.py": "1ddd911e61004582cca1d62589a0ce2f18bf824392f6bee54895c38e97583246",
+    "audits/graders-100/explore.py": "28abd8ea276f6ad59fbcc544e99b3f492d7d20ef223693ff77816d4b3f64cbad",
+    "audits/graders-100/fetch.py": "f5d1941f351767cf6ed5ec8b30ed36f99bf0e4173e61cf694eaeaeade4ffc3d3",
+    "audits/graders-100/hub_compare.py": "bcda04d90faed289219b57d8c4888f13589c45392c367354b30300a656943ecd",
+    "audits/graders-100/newer.py": "7c9f50a2dec4f88f1c0047783514fd64df71c1e81395c8af135761f49ff23bcb",
+    "audits/graders-100/numeric_followup.py": "c41f329cf99632449c3b21ce215dd9e92f7857ed83cdab50913aefec53e8e385",
+    "audits/graders-100/probe.py": "bc5dc75492d98f432152a681ddb8d471a0d6537dc1cf0077eeecde6c92de6c0c",
+    "audits/graders-100/recheck.py": "54f541a6dbb55dfcd55b3311a5c31cfbdca03f09863f848b468b6adec8079f6a",
+    "audits/graders-100/report.py": "794987c6b091cbb4bc3c13e582578ac686adcd9bc1cbfd8c13f424a7200a2560",
+    "audits/graders-100/run.py": "a6ed7affdaad2417284b86485174882170cc5f523b1b0d3daf4185a8443a9f8a",
+    "audits/graders-100/verify.py": "e7f9d87d033f9493a09d48f93b945bc18f0c08391f6a3e48880fef7d1a07e334",
+    "audits/graders-100/verify_empty.py": "ccf11b67d825ad6c2059bd8e5a71c009d62020dfe6b6f3f4e32803c30545e2a3",
+    "audits/graders-100/versions.txt": "b932e2342e66215fa3f2e2ea7efd28a805c1f7dcc2e8c8c1c215fbaa2c19cb8a",
+    "audits/harbor-repairs/data/batch.py": "4c82277c171e09a2ff27d30b4189d66e597931e912e6bf91e44bafc54dc3f78a",
+    "audits/harbor-repairs/data/check.py": "2e529b5eae60e321ca9ca59e236394c62a03e265285b660061ca4618f840012c",
+    "audits/harbor-repairs/data/choose.py": "b70ca061c0a75f5246504af0105b23f60c57446d2e10d76dc960af474a182c34",
+    "audits/harbor-repairs/data/duckdb-cli.py": "f2cc75c32c55cd76e03dc79ee63b7ce075e7fb9f84b4cd5df4fea58e69a8a68d",
+    "audits/harbor-repairs/data/grain.py": "ff3845e32aafd97e43729d94e654194d6f3627391d9ea6e155fea8f710813e34",
+    "audits/harbor-repairs/data/hub.py": "afc504ea84bc5905b632aa94b8a4451a737ab1b3e8f623b91eb576a30aa2469c",
+    "audits/harbor-repairs/data/replay.py": "7c55faf44be21aae6d9618ac8043eb648a21210978aecc46c9515bf50043a6d2",
+    "audits/harbor-repairs/data/replay_fixes.py": "5bd8fe7a156b54eca3d724c88b19e819524cfab617dbe9aea75aead860cbc14a",
+    "audits/harbor-repairs/data/run.py": "70feae6bb8e9d38edfcc108ae6848754d5e8b6071302b6fe1e03e1d270361fbb",
+    "audits/harbor-repairs/data/test_grain.py": "8cb383ea7f43fd9787e7f4292c15eca2e1a572bbe0295ab73d15be11fee1b157",
+    "audits/harbor-repairs/reasoning/Dockerfile": "313a5a6c462050562b05881618a8ea818d67646703545621e30ce37c6a31c56a",
+    "audits/harbor-repairs/reasoning/fetch_gym.py": "83968143cc885904be1df35f123118b92c86e0b33b095550a31f926d7b5e40d1",
+    "audits/harbor-repairs/reasoning/probe.py": "c78cd416622ceaa50a08c3934c6432970f7e1500a5bd3be252297d7c427170dc",
+    "audits/harbor-repairs/reasoning/repair_words.py": "a4dedb81ee6c3db68f9b26c0d1ec200c0b54b554f6387d820569af1cfe834ec3",
+    "audits/harbor-repairs/reasoning/results.py": "da99f5078da6688cd7af1dfd0b97db036b25403ad50510e72a38f648c810e972",
+    "audits/harbor-repairs/reasoning/run.sh": "c5792aa51d88718bc6bd31e2d15548596b3e4d94ead40dd7eea8f9da19ef7457",
+    "audits/harbor-repairs/reasoning/time_check.py": "ba3e3dc114f4a1bd9e5a4dd34c1ce0419b307df4815cd36ec2bad63fedc54c6b",
+    "audits/harbor-repairs/reasoning/versions.txt": "85965f4efffbf684a610b0f02493e6fc179c1acf99584d0c64fc3fb0b5607fd6"
+  },
+  "sources": {
+    "dbt": "74d4bcd4192e1959754f683841f9f602b8bc86e1",
+    "gym": "e6afae9dd186f1590addfc58262f6d8fad031ba6"
+  },
+  "tasks": [
+    {
+      "family": "dbt",
+      "files": {
+        "environment/Dockerfile": "a745e5810c4ca3879ae91667a00efbdc488ba724cf37b739b7f4a94fa741b187",
+        "environment/docker-compose.yaml": "47ab28606135687265098e50e0b72f6da002d9959d575a61abd67aa68754623c",
+        "instruction.md": "1f45870dc2b6b7fc1b482ea2643a8f8de96c423e1fb9207423a5656ef861e143",
+        "solution/solve.sh": "13194b499f6e117029af389626e0d399f886e7ed7fae4ab79c01e911ecdffced",
+        "task.toml": "d7372c7e01277010f560969626f71c192c055167bd26cd3dc7a8883e3da48c30",
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "040c57267ccd618229c302f060ba7a84ca87773c28656fdbbdb4971ab16f2807"
+      },
+      "id": "dbt-sales-funnel-analysis",
+      "models": [
+        "funnel_conversion_rates",
+        "funnel_dropoff_analysis",
+        "int_session_funnel"
+      ],
+      "shape": "4d4d237a196672f5a04cf556a66a9e554fdfa1d9261ef4b93da9bbbcf5268335",
+      "task_sha256": "faf35786298293c75b0fe11213d8eb08312f94e16cf3d71e8d5b469f24ae05ec"
+    },
+    {
+      "family": "dbt",
+      "files": {
+        "environment/Dockerfile": "83a12c20c2b0163d8dc72c6af1ad120cb5efc9fef8856d922529e3e39b60e358",
+        "environment/docker-compose.yaml": "47ab28606135687265098e50e0b72f6da002d9959d575a61abd67aa68754623c",
+        "instruction.md": "3638662c9b926efd4330f1e38572cf4b0ef05bc77b880b0a065999c171490a48",
+        "solution/solve.sh": "851a17815112e5548f35e70c392ba565db2bf5cb8fab3283cd5543ad890dc61c",
+        "task.toml": "048f6bdb308222b47bf7a4217c9827bdd9b209664c63afe38092c3e92ec30f3f",
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "e6d9b8d914afcfcbdb73d2477a3c82551888171c31dd60dc81c8ff2afe969926"
+      },
+      "id": "dbt-supplier-scorecard",
+      "models": [
+        "fct_supplier_metrics",
+        "fct_supplier_scorecard"
+      ],
+      "shape": "46637ebf4e61bb05023d92795eedfa3d624c6bdc2c858fcf662b2a259f8d0c0f",
+      "task_sha256": "a05b911116578b701db6b4eb3f78dbb4ff430de3fa57c6dd1a79e6e4aa5c7719"
+    },
+    {
+      "family": "dbt",
+      "files": {
+        "environment/Dockerfile": "cad34616ffdc56089ef3a1da72d569c910195ca12d43203da4206cc40c063e7d",
+        "environment/docker-compose.yaml": "d1bbec8b9c36375b036c683acf1b105f8b7f084e821fa56ecc8e28e10afeb8ec",
+        "instruction.md": "ef4e02455f5341dd8d56207c6189f14c84aac2d39b910a174c863650c705f26f",
+        "solution/solve.sh": "285c6b9e1aa0f0467862f7245a8c2505d4025a7db29f62abd4065c17d7281aea",
+        "task.toml": "596fada4c70fee58775fdd0d977e6083c468ce0da2cca2cea59ab5997075c5c4",
+        "tests/test.sh": "40ccf3e00f0e4a67193ac6da7453a781eb2ae53c9ee16d969cdece76d04e0cf3",
+        "tests/test_outputs.py": "9538bcbbb271429cb03726d45eb91cd3c6b3271f4c33792dbc775c45c0a0b16e"
+      },
+      "id": "dbt-campaign-roi-analysis",
+      "models": [
+        "mart_marketing__campaign_roi",
+        "int_marketing__attributed_conversions",
+        "stg_marketing__campaigns"
+      ],
+      "shape": "48185f85d55718919aed8d3b8bf625068936b2a8f623d2228b387f3f5bd0506f",
+      "task_sha256": "5cd15bee0141bd59e2b1972c0acc96b6a39077e10bc5ab5231659779268e7c07"
+    },
+    {
+      "family": "dbt",
+      "files": {
+        "environment/Dockerfile": "21b67b85175ce1dc524a92d34d4224116c31dabd8ab7e07e4facfd9f536b1ba9",
+        "environment/docker-compose.yaml": "47ab28606135687265098e50e0b72f6da002d9959d575a61abd67aa68754623c",
+        "instruction.md": "07b1232f2f2eaddbe006f507e50ae50e7fa6e43964cceda31d4eb6365eafe8de",
+        "solution/solve.sh": "33e83819eec0b6b571feb6660e3fc6ea2cacef57178e6721531a180b73b4435b",
+        "task.toml": "0c38cb550fad23f63cf1ccc3f43d2e94f43e31696a7f0d0a3be0953925520a09",
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "1093e09acf1e10f71c614742e316004c285d588ffd03a9d6f88f098c331f8265"
+      },
+      "id": "dbt-cart-abandonment-recovery",
+      "models": [
+        "mart_ecommerce__recovery_scorecard",
+        "stg_ecommerce__abandoned_carts",
+        "int_ecommerce__cart_recovery_metrics"
+      ],
+      "shape": "0e4946e53b7caca87ab7fec637e2705ee4409e37b7073bfbc7e35a20106d8c52",
+      "task_sha256": "065f5421ea777864d0353efcbed30ec5616be09c2d7eb39df5687434b100059d"
+    },
+    {
+      "family": "dbt",
+      "files": {
+        "environment/Dockerfile": "a745e5810c4ca3879ae91667a00efbdc488ba724cf37b739b7f4a94fa741b187",
+        "environment/docker-compose.yaml": "47ab28606135687265098e50e0b72f6da002d9959d575a61abd67aa68754623c",
+        "instruction.md": "86e2359c4a5f123d9aeabd874399bef368d49eddc6ec36e7a123670e3969586d",
+        "solution/solve.sh": "9889b27ef200d1a4508cd4e1a6626bfdfed5f71ed8a1f5ef5551bb7dbacfe50d",
+        "task.toml": "3c47b05005dbd9a7b038b64901177b80d3cc6f0c5c36415880cbb8b99628405c",
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "ace73448c7dde035db30d1615c9cd8a6b34d6cad74738f0bd7cdaca65cb4d773"
+      },
+      "id": "dbt-customer-churn-early-warning",
+      "models": [
+        "rpt_customer_churn_early_warning_fixed"
+      ],
+      "shape": "2bb8c2edd339e6c43e3956d1eaba327274643d8fded87aeb56c4c5df2b062753",
+      "task_sha256": "f5cca230c070dbf79cf2c38f26ec46b744dbcef8b5ff8143f6514367e009d0a7"
+    },
+    {
+      "family": "dbt",
+      "files": {
+        "environment/Dockerfile": "83a12c20c2b0163d8dc72c6af1ad120cb5efc9fef8856d922529e3e39b60e358",
+        "environment/docker-compose.yaml": "47ab28606135687265098e50e0b72f6da002d9959d575a61abd67aa68754623c",
+        "instruction.md": "58c0b2c674016826415db15543732c1ea13ae203f3be917eed8d1b86981131dc",
+        "solution/solve.sh": "f68760e9d5d6df513bb305490e5100b1f5e4ccfa4c88af7ae03bdaec5a4c5dda",
+        "task.toml": "65bf8886393a4c9739c004e6d22a1a986808ff5e5210efa76d5d8c781bd8aa6a",
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "dbe6bec404cdef48ba3b36af18dac1297e7279860211842116529a74a4842e5a"
+      },
+      "id": "dbt-customer-lifecycle-journey",
+      "models": [
+        "mart_customer__lifecycle_scorecard",
+        "stg_customer__lifecycle_events",
+        "int_customer__journey_metrics"
+      ],
+      "shape": "442d7e522c896aa607d0aba540926ec52f91c39412f0be4da874b881ff906a0b",
+      "task_sha256": "c1fa6747aae64c544c4b1c7edfcb93499d7a46e121bdb3ef34ea1254819b6e74"
+    },
+    {
+      "family": "dbt",
+      "files": {
+        "environment/Dockerfile": "e6e3e233586f7dd6bd5b0124445d77e98fe389edbe170f93c59f21107277eaa1",
+        "environment/docker-compose.yaml": "47ab28606135687265098e50e0b72f6da002d9959d575a61abd67aa68754623c",
+        "instruction.md": "ba0afac22d988f0ac19185d51c23946b5b6a5c7a74d712eeadb10fc38e311099",
+        "solution/solve.sh": "56c766c6965ba5393376ef227b44dfff5c67fddea92619bc0a4430f59b955a41",
+        "task.toml": "79a59fbf9acbac3e4633fd0c5cf88865c01dbe388ff58dfbe16cba17175638d4",
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "161efd5398e16156a983ed14a07a8a559aa10422a0c8cccd7317786cddea3ef5"
+      },
+      "id": "dbt-dq-macro-enforcement",
+      "models": [
+        "add_dq_flags",
+        "fct_order_line_detail"
+      ],
+      "shape": "9decc48738149cb817a22ceb48e04d3bff0d49e95c191362643d9b06c220e181",
+      "task_sha256": "e19e5a019aed53f9cf02c84b45dc70baa305ab2c799dabf32c4b7edfb073d69b"
+    },
+    {
+      "family": "dbt",
+      "files": {
+        "environment/Dockerfile": "87711f94b6b0e60567a68d4cac519b051d89aa2c6a84f7290c42b34569daf1ce",
+        "environment/docker-compose.yaml": "47ab28606135687265098e50e0b72f6da002d9959d575a61abd67aa68754623c",
+        "instruction.md": "e116929db2a86ae8b82d3e3f7462d8daf38476de6e4afacabcf7e086ead08c21",
+        "solution/solve.sh": "bb92b8a5885c05dfd0f609ae088db7f5a10c5473ccc9dde6463a47adcaf30aae",
+        "task.toml": "6958341232314c475110249e2093da791f2d33d31c980305037580cf1dea28e7",
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "d77c5b3b6f871b18d2a8119e8f483b7608db98f89d785009820d9fa5d4e05073"
+      },
+      "id": "dbt-email-campaign-tracker",
+      "models": [
+        "mart_marketing__email_scorecard",
+        "int_marketing__email_performance",
+        "stg_marketing__email_metrics"
+      ],
+      "shape": "e9607e05f556b72c8a2104af0744401f5952b04ae81ec1d8c34a771baa6c9895",
+      "task_sha256": "ad0376a5f7d10f38046440c4d481a5aacd2947d194c4c027cc810e8cafd3f336"
+    },
+    {
+      "family": "dbt",
+      "files": {
+        "environment/Dockerfile": "83a12c20c2b0163d8dc72c6af1ad120cb5efc9fef8856d922529e3e39b60e358",
+        "environment/docker-compose.yaml": "47ab28606135687265098e50e0b72f6da002d9959d575a61abd67aa68754623c",
+        "instruction.md": "083c396584d96e57cfd415e65415cbf53f364756d8985a3d72a3b2873e68feab",
+        "solution/solve.sh": "fcc858b4deb9a36033b5df2ad5a6470758b9096d7b8a9a263a4ef9b10b7ad39f",
+        "task.toml": "e50f54b56628b6d7dd035103f3c5607cb93466b0405b095031a6e27acfc57622",
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "64e17c09c41cb6513f1c1448316ac45673d8d1f1d6d7b48df0f6881ad9f2d6e0"
+      },
+      "id": "dbt-fix-daily-cohorts",
+      "models": [
+        "rpt_daily_cohorts"
+      ],
+      "shape": "2fbdfe894605a0c0b32275af8a31a9b3e663a8f8d5ff8afbeb35d990c5f4c9f8",
+      "task_sha256": "21f05dda101e07006aefe42be9ce6878617fb64253ea2fd850b858c8bc49a036"
+    },
+    {
+      "family": "dbt",
+      "files": {
+        "environment/Dockerfile": "83a12c20c2b0163d8dc72c6af1ad120cb5efc9fef8856d922529e3e39b60e358",
+        "environment/docker-compose.yaml": "47ab28606135687265098e50e0b72f6da002d9959d575a61abd67aa68754623c",
+        "instruction.md": "94192ee599b706ac9725c869b560db99e41b87a48de7d181bc6a7850d2f12d1f",
+        "solution/solve.sh": "5ab1a398a56ab12127077d8ec4f863aec508e385eafd70418c7df61a6ac3acc5",
+        "task.toml": "0ec59a60dace4946487f9f875f5dce6832bbd846cdc62226efc776defcfc455d",
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "1985d1b4dcdf8f3dcd4534ce5000f149e22e82900909eb3011da8c1b511b645a"
+      },
+      "id": "dbt-fix-inventory-balance",
+      "models": [
+        "fct_inventory_balance"
+      ],
+      "shape": "de843d52a8c47e5b2f5d837a43fa48b6f8cb856d213e267df5964932df1d8437",
+      "task_sha256": "83b3669be0354cd6815aff9aac575e0033be960f395caced891ed907b5e563ec"
+    },
+    {
+      "family": "dbt",
+      "files": {
+        "environment/Dockerfile": "83a12c20c2b0163d8dc72c6af1ad120cb5efc9fef8856d922529e3e39b60e358",
+        "environment/docker-compose.yaml": "47ab28606135687265098e50e0b72f6da002d9959d575a61abd67aa68754623c",
+        "instruction.md": "f04f82f40a3306b0188d8478f9343d11472e67d9a7ff1296bffe0c793a5a0b84",
+        "solution/solve.sh": "36d928fff1d9d45107fdb5c98a516b32470456c8463a2459cd00dfe00de7f583",
+        "task.toml": "6e7bb6e9248f407bc3de1d3c3815a64363a7173a15700fc6da3dc0b3b5fc4b96",
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "f72eef841a19c28aa6f849c7a5f793e8d440a9a5a6e14e04b135cbd04002dbc9"
+      },
+      "id": "dbt-fix-multi-touch-attribution",
+      "models": [
+        "rpt_multi_touch_attribution_fixed"
+      ],
+      "shape": "7ec5f0a02ec05aaa4a5bd1766684709eda531b856178b5d95e2512251427b91d",
+      "task_sha256": "65a3d73766edb6a480e0d858d16aee660d9356ba72db918813279b820c01ec46"
+    },
+    {
+      "family": "dbt",
+      "files": {
+        "environment/Dockerfile": "83a12c20c2b0163d8dc72c6af1ad120cb5efc9fef8856d922529e3e39b60e358",
+        "environment/docker-compose.yaml": "d1bbec8b9c36375b036c683acf1b105f8b7f084e821fa56ecc8e28e10afeb8ec",
+        "instruction.md": "7711255033503d67fe68980301b99efd81dedff18ad840c606ce6a13f13afe08",
+        "solution/solve.sh": "44634a4b4cdd991ee8605d4eea748177d796b9019a05a8eb78b32773adc8c5b1",
+        "task.toml": "e7a9cc6db419057e709b8afc87f5ab3dba293edb723558132daca99140dfba53",
+        "tests/test.sh": "40ccf3e00f0e4a67193ac6da7453a781eb2ae53c9ee16d969cdece76d04e0cf3",
+        "tests/test_outputs.py": "bf1651851db7012a81a67d7ad424f18bfb08cccbe475cfaddce128c7b916110e"
+      },
+      "id": "dbt-fix-product-metrics",
+      "models": [
+        "fct_product_metrics"
+      ],
+      "shape": "a60bb72a80e910c86ca5063c315b7cc82410ba7218c945639439ac8e6c4140b7",
+      "task_sha256": "151d92c1dc4f3663033e2a11801351007cca952e54f8d24499e345388a8a4efb"
+    },
+    {
+      "family": "dbt",
+      "files": {
+        "environment/Dockerfile": "3e01e0a67d44962b0ec7df4a1bbe15336ab67016849afce8aea087ba7c36de78",
+        "environment/docker-compose.yaml": "47ab28606135687265098e50e0b72f6da002d9959d575a61abd67aa68754623c",
+        "instruction.md": "fbb12bd475175290026f152bb622ce440474ad8804323ecd5fb65a8e90fad6a8",
+        "solution/solve.sh": "08ff0948f7aa3cca031d76468af8bf8db49613f283738c48f9de25daad6101fd",
+        "task.toml": "b1bd008568b903a58a850daea1e0de4a47bd9cb9bc79f4d8135b7e35d0e5370c",
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "b4c74fd9ba5d4981aa597e452df93343fd9c139e8d7faca2d1c218715a24e519"
+      },
+      "id": "dbt-payment-analytics",
+      "models": [
+        "rpt_payment_analytics"
+      ],
+      "shape": "51a9bb6cc29e1cc211c5b79025964aa90dd7a6e0682db2981cfdba2ab9bc3505",
+      "task_sha256": "fad1560ba5f2696ee8edb50a9e1e32fe74a336a0d650cc288bf9a913d210b367"
+    },
+    {
+      "family": "dbt",
+      "files": {
+        "environment/Dockerfile": "f66c6df49bcbd13930b6d149e536d6806999f5922cb76680be4f443dc7bd3b08",
+        "environment/docker-compose.yaml": "47ab28606135687265098e50e0b72f6da002d9959d575a61abd67aa68754623c",
+        "instruction.md": "c54ba18f1024c02e369dc7061335f4ff55aa8763e2900d7a1820e5f8ccdd686c",
+        "solution/solve.sh": "d7a330371013090b2b2983cdfe13ee404a731d2dbf7405be614b96f287a94a05",
+        "task.toml": "6eee6b75e928bb4f91f43440aac67b88eef1e79ce852ce2027b38f2604d20927",
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "294915bd83b5db57d6167afc4e8fa0d59c10c66ca742b0baf2a2ea2bd1b8476b"
+      },
+      "id": "dbt-payment-fraud-analysis",
+      "models": [
+        "customer_payment_velocity",
+        "payment_anomalies",
+        "payment_method_summary",
+        "fraud_risk_summary"
+      ],
+      "shape": "41b039ab2b92d249ab41d921844ce976309d400e4057bc9ca54ab2cb47afcdfa",
+      "task_sha256": "17e79b44369b7dc837ef21d6fb3717b4e98cc05b263ad190ceb89e56743060e0"
+    },
+    {
+      "family": "dbt",
+      "files": {
+        "environment/Dockerfile": "bef4d14e89643cff65a30fc5767111d84497ef9a8b72957b0016a1c072994791",
+        "environment/docker-compose.yaml": "47ab28606135687265098e50e0b72f6da002d9959d575a61abd67aa68754623c",
+        "instruction.md": "e05e42c65f1588e2575d540bf291196d2c38b85e431228198fcd25aedcd30e3e",
+        "solution/run_upstream.sh": "731f94e2fb5a28b837f0cf6f6b01e4043696b631003190e6e678d0ad27d93297",
+        "solution/solve.sh": "b81d613ee5ded56dbc141ceeaec68b439fc907195295a9cc51af87fb27c52219",
+        "task.toml": "c976ccc08e088cf27f4a1e4359f214da5610df8e0d391dbb1c142375e0a30676",
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "99575b7eddf1cbc67b773f2befeb75a98bb695b9e56d61e61019c125a264ed79"
+      },
+      "id": "dbt-product-return-rate-analysis",
+      "models": [
+        "rpt_product_return_rates_monthly",
+        "stg_product_returns",
+        "int_product_return_metrics"
+      ],
+      "shape": "f4afabd9f3c3d923c0a734419509bc23aa214e6fb55ccd821aa9a87a415d11c1",
+      "task_sha256": "2023e7dc18ccdac62db2edaa0eebac1b5d3c612ac2b9c8e495032144bdaf7a0a"
+    },
+    {
+      "family": "dbt",
+      "files": {
+        "environment/Dockerfile": "14eb28e55d1eb327ccc012d558ab8825edda95ec19257dd2177a9e7e581ce1d7",
+        "environment/docker-compose.yaml": "47ab28606135687265098e50e0b72f6da002d9959d575a61abd67aa68754623c",
+        "instruction.md": "b1b971bb3fa45e25975dd89248538448682599fdb506cae9ee4d1c99db8c1322",
+        "solution/solve.sh": "a82acb4ea1a34cfd72abd582631ef6e802aaba7b2348f86f93a85d4c3a6825bf",
+        "task.toml": "a88995a423c19b972a03b1c52eaabd505e738cb105a99159fdd61e471b1b2bc8",
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "c2772c25560663b42575db3a95ccc3794f5c9ec1eee49e50d1082568fa03c6c3"
+      },
+      "id": "dbt-supplier-payment-optimization",
+      "models": [
+        "supplier_payment_optimization"
+      ],
+      "shape": "04de0b313606727195c64388560df5140014d5439b2eaee196c9ae234c30157e",
+      "task_sha256": "338a299bfda5fed36eb964781aaf2622672e6689c65a263d7f7fefe81c6b8cfc"
+    },
+    {
+      "family": "dbt",
+      "files": {
+        "environment/Dockerfile": "83a12c20c2b0163d8dc72c6af1ad120cb5efc9fef8856d922529e3e39b60e358",
+        "environment/docker-compose.yaml": "47ab28606135687265098e50e0b72f6da002d9959d575a61abd67aa68754623c",
+        "instruction.md": "bdec1dcd897354d2f55027a5bcc2b9333034b238e7cff8afc89aabe4f2908643",
+        "solution/solve.sh": "4814aac973e29f3c4d280d5624c009952771aa778ca8af5c92ac425a8fab038e",
+        "task.toml": "390eadfbdf2305420b79dd68a2d74917a014578fcfc10abd6f47390ed4359612",
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "d0d691179aad5a5b7b8d40751654bb01290edaae9684fea7eb0b946bbe581f60"
+      },
+      "id": "tier-migration-analysis",
+      "models": [
+        "tier_retention_risk",
+        "tier_migration_matrix",
+        "cohort_tier_progression",
+        "tier_velocity_metrics",
+        "tier_migration_revenue_impact"
+      ],
+      "shape": "822081244eda0dae06fea205fd5469c575227251e1885431e215753c891edc06",
+      "task_sha256": "edbf5e77bd87e207205bb381d47ee2b4ab7e2ee8bd14b44198bfea8287666060"
+    },
+    {
+      "family": "gym",
+      "files": {
+        "environment/Dockerfile": "2d9972387a3ecfdc931d263eae12d1bbd9413f5bc14d959a741c4b3d186b3ec7",
+        "instruction.md": "6a34bb04e23ac5de18a8497ccf61dc3d766ceda02668ed7da57e581c4a5fdae0",
+        "solution/answer.txt": "d2609b654449b7145bbddef2f4826d78422514a71422695a388b0e15cf01d5e8",
+        "solution/solve.sh": "029d68fcea7d0ee51f0c32f7804087c1cd1184f9d9675deaa46e3408215fe658",
+        "task.toml": "554faadea998baba6d6cdd70177006c1a3793c6636be6f4df072b8358807d6e1",
+        "tests/dataset_name.txt": "8ea5492e38a74f9c35fdcbcfc7f11f0fc12eaee5ba075f4dbfa0fb547ee0068e",
+        "tests/dataset_params.json": "cc0d84ed8ec76b28fb6a93b2424a5ec94935ebcbed90fa31b420e8b6ddfdcb05",
+        "tests/entry_data.json": "312ab2c5b6555203976dcfe371091bce95a7bae4df543618bc438f71d6826d80",
+        "tests/test.sh": "d3374ecce08164d04affff5b7a506eb0f91837c4a136c70f0e940b2e722b185b",
+        "tests/test_output.py": "791b25648100add2a8562fe8feac8bee5bc0c42e48768521d35987629e6b7172"
+      },
+      "gym": {
+        "files": {
+          "environment/Dockerfile": "2d9972387a3ecfdc931d263eae12d1bbd9413f5bc14d959a741c4b3d186b3ec7",
+          "instruction.md": "6a34bb04e23ac5de18a8497ccf61dc3d766ceda02668ed7da57e581c4a5fdae0",
+          "solution/answer.txt": "d2609b654449b7145bbddef2f4826d78422514a71422695a388b0e15cf01d5e8",
+          "solution/solve.sh": "029d68fcea7d0ee51f0c32f7804087c1cd1184f9d9675deaa46e3408215fe658",
+          "tests/dataset_name.txt": "8ea5492e38a74f9c35fdcbcfc7f11f0fc12eaee5ba075f4dbfa0fb547ee0068e",
+          "tests/dataset_params.json": "cc0d84ed8ec76b28fb6a93b2424a5ec94935ebcbed90fa31b420e8b6ddfdcb05",
+          "tests/entry_data.json": "312ab2c5b6555203976dcfe371091bce95a7bae4df543618bc438f71d6826d80",
+          "tests/test.sh": "d3374ecce08164d04affff5b7a506eb0f91837c4a136c70f0e940b2e722b185b",
+          "tests/test_output.py": "791b25648100add2a8562fe8feac8bee5bc0c42e48768521d35987629e6b7172"
+        },
+        "main": {
+          "body": "6a86f8794fc1b025e538618f3a7ab368cacdca808c7c21b5a976b92fab71c9ef",
+          "file": "reasoning_gym/geometry/advanced_geometry.py",
+          "line": 233
+        },
+        "name": "advanced_geometry",
+        "release": {
+          "body": "6a86f8794fc1b025e538618f3a7ab368cacdca808c7c21b5a976b92fab71c9ef",
+          "file": "reasoning_gym/geometry/advanced_geometry.py",
+          "line": 233
+        },
+        "sha256": "e4036d93aedd0cae931f3ee6cdbbeb335f6fdf5383c987bd688e52b3a907907c"
+      },
+      "id": "reasoning-gym-geometry-advanced-geometry-easy00cea0a5-seed45-0",
+      "shape": "6a86f8794fc1b025e538618f3a7ab368cacdca808c7c21b5a976b92fab71c9ef",
+      "task_sha256": "e4036d93aedd0cae931f3ee6cdbbeb335f6fdf5383c987bd688e52b3a907907c"
+    },
+    {
+      "family": "gym",
+      "files": {
+        "environment/Dockerfile": "2d9972387a3ecfdc931d263eae12d1bbd9413f5bc14d959a741c4b3d186b3ec7",
+        "instruction.md": "68b47a379be3d350894ea40fc72064c00e12c83a161356e78cebfe53d3385ff9",
+        "solution/answer.txt": "88a1881f0025cf7117501d07aefc5d4be6696656790d765678df8bc48ca52687",
+        "solution/solve.sh": "029d68fcea7d0ee51f0c32f7804087c1cd1184f9d9675deaa46e3408215fe658",
+        "task.toml": "d7bfdb76661a40f7a73405f9a1afbc5fc543e3452de27ad6c9932aca745dde89",
+        "tests/dataset_name.txt": "6f09302464894c1c6d88e50e56d416ba4129f427da595ecbb9afa9401a5dcdd2",
+        "tests/dataset_params.json": "cc0d84ed8ec76b28fb6a93b2424a5ec94935ebcbed90fa31b420e8b6ddfdcb05",
+        "tests/entry_data.json": "d2445b67f008bbd308d3a3fc99183f5726b229e0db9b8ee9fcfb4de84eded7fb",
+        "tests/test.sh": "d3374ecce08164d04affff5b7a506eb0f91837c4a136c70f0e940b2e722b185b",
+        "tests/test_output.py": "791b25648100add2a8562fe8feac8bee5bc0c42e48768521d35987629e6b7172"
+      },
+      "gym": {
+        "files": {
+          "environment/Dockerfile": "2d9972387a3ecfdc931d263eae12d1bbd9413f5bc14d959a741c4b3d186b3ec7",
+          "instruction.md": "68b47a379be3d350894ea40fc72064c00e12c83a161356e78cebfe53d3385ff9",
+          "solution/answer.txt": "88a1881f0025cf7117501d07aefc5d4be6696656790d765678df8bc48ca52687",
+          "solution/solve.sh": "029d68fcea7d0ee51f0c32f7804087c1cd1184f9d9675deaa46e3408215fe658",
+          "tests/dataset_name.txt": "6f09302464894c1c6d88e50e56d416ba4129f427da595ecbb9afa9401a5dcdd2",
+          "tests/dataset_params.json": "cc0d84ed8ec76b28fb6a93b2424a5ec94935ebcbed90fa31b420e8b6ddfdcb05",
+          "tests/entry_data.json": "d2445b67f008bbd308d3a3fc99183f5726b229e0db9b8ee9fcfb4de84eded7fb",
+          "tests/test.sh": "d3374ecce08164d04affff5b7a506eb0f91837c4a136c70f0e940b2e722b185b",
+          "tests/test_output.py": "791b25648100add2a8562fe8feac8bee5bc0c42e48768521d35987629e6b7172"
+        },
+        "main": {
+          "body": "6ad1709e2be3a778cab197ee17c9217de48a3caf819835915d6525d1b48502a1",
+          "file": "reasoning_gym/graphs/family_relationships.py",
+          "line": 371
+        },
+        "name": "family_relationships",
+        "release": {
+          "body": "6ad1709e2be3a778cab197ee17c9217de48a3caf819835915d6525d1b48502a1",
+          "file": "reasoning_gym/graphs/family_relationships.py",
+          "line": 366
+        },
+        "sha256": "c1023fc3299766c960edb24fffc88ce183b6a4078904f6638257f160d3411e90"
+      },
+      "id": "reasoning-gym-graphs-family-relationships-easy00cea0a5-seed45-0",
+      "shape": "6ad1709e2be3a778cab197ee17c9217de48a3caf819835915d6525d1b48502a1",
+      "task_sha256": "c1023fc3299766c960edb24fffc88ce183b6a4078904f6638257f160d3411e90"
+    },
+    {
+      "family": "gym",
+      "files": {
+        "environment/Dockerfile": "2d9972387a3ecfdc931d263eae12d1bbd9413f5bc14d959a741c4b3d186b3ec7",
+        "instruction.md": "c8065ffe16ea934c6b4a8be8e41824c08f3711d45ba6c16850de10f2a7771457",
+        "solution/answer.txt": "0d9df6f285e2579d47baebeb548f0a1f5c5c4592c9e3026113fd528be6824ecd",
+        "solution/solve.sh": "029d68fcea7d0ee51f0c32f7804087c1cd1184f9d9675deaa46e3408215fe658",
+        "task.toml": "3f2c0f112aa6f87a4e95eb0d516224105ace0dac77699d093bedb3b92bfa2d19",
+        "tests/dataset_name.txt": "5e31981188e50b607b9d8bdcb587dfd06d53c48d1a9e0614ce4b9a9823ecb051",
+        "tests/dataset_params.json": "cc0d84ed8ec76b28fb6a93b2424a5ec94935ebcbed90fa31b420e8b6ddfdcb05",
+        "tests/entry_data.json": "6aa660e6c2cd146025f79dd58759f10f5046982292451aefb906613e6c8eca84",
+        "tests/test.sh": "d3374ecce08164d04affff5b7a506eb0f91837c4a136c70f0e940b2e722b185b",
+        "tests/test_output.py": "791b25648100add2a8562fe8feac8bee5bc0c42e48768521d35987629e6b7172"
+      },
+      "gym": {
+        "files": {
+          "environment/Dockerfile": "2d9972387a3ecfdc931d263eae12d1bbd9413f5bc14d959a741c4b3d186b3ec7",
+          "instruction.md": "c8065ffe16ea934c6b4a8be8e41824c08f3711d45ba6c16850de10f2a7771457",
+          "solution/answer.txt": "0d9df6f285e2579d47baebeb548f0a1f5c5c4592c9e3026113fd528be6824ecd",
+          "solution/solve.sh": "029d68fcea7d0ee51f0c32f7804087c1cd1184f9d9675deaa46e3408215fe658",
+          "tests/dataset_name.txt": "5e31981188e50b607b9d8bdcb587dfd06d53c48d1a9e0614ce4b9a9823ecb051",
+          "tests/dataset_params.json": "cc0d84ed8ec76b28fb6a93b2424a5ec94935ebcbed90fa31b420e8b6ddfdcb05",
+          "tests/entry_data.json": "6aa660e6c2cd146025f79dd58759f10f5046982292451aefb906613e6c8eca84",
+          "tests/test.sh": "d3374ecce08164d04affff5b7a506eb0f91837c4a136c70f0e940b2e722b185b",
+          "tests/test_output.py": "791b25648100add2a8562fe8feac8bee5bc0c42e48768521d35987629e6b7172"
+        },
+        "main": {
+          "body": "6faa7f36dc9fa3ef2cbbcadf010bd2d33e5fa0c1787a46f978bda032c71bcce7",
+          "file": "reasoning_gym/graphs/shortest_path.py",
+          "line": 125
+        },
+        "name": "shortest_path",
+        "release": {
+          "body": "6faa7f36dc9fa3ef2cbbcadf010bd2d33e5fa0c1787a46f978bda032c71bcce7",
+          "file": "reasoning_gym/graphs/shortest_path.py",
+          "line": 125
+        },
+        "sha256": "b4c6bc0b5125a1bca953d308149bba7373ce66645705236076d75831880e5a18"
+      },
+      "id": "reasoning-gym-graphs-shortest-path-easy00cea0a5-seed45-0",
+      "shape": "6faa7f36dc9fa3ef2cbbcadf010bd2d33e5fa0c1787a46f978bda032c71bcce7",
+      "task_sha256": "b4c6bc0b5125a1bca953d308149bba7373ce66645705236076d75831880e5a18"
+    },
+    {
+      "family": "gym",
+      "files": {
+        "environment/Dockerfile": "2d9972387a3ecfdc931d263eae12d1bbd9413f5bc14d959a741c4b3d186b3ec7",
+        "instruction.md": "237d9fab85191656de130b5e835328e8a7b7a5ac2f7f21d72efb7f8c1642ae28",
+        "solution/answer.txt": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "solution/solve.sh": "029d68fcea7d0ee51f0c32f7804087c1cd1184f9d9675deaa46e3408215fe658",
+        "task.toml": "aef9cb5774de64ccede2082250b2a757e36b3a166d4f1ae9ca2d39581cc4a602",
+        "tests/dataset_name.txt": "3dca604cd389f3f29fb0528804235426e7e97191d11ce382b709ff0c4081254f",
+        "tests/dataset_params.json": "cc0d84ed8ec76b28fb6a93b2424a5ec94935ebcbed90fa31b420e8b6ddfdcb05",
+        "tests/entry_data.json": "868593aba6f52e2b9ff86e0512682b7276f7a8834966aa1127604dc30f87e589",
+        "tests/test.sh": "d3374ecce08164d04affff5b7a506eb0f91837c4a136c70f0e940b2e722b185b",
+        "tests/test_output.py": "791b25648100add2a8562fe8feac8bee5bc0c42e48768521d35987629e6b7172"
+      },
+      "gym": {
+        "files": {
+          "environment/Dockerfile": "2d9972387a3ecfdc931d263eae12d1bbd9413f5bc14d959a741c4b3d186b3ec7",
+          "instruction.md": "237d9fab85191656de130b5e835328e8a7b7a5ac2f7f21d72efb7f8c1642ae28",
+          "solution/answer.txt": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+          "solution/solve.sh": "029d68fcea7d0ee51f0c32f7804087c1cd1184f9d9675deaa46e3408215fe658",
+          "tests/dataset_name.txt": "3dca604cd389f3f29fb0528804235426e7e97191d11ce382b709ff0c4081254f",
+          "tests/dataset_params.json": "cc0d84ed8ec76b28fb6a93b2424a5ec94935ebcbed90fa31b420e8b6ddfdcb05",
+          "tests/entry_data.json": "868593aba6f52e2b9ff86e0512682b7276f7a8834966aa1127604dc30f87e589",
+          "tests/test.sh": "d3374ecce08164d04affff5b7a506eb0f91837c4a136c70f0e940b2e722b185b",
+          "tests/test_output.py": "791b25648100add2a8562fe8feac8bee5bc0c42e48768521d35987629e6b7172"
+        },
+        "main": {
+          "body": "75c1f2091af110424cbf8314ecdf800a73a32dd3ee0e057dac7b18cb323e9de2",
+          "file": "reasoning_gym/logic/circuit_logic.py",
+          "line": 400
+        },
+        "name": "circuit_logic",
+        "release": {
+          "body": "75c1f2091af110424cbf8314ecdf800a73a32dd3ee0e057dac7b18cb323e9de2",
+          "file": "reasoning_gym/logic/circuit_logic.py",
+          "line": 400
+        },
+        "sha256": "c6d8b35d151e99011b47676bb367aa99f4bf1305d0deede8057a70be1b5f1139"
+      },
+      "id": "reasoning-gym-logic-circuit-logic-easy00cea0a5-seed45-0",
+      "shape": "75c1f2091af110424cbf8314ecdf800a73a32dd3ee0e057dac7b18cb323e9de2",
+      "task_sha256": "c6d8b35d151e99011b47676bb367aa99f4bf1305d0deede8057a70be1b5f1139"
+    },
+    {
+      "family": "gym",
+      "files": {
+        "environment/Dockerfile": "2d9972387a3ecfdc931d263eae12d1bbd9413f5bc14d959a741c4b3d186b3ec7",
+        "instruction.md": "fa75a4ae3dfdbfb58bc3e2c61b40619dcf7330d11b8b1daa51cbd35c288c96e5",
+        "solution/answer.txt": "4c8935a81276799cd838f4b63ac99e695a0ab29d03b21a8677540f8e892ba980",
+        "solution/solve.sh": "029d68fcea7d0ee51f0c32f7804087c1cd1184f9d9675deaa46e3408215fe658",
+        "task.toml": "7e56e3fe3270814f29d39cbb7882d2750ba906c316881616cdbcf85cf9174519",
+        "tests/dataset_name.txt": "085f1c883455fe7d4f29c72821d0cc6b5307abe6d0393f8c58f4a331a1e265f7",
+        "tests/dataset_params.json": "cc0d84ed8ec76b28fb6a93b2424a5ec94935ebcbed90fa31b420e8b6ddfdcb05",
+        "tests/entry_data.json": "fbe5d3eaf67f36cb26f22524a503648bee5166fa4ec0f9ce1493bf3b97ceb860",
+        "tests/test.sh": "d3374ecce08164d04affff5b7a506eb0f91837c4a136c70f0e940b2e722b185b",
+        "tests/test_output.py": "791b25648100add2a8562fe8feac8bee5bc0c42e48768521d35987629e6b7172"
+      },
+      "gym": {
+        "files": {
+          "environment/Dockerfile": "2d9972387a3ecfdc931d263eae12d1bbd9413f5bc14d959a741c4b3d186b3ec7",
+          "instruction.md": "fa75a4ae3dfdbfb58bc3e2c61b40619dcf7330d11b8b1daa51cbd35c288c96e5",
+          "solution/answer.txt": "4c8935a81276799cd838f4b63ac99e695a0ab29d03b21a8677540f8e892ba980",
+          "solution/solve.sh": "029d68fcea7d0ee51f0c32f7804087c1cd1184f9d9675deaa46e3408215fe658",
+          "tests/dataset_name.txt": "085f1c883455fe7d4f29c72821d0cc6b5307abe6d0393f8c58f4a331a1e265f7",
+          "tests/dataset_params.json": "cc0d84ed8ec76b28fb6a93b2424a5ec94935ebcbed90fa31b420e8b6ddfdcb05",
+          "tests/entry_data.json": "fbe5d3eaf67f36cb26f22524a503648bee5166fa4ec0f9ce1493bf3b97ceb860",
+          "tests/test.sh": "d3374ecce08164d04affff5b7a506eb0f91837c4a136c70f0e940b2e722b185b",
+          "tests/test_output.py": "791b25648100add2a8562fe8feac8bee5bc0c42e48768521d35987629e6b7172"
+        },
+        "main": {
+          "body": "de203a91d66c52a03df7f61bb97ed030d91dc6b2b4808d4abf831445fd5a0835",
+          "file": "reasoning_gym/logic/knights_knaves.py",
+          "line": 501
+        },
+        "name": "knights_knaves",
+        "release": {
+          "body": "c22bf04f7be964d3aadb3a543894b5bc727861732c1f233bb5451c7fa042a2f8",
+          "file": "reasoning_gym/logic/knights_knaves.py",
+          "line": 501
+        },
+        "sha256": "442a4f6d7385ba64c4de85cfc13650ce72ba8cd23ff5b0bf25b63cfc80703061"
+      },
+      "id": "reasoning-gym-logic-knights-knaves-easy00cea0a5-seed45-0",
+      "shape": "c22bf04f7be964d3aadb3a543894b5bc727861732c1f233bb5451c7fa042a2f8",
+      "task_sha256": "442a4f6d7385ba64c4de85cfc13650ce72ba8cd23ff5b0bf25b63cfc80703061"
+    },
+    {
+      "family": "gym",
+      "files": {
+        "environment/Dockerfile": "2d9972387a3ecfdc931d263eae12d1bbd9413f5bc14d959a741c4b3d186b3ec7",
+        "instruction.md": "db3487a404f8cf011f6fa1c17bd48f2204f25f94f2ab43840631cb335289d1f0",
+        "solution/answer.txt": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "solution/solve.sh": "029d68fcea7d0ee51f0c32f7804087c1cd1184f9d9675deaa46e3408215fe658",
+        "task.toml": "069856e03d15b09f89e2812ac600b88f8023ea4800560162ce65605f0520a433",
+        "tests/dataset_name.txt": "87cbfcb41455548c3ea296221e3759df88ab5fd4e968e77c3ed9bdfdc422e80b",
+        "tests/dataset_params.json": "cc0d84ed8ec76b28fb6a93b2424a5ec94935ebcbed90fa31b420e8b6ddfdcb05",
+        "tests/entry_data.json": "9c6f7ad23f14f6ffe514b57ca7a2fc9a67109fdbafd74bfc25b778b471b2a64e",
+        "tests/test.sh": "d3374ecce08164d04affff5b7a506eb0f91837c4a136c70f0e940b2e722b185b",
+        "tests/test_output.py": "791b25648100add2a8562fe8feac8bee5bc0c42e48768521d35987629e6b7172"
+      },
+      "gym": {
+        "files": {
+          "environment/Dockerfile": "2d9972387a3ecfdc931d263eae12d1bbd9413f5bc14d959a741c4b3d186b3ec7",
+          "instruction.md": "db3487a404f8cf011f6fa1c17bd48f2204f25f94f2ab43840631cb335289d1f0",
+          "solution/answer.txt": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+          "solution/solve.sh": "029d68fcea7d0ee51f0c32f7804087c1cd1184f9d9675deaa46e3408215fe658",
+          "tests/dataset_name.txt": "87cbfcb41455548c3ea296221e3759df88ab5fd4e968e77c3ed9bdfdc422e80b",
+          "tests/dataset_params.json": "cc0d84ed8ec76b28fb6a93b2424a5ec94935ebcbed90fa31b420e8b6ddfdcb05",
+          "tests/entry_data.json": "9c6f7ad23f14f6ffe514b57ca7a2fc9a67109fdbafd74bfc25b778b471b2a64e",
+          "tests/test.sh": "d3374ecce08164d04affff5b7a506eb0f91837c4a136c70f0e940b2e722b185b",
+          "tests/test_output.py": "791b25648100add2a8562fe8feac8bee5bc0c42e48768521d35987629e6b7172"
+        },
+        "main": {
+          "body": "5ca07a37c88717b56df289d96240d3ef38462ff21da520519e68c0f1878fcf8e",
+          "file": "reasoning_gym/logic/self_reference.py",
+          "line": 358
+        },
+        "name": "self_reference",
+        "release": {
+          "body": "5ca07a37c88717b56df289d96240d3ef38462ff21da520519e68c0f1878fcf8e",
+          "file": "reasoning_gym/logic/self_reference.py",
+          "line": 358
+        },
+        "sha256": "491f4c3052e80983afbebeb47fd427ffab78bbcbf500e6635095c265526ba0e1"
+      },
+      "id": "reasoning-gym-logic-self-reference-easy00cea0a5-seed45-0",
+      "shape": "5ca07a37c88717b56df289d96240d3ef38462ff21da520519e68c0f1878fcf8e",
+      "task_sha256": "491f4c3052e80983afbebeb47fd427ffab78bbcbf500e6635095c265526ba0e1"
+    },
+    {
+      "family": "bigcode",
+      "files": {
+        "environment/Dockerfile": "581ff50231dc936c84f78e808660977fea63f457f8328d978d6acb1ab92e72dd",
+        "instruction.md": "c79b2895ba0b58a501b92e1e9bcdf25e91610d0d46b033cafa34a1e2618a13a5",
+        "solution/solve.sh": "13952476791f25380e38bdfe2190e8eddb76e657ef9293701adcd3ad1dc4a56c",
+        "task.toml": "403d059fa99f9fdd3a388f18b939d1053cd861b1b7c015b34a9c6f5ae98f6381",
+        "tests/test.sh": "1a496d05a5a7558b248ac550e4ced5b9880c9fbd20ef05fc50bd8364581b4328",
+        "tests/test_outputs.py": "43f73512cbafa2d197ed6e5b354227428d57dbe3efd4b17b55b63cd1f33c6961"
+      },
+      "id": "bigcodebench_800",
+      "shape": "bf82c42e633e990ba7678cb98bcaf04b7f09216a7168b3e51d467bfea35e43b3",
+      "task_sha256": "db9d538f1dc9f4981f3ef1b9f4628ac3a5d4c63329f21842d3b44d12cff208ed",
+      "tests": 5
+    },
+    {
+      "family": "bigcode",
+      "files": {
+        "environment/Dockerfile": "581ff50231dc936c84f78e808660977fea63f457f8328d978d6acb1ab92e72dd",
+        "instruction.md": "e47c4c92ad6d9cf3865113c563aaac832e12070d88b6cda7814630529e9535f2",
+        "solution/solve.sh": "45a9ad8c703a68c0eeb198a6898bc6585cad87fb7db36383f1e518e5f35a6153",
+        "task.toml": "f43037ff6d987f08a323d8ee44a318796b92123d89b2df1b99b337ba2b50a874",
+        "tests/test.sh": "1a496d05a5a7558b248ac550e4ced5b9880c9fbd20ef05fc50bd8364581b4328",
+        "tests/test_outputs.py": "a1ef49b1233fdfe0771401b84e56cac6026732ca50b6bb7c6a0408f744e507e6"
+      },
+      "id": "bigcodebench_308",
+      "shape": "c4af00840e8aa36c4ff701ad08b7cefd71cf46dfa8123b89f04167fcfa2ea65d",
+      "task_sha256": "ea299b315563fd9835fc668d915b9ba3c5ae77a46d2ed4f8f7d61af9617ee1e6",
+      "tests": 6
+    },
+    {
+      "family": "bigcode",
+      "files": {
+        "environment/Dockerfile": "581ff50231dc936c84f78e808660977fea63f457f8328d978d6acb1ab92e72dd",
+        "instruction.md": "00118d3bcdcf9160a624610f1cc0d43e3a093daa5d5788d6d16303569262bbb4",
+        "solution/solve.sh": "e05df04043f986e215aba18cde4c2491065777ff8395b211fdfcd6fbe787ad46",
+        "task.toml": "52c92a18977f14f34d01977018e047ff5860891cc7209cd16cacc1c52076034d",
+        "tests/test.sh": "1a496d05a5a7558b248ac550e4ced5b9880c9fbd20ef05fc50bd8364581b4328",
+        "tests/test_outputs.py": "cb6adb02ac067bc7a586ea270b39cd0763668fadac258b75615400b3e6c34002"
+      },
+      "id": "bigcodebench_553",
+      "shape": "8e15c82d965f01cf6e414265d28723fb53a1b1576556d9c916ec2bde8fa4d82a",
+      "task_sha256": "a7a9c2f2a12cce68d56b30fd002c4bebf383928fbef919bd2c38f2212d96d7db",
+      "tests": 5
+    },
+    {
+      "family": "bigcode",
+      "files": {
+        "environment/Dockerfile": "581ff50231dc936c84f78e808660977fea63f457f8328d978d6acb1ab92e72dd",
+        "instruction.md": "59d2557ce2d8805a49fa21b3c8be8604cf4579480f9471cbc79a5d793211ad74",
+        "solution/solve.sh": "4ff1f1d718a6f7e8c306a895b29fcf7e6b49a3d21ee5158867bdaa431b40d32f",
+        "task.toml": "21cd788564bd78bba245eac2d420f204a8f0c30cbbe76eff87cc4da4e9d96f58",
+        "tests/test.sh": "1a496d05a5a7558b248ac550e4ced5b9880c9fbd20ef05fc50bd8364581b4328",
+        "tests/test_outputs.py": "0de90ca63a631e7d2c35b887cdf394206e2cb5121a497d79dcd242363b257630"
+      },
+      "id": "bigcodebench_445",
+      "shape": "73f892ebde149b353c38d445da9103e8e196350f896d7c76117a0434e18feb86",
+      "task_sha256": "85c3a020162836488f2ad845f471d0183a1da1bb33d9c89162c185fe79dc5421",
+      "tests": 6
+    },
+    {
+      "family": "bigcode",
+      "files": {
+        "environment/Dockerfile": "581ff50231dc936c84f78e808660977fea63f457f8328d978d6acb1ab92e72dd",
+        "instruction.md": "4bacaa19228ba1abe4bcfdb562ba0b087660546e631a64ee772c629ae04b3015",
+        "solution/solve.sh": "3d5795821a83b42770a5d2dd876c8f5465b01ff852f557b3659de3a5a6722483",
+        "task.toml": "9848ad63cbab38b673e92d0e1b125168626aa1abf03940ebb9799b5edcf473ab",
+        "tests/test.sh": "1a496d05a5a7558b248ac550e4ced5b9880c9fbd20ef05fc50bd8364581b4328",
+        "tests/test_outputs.py": "859e07b077b54a431d489c7758fa3079c7a41631df0804808b16ff7bf662d2b1"
+      },
+      "id": "bigcodebench_763",
+      "shape": "210d56c02d635114b3082d3aa751df5f8b2f8c03da82b76a4428d342f0d50e42",
+      "task_sha256": "fd51157aa2e66258810cac6886fd65846517bbf3536c8ed42c830e0f29809d68",
+      "tests": 5
+    },
+    {
+      "family": "bigcode",
+      "files": {
+        "environment/Dockerfile": "581ff50231dc936c84f78e808660977fea63f457f8328d978d6acb1ab92e72dd",
+        "instruction.md": "2f21e597069dc03a123a9619f07d9c7f6ca27ebd633c568f47e8ba713b2ba848",
+        "solution/solve.sh": "54e21c702df2535ac994ce8f57d8a6f6122d19227b44d7f5f3c4e53e51eff122",
+        "task.toml": "bde1703f324ae5c8e9b3cbf8468811661f1f548dd689b2b77d736c7bd50b95d7",
+        "tests/test.sh": "1a496d05a5a7558b248ac550e4ced5b9880c9fbd20ef05fc50bd8364581b4328",
+        "tests/test_outputs.py": "71395be1eb0ec810ab8646b25e84910f563a746858d0dacec75afa5f6e55b2d7"
+      },
+      "id": "bigcodebench_636",
+      "shape": "d03a8c32548f5829764e95664b7ca34fe7158525996ebb5d0cb9c22070696dad",
+      "task_sha256": "5f41052b6a85192e3f87ba56a8aa29de12210135dc2af8b110993db6a1903c31",
+      "tests": 5
+    },
+    {
+      "family": "bigcode",
+      "files": {
+        "environment/Dockerfile": "581ff50231dc936c84f78e808660977fea63f457f8328d978d6acb1ab92e72dd",
+        "instruction.md": "f55094cf6a13b9fcc1ba34592d0ed9a199c81e88709ccc6ab6c2fa01658c1275",
+        "solution/solve.sh": "d54e569603707994fc3c9336303438fc824a7ab3ebda6fd48733450b7e622702",
+        "task.toml": "9226330f33bc004b14b8409a344f3ac0c46f81c8420c810bd365369c758a1adc",
+        "tests/test.sh": "1a496d05a5a7558b248ac550e4ced5b9880c9fbd20ef05fc50bd8364581b4328",
+        "tests/test_outputs.py": "83afe626718be9b2fadd0cd2a4a9da7758bfa2a3eb2e2c8939dd1d279b8f57e7"
+      },
+      "id": "bigcodebench_530",
+      "shape": "4549127ccbe33754b2b25182798bee48e015075592b22b508f1ff615a409d3cd",
+      "task_sha256": "7b07f005dda14fa39fd117cf2e3ba77e405a3ab1b84218d3c42d3ac1740c779c",
+      "tests": 7
+    },
+    {
+      "family": "bigcode",
+      "files": {
+        "environment/Dockerfile": "581ff50231dc936c84f78e808660977fea63f457f8328d978d6acb1ab92e72dd",
+        "instruction.md": "9b49d95a88f1b7b701952df885bdc3ba6a1c2c4aac37bbad1f505354b3603ead",
+        "solution/solve.sh": "b73b1ca1d46cfbb1a87d4fcfe9e13796f4fb6bdf52322995c9debb8b65ad7e35",
+        "task.toml": "da8d6a4964d483d616771210564fac2a781d279a121dc725e981726810677ad7",
+        "tests/test.sh": "1a496d05a5a7558b248ac550e4ced5b9880c9fbd20ef05fc50bd8364581b4328",
+        "tests/test_outputs.py": "6b41ea43219d09336b131b5ebafc202cce359f67cb1c838ced36d6f0472c8187"
+      },
+      "id": "bigcodebench_942",
+      "shape": "15a789b73314e8ffdff583a18a7b62eab1ec377ba36b16762a571a43782326cc",
+      "task_sha256": "b21e1490cb16b55c3b6d05ccfbc3804bf1d1c8f2a89dc2bab62254edb19d89be",
+      "tests": 5
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "65e5f0d764305a60d682d01e3d79d995a389aae83fe90080ec912b438cfe2f4a",
+        "solution/solution.py": "4e194f0a1c92d73e23c91cf705b7803cc00eff8c9c048592da37903e09597553",
+        "task.toml": "d29d704a8d2dc92f15eadbe35afe3da66be6ac7a0b403675bd2f1296b180d8b0",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "c21dd685813e0a2bdf37360ba9b973e7033d23a0cebd4a06a39c6134d7eb2953"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0058",
+      "shape": "ba49a770bdfa0e5f6cbae340b9b8eb14342c5a445b0644185a084515209e50e2",
+      "task_sha256": "c8834aa979b6ef26da8c740f746f51980e29be2b067bab2884c2f98a46b79be6",
+      "tests": 7
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "524d101969bdd318652fbe2e04ae8494657b52da6999459c8bd83ccd1e617a32",
+        "solution/solution.py": "4b6861c7c30212f5943a51fab600518f4cf2ffe7dcc11a8d013877d0c7abd0bf",
+        "task.toml": "94a9e12f8ac3330d7be8a43bd0d1de0000c33c8864e148fd408825f46d78df18",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "ca59fb3a1e898dd09e1b707f78c87b5752a1a4e8f77fc51dca8688557ffa2442"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0486",
+      "shape": "329d14e85725d0b8646354a6d2e9ef9efd232a97da52b50eb48ac346e90e7868",
+      "task_sha256": "29da10c11969ebee92fc02370f151a6e54e308d0c8c6ca3fd2e8db7947a8f855",
+      "tests": 5
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "60bfb03d461ee813a290088caf8ad3c8c749c28881d2cf9e095b346267a7f4c6",
+        "solution/solution.py": "d2bc80d2df9c7a8416120c4f0d821191bdf0f9e36e7ed90c9ddbf60f4eadedca",
+        "task.toml": "69a495f87b6bcf38fa9fdf4bff3f35b0ab388b2cef1e87480c5ffcaa2324fac2",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "4da583feb578220bd61e05c38da0370fbbeb76c4cce7f0595bb3e75bf80be148"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0140",
+      "shape": "25c258ed253d0bfa77bef296727e5bb6162ee55df317125ac951855dc5c1250b",
+      "task_sha256": "1ce4361d094b5e9d7ccd9408275b0622b9bce66f9069766bece26d4ab9ab8d21",
+      "tests": 4
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "708cab650aa5be481f40e9971f90fa5d61823c51fc38bb4bd0f27d82cba859c8",
+        "solution/solution.py": "3a76b3d8c758fd7b0a5f9c8e79dbdad9b1fecfcdd87d90b1b0d4f6bd597e6c0f",
+        "task.toml": "de0f5ae0745aa2eb61f441ea6648e8584dce601746d2b7ce8d2126649ccfb8f2",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "c56620a00c8b91031a685b85c5ca141be35ba3466df102d9327c747598c43e39"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0209",
+      "shape": "b0483cd474baf19c280ff610c7cf50c5983397cb3b3f2769dcecab016b5ea737",
+      "task_sha256": "27c4c3ffe1df7e541bbd40dc4151f3f4cb985cf48a4ce01f819e757e8e3be590",
+      "tests": 7
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "7272238bfa06a3dfb8f6a51a257917c3615b97d8e862c302b343e117aebaaf14",
+        "solution/solution.py": "db0de46abecdda681f96317c2a813a25f85fd6ba5f92a5861272daee9b0d8696",
+        "task.toml": "3bff7183727145a271fed2cd04de00b29b485a4dfa8626eb4758f7bf998d034a",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "a8fd9ea343aa3eec5a0d3325de4da1e3173c89c49bbf69e414a3bf3893ac76b5"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0099",
+      "shape": "06d79ce7db2020765e5ee1fe89ee1bfa3727911c91e50cb6b94abbcc83c39133",
+      "task_sha256": "ff15e8bad325e779b9fd35fcb48992fa64ecc1d0da98b399eb473b4bdc4630df",
+      "tests": 7
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "ae6bffd29295815eed073d0a2dde5b090b5373539c86cdc383d726e7fc7c1673",
+        "solution/solution.py": "d8b85d3eaf4b9bf109e886021f646dfdcd90e5350f65d334d09e787b0a6406bc",
+        "task.toml": "814ce0eca435c3b39c1fb5cb2c9af1ae53ac5d6deb645008e93977c292b74e46",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "025c407faea6e2601efdba35841417fbcb48994d2252110f48670c5e8727eedd"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0177",
+      "shape": "be80791878fdccb6c4c5bd67336866ab4520051723bc492f4145be7378261afd",
+      "task_sha256": "5698caef3bea7e93d5dedbd3187da64f5f298f975e129a91bcc286e753c0c93c",
+      "tests": 7
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "8a815e0cf0931afa5bb52d34a91c18d2239f5e713bae78f7ab4df7fe45965032",
+        "solution/solution.py": "e9a57ad31f71c831b3b1daa63706dcd23a15b94ee916313ec2617353284567c2",
+        "task.toml": "21237dd293c9c38cbc8ff829b6e4136d57d2b4d3d7827bd34f8cd42ae1a1ee03",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "cf9ff623c3b5a4cea37776a985098a344ce3f64f72cb07f49f97995d0a36037a"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0482",
+      "shape": "ca567deb33935d1e399b5ee5060ea71caefb99d54f7f781d956055c840062876",
+      "task_sha256": "7ecbca1c8c4a09773432793dfa1619211d5e4b8fde6e373e878a8be17ddce56c",
+      "tests": 7
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "e9391d6df0429166a77c0e9baf04e423f64a4dbc720ce1ba88cd33e9286da29d",
+        "solution/solution.py": "6d9a371841c02b95995c5f9f936daf5978f65f66a0d0addc0dc74afc9201821d",
+        "task.toml": "ddb04578e0e785cd734afa94a6979ed69ce069b7a1ca669e96fd32a7d1e09fed",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "46ea75f7c8a75f6a82798dc72002a5bdbcc5db86c2328b32b3e19c9ab7908530"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0278",
+      "shape": "032d74fb607e6f81d81903ca2ddcb62e4bf98ade424f180b5526abacede91c60",
+      "task_sha256": "f7bf836e9a44aa6600c7b5e9cde854fc3fe3055cb30b613e68dce0a6b2e56f06",
+      "tests": 5
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "c0959232df5c049352d42444cba6b1d738572a2ed290a938586ba531bc4031db",
+        "solution/solution.py": "a790a93d93c349bcace515c022650041080c034052f387148a1335dafe932843",
+        "task.toml": "807d163892fb2fa4f912c50dc36d21244d3777633f35e650b3a4872dfeaff55e",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "2e1c4d9fc702c4a6586237a7a98c32a473a9215cee5f3d0d71dfba1be7a64294"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0169",
+      "shape": "f12ea12703212abe9f564ccf31b101c7fb673fb01c9e54cb6cdb6d04baa1497b",
+      "task_sha256": "698d6833b8900f3eeab20681250154e6ec1452f1e45d6d7762af1f499416bc43",
+      "tests": 5
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "e1d2ffbb294d78fc570a47844943636fe6b345f47f295e9d11e8fb559f761c9f",
+        "solution/solution.py": "6fd1e6745220a1f98ed5eae8a33095591a7941ea2d0324f8e08e7993f89e101e",
+        "task.toml": "b69c4af9066fe46672114e25a1289ce312cfcc8792e9531641511dcf1e55a243",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "f51852b8065f4b9254bf238253ba17fa26221f079c1a7f58d1d3f15c0ea5d229"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0126",
+      "shape": "8118f8c860cc458842cff3483cc642cef22b907cbc768cea58e3aa1557a72ecd",
+      "task_sha256": "ef1f0b2e645a0abb4c921e2f55c91ebcbbbcc4137a134bc8db02962695362d3b",
+      "tests": 5
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "e8c4801dfde1b3b423106e507175028bfce1ccaeeee4dbd371db493e9cd386d3",
+        "solution/solution.py": "334aaddb23fb0e2d095adf38498387e3b41d1311dff8f0359e382729c2377ab6",
+        "task.toml": "609caa35e07cf6a09dade13149e37f3f55c7d42b531316d35bc9d7070a2ed8f2",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "a1b6190d3ecf97f283d9435ea1ee1db3c3105330974c0c3dfe7cc98888a9f0fb"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0361",
+      "shape": "035571472a07918c9786c0555d284b0405ddb6745f8a21b0c2c843d7da046a4c",
+      "task_sha256": "2840f557c5824f2c351b3a8ceef5f1a0ef90fd24df8a484ce73d05c00f923e0b",
+      "tests": 5
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "8e08ad2e9fa55bdfd1333e86441426257fe1e84ae29a4258ac10acaa85a0a16d",
+        "solution/solution.py": "58a29f369a466d892f5f71ed52dee8f06e0d219879a7e85c2791881318f82e91",
+        "task.toml": "f8f0433461b8db2a47c2eb2ac05e1359dbda4dc2b90505b40815bad5fb81762a",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "41e738c6fbc21053ce4bd2bcf6079b9b68a0ab145797462b91fcb1fccb5af29c"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0216",
+      "shape": "527a71814eeeec77739907551f662df8f637e4401732351901e2d3991d42b2c3",
+      "task_sha256": "27b3c7859b1eef66959e0b41b36f2b6972d28f0acfc691e5004decba862efd09",
+      "tests": 7
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "39e6eabc7d3fa56410471ccb544c453d18318d2d2e9e77674316615982284037",
+        "solution/solution.py": "9abda333b66578e4d32867304e58f3e4dd588e5f7c2faa747e5f546bef1e52e2",
+        "task.toml": "03a195f23c92c5fe1f2a6cc18ae8afc0ad58847adcc244fd62e8e9d99e071957",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "2405f23cfabeda4be3c8562e47b1ee596658fb80da0595ad4d50df8cb7781976"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0075",
+      "shape": "9b798bb9bf6ce80abddde5243effd29dcd30cf620d855eb30db719e35f567c27",
+      "task_sha256": "e1450b25bea716415023c17607efe3d2bdf2c9e7fefaca698a3271d5a00510f0",
+      "tests": 6
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "0cee7f0cf36adb63c32e5a150dd925ad24c8dace2017eeeee747887712359bc2",
+        "solution/solution.py": "21ec222b430ab50afa0247599ba1664ae19798e29892ae32cd685ca1200af074",
+        "task.toml": "d9aaf19a4ab830495ded5ceb5f064d127a2a2d53b1b9c065ee3a83113c520d40",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "7b6b91956816bba530a679dea6839b600586e5df96656dfae3518cc391ab9f00"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0288",
+      "shape": "95b78974efa56ee1405a8a87ea937fa5f0b04d7388cb43307256d775800779ee",
+      "task_sha256": "7fba25507be58a4cc8f894ef300da861e613cb3af73c91a30bbb1c06a4ca7670",
+      "tests": 10
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "ac9a8d065b988a3dc38ae5dc10abc3f80a72b60ac82c3375ae37630c33def166",
+        "solution/solution.py": "1135bb94406ccb25a85256772ea269f5eab7d072366f722d5828d24bf2fb8676",
+        "task.toml": "300cc7459037ee28a0d6beb01064c9c8c01a79a69369c3b78b0cfd3022d8da1e",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "ec5c02baa3017413ac7ca2d6885dd6033e124922b089eac0eaf7256a8a36533c"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0414",
+      "shape": "17b642f38c9652fb20bb856eaae8c683661897fc5cc9ace102edfc995f99f7f1",
+      "task_sha256": "8d62e55961cd704bc8241e6428e72b67d397a144bdef7714faa739b9045489b0",
+      "tests": 7
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "fb7273513b3c4b2950a893f870cf04ac0e4e5b09d316f7078fde4e8b18a7e796",
+        "solution/solution.py": "a6bff0f941d1708b1ad771b20d17774ae8dd49ef1bd6f56432130fd1bff60b0c",
+        "task.toml": "b4149d52193092239b1fab52057bc8f8a7941699f3e9da7ba7d2ac953c9a7922",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "c427dc2125cc9a5339f8072764731e5c2081a4a4f1747ba793de2d9e47de7543"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0009",
+      "shape": "9440d3fae2bfa7581126aaee552a1257dc2ac5bf0d5a332e8185c2a2e4c3e10b",
+      "task_sha256": "282636e193ce7a2c2e9661de6d817afd5d4c40b2e568cc12a9c84fef5bdf55d7",
+      "tests": 10
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "ce0d1680706a2543347dd7336150ac4044f75428a4cd4bdcb962a733171d0478",
+        "solution/solution.py": "dad6a6081f5d8a2f6d2980706865ae411168d016191203901d1a18aa11df37c6",
+        "task.toml": "341c32559283c15ba26f9d93ffceca98612c7c97879beca4362195cd49dc503d",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "41ee5d094833d3f741d5972c7d47867fd19c954e856df1037a5db94ecda4235f"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0064",
+      "shape": "2fa16005f594e22180f3aefcbccfd836971633a590067a27ecb73cc18718c65b",
+      "task_sha256": "6c7de97b3c40a31b5ff3cec599b853fa84cf5a2d7e6d1b588d8c342f1ad923ef",
+      "tests": 7
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "fbab6e4e2eb7ff27e66bca4dc9d9e5a9c5890183642bba9d8c7cc41f478601e6",
+        "solution/solution.py": "d7039d16f43f454b84d2f251bd0ceb5a7ecfe3cb2f0566a6a9ab86663aa35352",
+        "task.toml": "a8b0cdffd93478a7016002b73b4214ed0a0f9ffc44d0512c8fe46f95206b2ed1",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "ef126717551dd77304134a66fac27120bbf949a57ed51f3a59dcb4de26e5be2b"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0012",
+      "shape": "7f956c9e3aeffe15c0f769c16e76890a02917f1f747395329b3cc870f1df39ca",
+      "task_sha256": "6918959ea537a6707a2686c4633042addfa6bdeb406d4b50f3ea84f762cb919e",
+      "tests": 9
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "0ec956cb733a705a21738776d4aa22b2c968d6047556462229dec9a609ecc611",
+        "solution/solution.py": "2d1e5a5c5c25948f323d7d5ddaa5e2ca7f0778edea9be3b039f051f0b615c36b",
+        "task.toml": "c1b81d3dab3cc19efa98f1e37458163e8e236ab5b8c560d1e8039225c326b24a",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "0070380a19a81f96618b2f64bf32266e03797083f00104e8d2708903e60336ca"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0089",
+      "shape": "79479d5a36a039ce0211e8d7fedb6dd7b5946d222fc20ac6178a40d8fdf034f1",
+      "task_sha256": "643fc9bf2e38af8a6462f8122cbc1787bc196e187cfa2e7c3f292269eec993e3",
+      "tests": 6
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "62d1094ff53f39a3e60052672b595bf352ed9407d378165059c8225cb3dab2e6",
+        "solution/solution.py": "66b6855334105c36393c7b9978a4c8977a74ce1e1a12b11fe841f99d0571949a",
+        "task.toml": "0f0a3879fca724f724ec80f38a70d9d3d9ba8f840e093c026101fe3f61c4283e",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "cffb1faf481c24c755826c6e189e3a36494d00ba7b41f2bf3419b9b575f7c341"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0082",
+      "shape": "4c95cf978c860b067df332ec5fdbdc37c7e43f659c2cbb67ea23c9b0f7197fd1",
+      "task_sha256": "e0c71f1bd9639f0232d0c4725653b6516588721e49bdef178a22e5c640a263b2",
+      "tests": 6
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "b528a9baf651268f87069917b177b2425850d506471585dd59417c6590c27e72",
+        "solution/solution.py": "fa7eea6c9126f2ed254231a64226c55be2b5e59d6628b50b9f50310e618ef522",
+        "task.toml": "33c6948159b20d6cb343de475a47ce9bb5732c0f38529e62e829649a41afe206",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "cd7a1f56a7d30127e6af1ee935dbb010b3665f42c698a479ab91b83fa5ba8f4e"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0230",
+      "shape": "bf4825053d0abe4559ebbe9719b41fc60b5376e822e6dde03ccdf27962d05545",
+      "task_sha256": "254b7ed8019836b6a37a45e78c6b3b80afc0c455b2d8d62f5e447203fa7b51c7",
+      "tests": 6
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "5f2d17dbdc61fe6b682dbebfe07bf03779fe73d4b94cccba6f113abcdd6a7f5a",
+        "solution/solution.py": "fe44e6297769b210d676180b48f3618172182dc9499d13a861076d15d7c9ccb2",
+        "task.toml": "23b35bd2f1add59d902d46a1aa4bf3a7f5c12bbfe26d95563e8c0ecd62bec6e1",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "116733b83e1dd56fcc13d58299f17208c738969ccbe3ddaa12be8abe2f9278fe"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0299",
+      "shape": "a4287b9f41c409713ae10e6b3fca47514c7744a6f9b4355242c9503e17680238",
+      "task_sha256": "f5e1872b03fd8946572fb8c4b1aa1e9d34b6dc3e6676a06661a52ad92135676f",
+      "tests": 7
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "6f478f374fd94905a868525bf1d2b6532ee1055983f79829d9447c43b4ef6e6b",
+        "solution/solution.py": "82a6f6ba2d7165389d1bb1af6200d0c0c011be7567a6914eb43812d283100a16",
+        "task.toml": "9180eb161c9ab252c946083dd23f11c57a451bb6dcef4243d268caf2a800df14",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "d97569e64c0538218c0040c83c5b43b7b7577772e3fcb59f4d6a211da5ab4aaa"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0210",
+      "shape": "b45e62275e18b66b5d74f0afaa843567e3883246b870772c4b0a9d2749f61802",
+      "task_sha256": "277e119d2f66bbcbef0da8ffe962f79c2d1c351035924f27ab64c1118c598a68",
+      "tests": 5
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "81fb1668919be7cbfe10f8e193cdf0ace74726628c883fc5271197cbf8d81f3e",
+        "solution/solution.py": "620913cb45d8f2920d773e250e117c805158ec42a839e154e7ffe259d4b6de22",
+        "task.toml": "6c105a19177e3032e9d26751091e93c7c4eaba6ce13d42da2dc04488f5c5466b",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "206d20143cf0f1e9c3f296792df1c9653e69caea27e765e05e6d6c6ee0a8307f"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0416",
+      "shape": "8efc2592b654878acc7690e60ce91790884a5deb3cdd9b31b6783c2541c4699f",
+      "task_sha256": "c85e6e2003927fad442d0cb65380f731c0683717d556a927258f5b13934a3812",
+      "tests": 5
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "c3c76c40a4dfe4976b8780882e3bc7a051869e63f0a9d8debdadbe640dc2d087",
+        "solution/solution.py": "49141e8674d5c495835480a754c8efd15a33a5a04beec395d049782a10804d5a",
+        "task.toml": "66c2806f0daf9e85fba4cad29f0b933fdccabfffdec931ea9e61caa56ede7b2c",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "90ad3bc7b4e49de766aaea5711e5825d2ed4b17d8e1c8bcf00dfd3c2ad6f7169"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0421",
+      "shape": "ff815878603d25be280249801d3ce13c397529b5f8c07034f9e1c4d121f426c4",
+      "task_sha256": "147b3eb2c27153f7b88522da1566cc747c3d667522aa3e04003add72334e7ed3",
+      "tests": 8
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "0da7083d7cdb5e91959eaa716a21dd881684d80f5bb70a35aae78fcb4e94d207",
+        "solution/solution.py": "12c518ffbb0bb3863819ae3c661c40e66dc9e089b8b06050d8ad6a69ec23b6ba",
+        "task.toml": "6f16f75ca39721a4ffd17888be199a8fb2027b00bc16a3088ff70419acee550c",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "4cadd90ae93f27a50a00b331a9fe5c0d1e04ec0ba31c6f8384c9c773db161718"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0282",
+      "shape": "bf0fde8282b76979f119dfcd56c977082d9191ee30b9345079307d7ea5d5f92f",
+      "task_sha256": "19861b5d92470d41ca79acaee7ef7a1999566e1fc68631e0225f360cb51dba66",
+      "tests": 6
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "37c321ae94696fdf9da06064af91df1009bda175b533756c6096223b27eab96e",
+        "solution/solution.py": "7d00908fff845f6f6214702f240f0d5c6cd8e68783549fa87e8aa0166f79e60d",
+        "task.toml": "90052871d577ed19cf03d15ab634c3b0fc8310b40a21340cc95679b06e4335e6",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "6498d3cfd77ad5d9c8c2b6133d8a7adf7b81f764c68758d8e876c5dfd35ea888"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0155",
+      "shape": "e8732f29865c7fa503f8e05d2498280b2707ccd2686334da24b1266d58f2f0c8",
+      "task_sha256": "d6ab535c3e4783bb94f7c1a3ea8eccd5a0842d894a6a63b80d0dd866b6a21bec",
+      "tests": 7
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "b497e71bfc038c0102e2771af5ca3a056a51e05fcf343a24ee60b95c03ccdee3",
+        "solution/solution.py": "277d8d7e3970d1c8fb5ac6d5a02c927af978c2fe93391cbe0e7305108d26e4d6",
+        "task.toml": "8df66a598ea5b0c96481d325646fd47b156257fd66dcbea968360d03a75086b8",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "22fc24d6d2c3488087865a33386a532b9a1fd9aab948f59af6c4e561a6e2a2d1"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0162",
+      "shape": "f0faf20ce5ab3bde34b0e7030a9a3844b3153a2873ebbfb92b603b2a8e5a9f74",
+      "task_sha256": "423c2049cf0e39d8d98ecf5fcd652d08289a074a6655e3d8e3603a7d78929c09",
+      "tests": 7
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "35a372463c9d83fea3edb6e14bd616d86f0b6a5dd9190362c52251bf1c812a8e",
+        "solution/solution.py": "07c5a79dafa6618b8818b83c82a2fd6cdd0f1dcfe9e7cce379f36dfa191e6011",
+        "task.toml": "1d33919fde3c605351c06b6cdf901b3d991511c32d54b2897ab3cba36796714c",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "5762d0a4085ad76a3802f212837933f0abbfe7fdd9e49021976f107e9b336643"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0096",
+      "shape": "b11d2bb1dba9c949de1c694d246a7626afeeef3c4f3b7387e6dd74d36594d112",
+      "task_sha256": "9b37cadca59d0eca7a65a48730ce44c1ac66f6e2c7753e301c9f06b7f08447de",
+      "tests": 5
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "20296668d57c599cb2ecfe29a61dd308f3041d97ccd461bdd59f8a03d3bc3146",
+        "solution/solution.py": "8d6a9df84fe55130d5d979651c6a0544f7c4ab86bb4547773c766ee8e001fe22",
+        "task.toml": "29b4711748c9f3594db9ff0bea494189b31f2a0c62b4f3c44010745922f1fc82",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "442c2e19ed86482ee83987cff3668c003f25636b5d059a27beb79785177a3a69"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0220",
+      "shape": "3403282a5f26a6a63cf46e83be027ac3e737a6209f82fd00855104bedbaf24b1",
+      "task_sha256": "e09a99baad433ed13e251ab53e0a544c562b96d5accb30d41d1f61b6bc9d113a",
+      "tests": 6
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "ef72a767983afa9ab73e253db6fe49fc79de236b0c8fcbaa6ccd4431472b14f3",
+        "solution/solution.py": "f9e5fbc8b424771d485c3b3f20fb0613a04d6e79531b853bbd9f5c0dbfa6427b",
+        "task.toml": "c3495d48f94e80619820f35719c802106e2556a4c1bcc37ed0b1f7f85bda3e4b",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "a90234c547e0a4bf59984f5306add45e501cdc40dfc18e42746fa980ba1e5114"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0143",
+      "shape": "2403524c1cb19d1fb2cecfc78917449e17f88d9385e589e949bddeef971448d9",
+      "task_sha256": "6a3963ac384cc390a10208925152654edd79f77003958bcf8744028dfff4de2b",
+      "tests": 6
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "26638e822a324499c80fbcfd04833cfb4bb65d0137528ab1595751fda3680d03",
+        "solution/solution.py": "b5544d556f942ca8192b6c1968f635755c1b47156df5880276bce6a18f583245",
+        "task.toml": "850316b22bfea82f5e760f941cd29ee9923dd85250464941fb3234bc3022ea19",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "3a4e5fba3e8d5740a6b5cde9305140d17e42a7def15e2352922002b3116f743f"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0333",
+      "shape": "39ba61dcff85478e844bfac1c1ab800b5253067e41ee1b951e9a026224fb2ca9",
+      "task_sha256": "ae340d0ed7b16cd58254aa7188a167561e5f65aa8126b0d17f10c10420be2a9f",
+      "tests": 7
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "d4e88856d415433c54001b6a3ca2cce17d4dac96893eefb05c0c5ce2298c8ef5",
+        "solution/solution.py": "cd6c15073b0a959d7ac881fa80842dcaad757d0669735becd5838a61e9ff9c07",
+        "task.toml": "0d1dbd710a33938865bb1db3da9e2dd94aaa56daf8c50643344556483fa7b515",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "8228a3228652fcbf78022f17e74b903bf1c680da78937f2e20970cc88bc4d0b7"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0270",
+      "shape": "396693ad89b703263045cbb71fd394601486508f3ce83e3882dd3570eb739559",
+      "task_sha256": "2d6cbd725cdb530d4ab656af19cdf9184dc8b39eae37c74c622c1b4ddef833c7",
+      "tests": 6
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "c9084c2f35beedb97c20dabbcedb63ec5dfc4a6c409ee7429895562a8d5071e1",
+        "solution/solution.py": "9e0ab1a407ac56dc857ed79e7c8cf95a02ce2c4c2ff60afedbcc56795717f2ff",
+        "task.toml": "550bb23b8e702443c24089a8242e787560d94282c3f73bd43bde8690f4467e50",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "b6a74b69115c810a9dfd91121b334b058a859c154eb1e8550fb61321e0dd79df"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0025",
+      "shape": "ad6fb40e2f43bcb33bcc1a327981de93beb44444b2a81018f190c1141ab91b85",
+      "task_sha256": "4dbe103c02b679f560ba5403dbe0b3a581ba181f457c83e9a4e48bc697bbca78",
+      "tests": 7
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "89d0c80dd75acdb1461930212eaf5e8bdec00f8965aed919a74cd64d47283133",
+        "solution/solution.py": "e3f4066de799f9d79d73062446437a130b5d3b8ec1a35e45e55d8ba3f79324d5",
+        "task.toml": "3c10e2361a6152e1873258d7a3dbc37ca1b61c6a4bfdc45546036657871e0e65",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "67b8403865562f1e7cae9adbf6ab0e8669ae583ca75cc9f7e3d5b3515c84eaeb"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0219",
+      "shape": "786c4f60ad06e6f849065ddaf5b085efd9f14119235a24ae09696078c2b40b18",
+      "task_sha256": "778b9cac6ef80a8eb00d6de13ca60fcef6f49b26b1e45db16fb364b34cc03a54",
+      "tests": 5
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "01c8b0bf5db000d0dc8c5d62122fab15911a7e0549494a01b0c27accd6b072cb",
+        "solution/solution.py": "0469b2e83cdec9485e63c9cdad6522fea1788a61dc8a33018fbca280a88e084b",
+        "task.toml": "750c6b5adc2ef207f406d1b4f6767c59b44b7b43d0b94f4cb2c0ea5cc3553620",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "980441943a7234b0ec1b3fd575d155f4194affd6c5d77618063a0eee276ba7aa"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0097",
+      "shape": "a154d348c40bf594abb3e266706926cd6833781f8caefed499def4d8c6998af5",
+      "task_sha256": "6cbf2f73dd1b8a31a8ed279bc161ffab1ad0cbebfb963d4d5dc6a079f92aa454",
+      "tests": 6
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "f78968ef85f947428d1755478390134f7b04b8c0b41918cf83f7091833a569e7",
+        "solution/solution.py": "04de4a77cd634623f33a3f2f3d034e264aef6ad08d54686603837d22a569f2f6",
+        "task.toml": "6a1c84342e5c7bbc794b0b2087038527fee1754172e08a6f5afe1363068c3b56",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "c62bc90f1c6c09ac264b8a0bcb9c7333f8311e322d83a3ebe570c4618fd78119"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0432",
+      "shape": "82276dc87f514c8e505a346832b73c6518e5ed7aa6ed0b86383766c9f1c48ba4",
+      "task_sha256": "df2893a50adc928d053372beeed519f92403e91fcdd2c10dd164ec5ab731e5b6",
+      "tests": 6
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "0747651b4185264f59e6966e679295e41a149ec10262731c1c9222e4cd46150a",
+        "solution/solution.py": "869899de3d72c40bd172c6d6ab07ea16c0195eb092a1511a74942e263ae3e143",
+        "task.toml": "b810bf9dad9bd1ccbcdf6534b59a7afe93a3b5137acab0b0ff255a0e4c3d4b2e",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "e2e4b41635264dfb76b94bbbf31d11009391eced74faa2fb75d429576fd03f30"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0415",
+      "shape": "ec34979ab53b7855098271d666cbfc0a9f3e02914626e7faeefc068aa74cd842",
+      "task_sha256": "d69aada79ea2517282bf7a83677c7aa53b7b644e0002ff6feade72436a887621",
+      "tests": 3
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "673681f83886f32c619f7fe50ffcbe35cb0ddebbb599f3ddcae154f6d2a8ec5d",
+        "solution/solution.py": "de290ea120816ef8a92c2ddc90f9ae8a7584753187cd3aa1213d7bce8b4f251a",
+        "task.toml": "e8d8529ba8012108579a7887f01b917fe9dd57cea1a3fe75af7f3e5e69533323",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "f72d07e234a0b1da73c251510b704cdde729c4696fb53fb95f65c8d59b967090"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0420",
+      "shape": "9cabc56957d985f29fb98827cc271898c1cfb57871f5382bb6ed3b626199ee4b",
+      "task_sha256": "dabf314f18935af2cb8a1a0a1c293d224965767eedac1041a0ff8494c8bd173b",
+      "tests": 9
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "8e97a57df8e164af281e84300e966c424db8926f0933fd9bd640b39250e01e87",
+        "solution/solution.py": "70e2e4d83f7c81eef317e21b3cc5447ad0614e00737808b205f81ae65a38c9cd",
+        "task.toml": "09331d5e3229ce696e89b286624a32a0688e8e533191848829c8c5dc9760f140",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "ff3807e1902e96eac2998d9b1be736206da7d61b600396d3d101e2d5d868bb3b"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0316",
+      "shape": "a6a829501afda2054b290d304387511a3f605c3910172212368a0970265814d9",
+      "task_sha256": "99242e06577bc4decc9fb7e6b1cc96269e0bf6b45fea6b43b6568383f382700c",
+      "tests": 4
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "9f6844ea7b9a2814643bfc3191bf6630ac72b5e80f26759e8d143097f1ff619b",
+        "solution/solution.py": "4196abea2ae6f23464ac8014c9ff6b73cc130150e12790b3cdfc7def949740e3",
+        "task.toml": "70c5fc1d0e1618c3d4947fc77508ca90829a6b78780bdb6306670292c80f21d4",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "074137a7f6e93bc0206e1e2da53edecf1930350314cf5768ffd203f75d06f846"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0087",
+      "shape": "5a1367eb7eb30ad48eff2b054d7f77020fef7380d6825953c717b24fdd644c49",
+      "task_sha256": "dae130568f0e694294c7170532f66ee7fc809253e43fd4f71ebdc5d518c2a666",
+      "tests": 7
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "d85e43b809964177f14932b35613a6e530aceb55d2845d90f5bd700abd127b0a",
+        "solution/solution.py": "ad4998f9917608b3f480304d9e08b440647709a800ac8194112b410c051be6d5",
+        "task.toml": "c9a5dfacbbc8f58505f099bf85ea6db6e9bda68b9d3a2281b502b8063f2efbd1",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "4d2b7f6660bc492e1f5c7251cc11abe126ef2688f0bf9b2a588867608801e998"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0059",
+      "shape": "fcf410b99751b292357db53396a9c3e9dfb1ebdbc4fe0b7e475b925603790703",
+      "task_sha256": "eacf56f437ab6698183c68cfba099335acad1cbb1c73f37705c52d43736b5dec",
+      "tests": 5
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "71b59e006d65bb4b79fd6f2e725d276fce951208c7ff6dabf01d8b1cbd662d34",
+        "solution/solution.py": "a08f4dbeafa584fb02d0a117e136822c8c9fc5b84dfabae7457b25d8d0fbc27a",
+        "task.toml": "8f137da40bebcb31ed54de0aa9bc5e3f338c2b6b66dd56ac9c8f5b291aaf126c",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "63292295b4cf74de3acc40bafe53e9cb63863a769da1b1558a80b697778d08e9"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0204",
+      "shape": "f041652819eba54839de2f84d39612c109367d42fba33e1f60d10c452deb0615",
+      "task_sha256": "766a9773961b4439886b20baec04d5bc9c55a83cdb3a618b3bfb69377343cdec",
+      "tests": 6
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "75601e37ae28b784f65ee6046f9016f0a35413b94470e7944d9bcb79d39d28ca",
+        "solution/solution.py": "ae272b095b4ddd1949eaab4dabde4ce6d0a1675bbeaf5b6c1742602aeb595784",
+        "task.toml": "87bdd58dee1d3eb438ff9b13f6e2bb39a2e6b26366b43a2729c3f0c19ee52eec",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "ccb09a5844af426adbf8c434eb1533c063023cc207ab97b57084365a764aea53"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0160",
+      "shape": "1c284ba4e05ab886f07aaef5a5f7dc1b6f7d48e0cf96aa9bfd1eb08dff31a7e8",
+      "task_sha256": "0aea2dd1c98683d0577389314ac9355eb0a2d90d74cb0a0f140f9017b4f2329f",
+      "tests": 6
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "86bf8ce64c56c5e668b22740ef84dfd491ec3a0e057a2cf1114acc17f7d85645",
+        "solution/solution.py": "7ed2679f3c28a337f1dfd7ea985fd0600454dc52d65c2932d6f2074edffb44a3",
+        "task.toml": "5fa6dcfd90406df00830343aaabfffa11a97c68a6190c8200758eac35b9b18ef",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "43b6da02e9abfc0373be7b15f76ac93cf30d707985e153f7eb335da2c9c1b57f"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0214",
+      "shape": "b85af3cfa7b4a08057235ec8eaaca33cb64498cfb09b9f1fd220a9e74f6146ed",
+      "task_sha256": "8e75c5f92a0df4d961dc8dd629efa1b896124f92676470e50b9068e8fedb459d",
+      "tests": 8
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "8a919f68f46426be7ffd2eaf0c8f2a6bf2175a20f087cc7ce859c40c8543169c",
+        "solution/solution.py": "08b59a52613c94f271b330cac07e0b428bdb88bcb242ab68d8c27938764d46ae",
+        "task.toml": "d76322514c98a70b3408a62cc61c35a14d7972d90ef529537de34e908c7561d0",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "3df4d7e07d37b87dd71b8d398dc65432b4b8495c0ce55d7289e8210cd33aeb44"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0285",
+      "shape": "35538ddac698cfd7796b6e7575c19a8a76a4722f4303d70556cbcb763387fa0e",
+      "task_sha256": "2e26f15092a0adecc8502c818c33c5cbc9b6e5030ff409374b6481e77936d7aa",
+      "tests": 5
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "8dd9a3f18e1d21d78d18977b2685d592256712bbdd2852c21df8fbb2295936d5",
+        "solution/solution.py": "b2903045d7b1276d5a38037fb5296994d8de0484a5442e27e2cd932ce58db0cb",
+        "task.toml": "b3dd73973bb814dc1d3efb970fa43351e083f1ffb484c2265c44401a09af6126",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "c56ca8a27e14241bd399c4b01c8aee424c8a356daf4cc7939a8cf3ef8ff88732"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0044",
+      "shape": "ad65ef0c3be76d9d8f328056964a317072768aca86bf730c578191ce99e8cbd5",
+      "task_sha256": "82b07be9b428377f170782b94e7ed5c110b8429fe089b5273daa88fb049cc143",
+      "tests": 8
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "3d86303d9cf595c92a3420f66b930377950be9e38c8522fcbc8ff7b78a92dc85",
+        "solution/solution.py": "dfe41c3ed09da35c928e791ef2911be8e5c3deaddcb906620c596e5633eae02a",
+        "task.toml": "aba0af0d8ca22bc5c56865e47a1edf4b572a2df08e58669abe6475f814320e08",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "966023f83621e8f104993487538c194c9c5507e48637d1a8efc8656a3c3f02d6"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0046",
+      "shape": "448536fc6b7d1ad240bba5e59775051f459b42136c9e324b90eaaf1046bd1e8a",
+      "task_sha256": "7f24115836a3c07448128a1526411d9cea72ecc573403948f21fa6f6e649a8d5",
+      "tests": 6
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "bbaa2825df36f665fc137f6430c00d180e7c1dfd415b75e627a078e388ba1b15",
+        "solution/solution.py": "606b061858b7cdec3132c4bdfd589bda760ae6be0b0009bf03255f318e9a1e34",
+        "task.toml": "fc20c91762db9aa42f00792050c6439ed2e635866776ed223722475bfe2668c2",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "9f24621ae23c9416ab303d8155ea66693d36efdf0f39ccfb1261a00cf1959ef5"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0149",
+      "shape": "e91f2e9331d981dd407da7eae87ced3763177d89e3a45f49d216c95b61df3df4",
+      "task_sha256": "ff616a0f0bb3d78b5b11811db76215259f2ff3a3723f7b6758ddd2ae5f1c229e",
+      "tests": 6
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "b8a1f2d621b5b00370d420ab0719b422f3efe1eaa8beaee3b47029cfb012d605",
+        "solution/solution.py": "ff6b05684d49a9b1f84ee746c424dc90a5dba9f7f0cf3b47b631c8f4f69ed473",
+        "task.toml": "5353be02e81c0754ac73822ac5dd0338ebcfbe05329c231cbfad45d5507ee722",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "e8e7121c87793068fbf55ff40cf91ef6b7450883cbac86991bac798f73bad9a7"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0102",
+      "shape": "a0e27c8c404b0974d5b2dcbe157aa0a7376960bef7cd4fe9bd9d75f00df09a69",
+      "task_sha256": "0b443f55f532728a18da8a23ec0a7a7b3b9b60482c17c84b9eb79a8c368b9639",
+      "tests": 7
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "dd247048c13131da55c878ed948af59021cc4d0fc8864e56c7fd690238178e21",
+        "solution/solution.py": "dc319b847610ce4c3f5fc44a1e40364b120113863f948bf7e5c31249325fff21",
+        "task.toml": "14476ca729b31b00b5b6e2297e5523e3b831f9441a80d2ddab12b4565c08caf6",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "ddeae0fa4c74b1024d9e4690bb5053fff000f84f37ac0d0b5c1f43bb7aa12ae9"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0387",
+      "shape": "cacb427bd10e7f9dc65040a6c51a75e5209627c59a4e19561b55f08474da3632",
+      "task_sha256": "7fc243687ed5a3b31de8fb583b147c863af1aabe068c2b57616057911b8d04bc",
+      "tests": 7
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "71189d505bb59332dee36bf7b9ca1ff40d0d035e8066524a43c2419303b34bed",
+        "solution/solution.py": "2c8bf4256a119fd6275dacd876b08c68f292f8ad186747b8c328d2c888dceba8",
+        "task.toml": "f6cccbefebce600ba1095c768d344ebaaab17d607069ada4b18007951e3ad7bd",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "38bd95195fd7d529f5df2f60a46eba55af9d8fe921883a551a072d001740c177"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0106",
+      "shape": "105ac50ca1ed6fb0799b13a9d425da9c004df80fe83160de76014e0c4450eabe",
+      "task_sha256": "66f599918eecfea4a2f06e9ebd2776376b6c95fd3574461b128e6ada1089488e",
+      "tests": 5
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "404289f94c57b0a53c0948dcb94e3bb4c06addfa51ab69f276cd2c900e5a9a55",
+        "solution/solution.py": "c1367f234eeae5db1a4967db673b68486addb35a13c79db2bed5ac2df7b58119",
+        "task.toml": "2e1ea470f8c91bcb6758b49d0a459f7fce62278419c411ef0738356e177a5174",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "26d6ff854097fa0b8fee980c721808b118355dccac452fe2d97caf968fd1d536"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0499",
+      "shape": "60ad74c0c15b2e7329d3d0b7dc63204916f33dc951261f35e9214298edbadc83",
+      "task_sha256": "47c23477dc1255bcab13a96298e58a712f1d100358ee8a8bd965a191fb593135",
+      "tests": 5
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "4ea9b2bb7f3eb8943f0438ab50b07bc353d5fb2508591d47081d2c74a073981a",
+        "solution/solution.py": "04ba6acf9dca59fbcdee97fe06f48fe47f3c34220a8a731e9abf24968e36fbb7",
+        "task.toml": "a4f47b12866257d289860c82834b48d68c31a2977cf3e4dedaa9d955fdef2806",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "3bce36ac8024962981a252ea0703f7d4314023b6edc2aea168339ed4e5e83514"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0105",
+      "shape": "2e0597f01b7e396c2c14b272d11887a1ace888b223c3eade2585baf6c70ae242",
+      "task_sha256": "bb0b2eabed1d08b3c513c27fdea5cef1e645a1fae397a5e30fd4ed918a28a529",
+      "tests": 7
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "e2c0019a9064fb15b9a8041ffdad12d4830941fc6d3cfd78caa573c159e29ad8",
+        "solution/solution.py": "2889de053d6b59366f7cbf57212f3d244e264c96685aa113f702e1e0197e7f39",
+        "task.toml": "77c069694e5fbb49d33a011eee4f1c7a7a5afe6190b90c61b2586c38a4f4b4c4",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "b74e9ea6f580240e7caeba9d7483a6bcdd06713b4507fd2910235543f0b043a7"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0139",
+      "shape": "31b163d0a91a7627e09a324a7074a35cabe364ea55bb304c3f2cc36135d73ad8",
+      "task_sha256": "35c053b8fd10100d9022beaaab9ac3368797032cd7043aa37ac4b73b0eeea377",
+      "tests": 6
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "7b9c6a64c9cc61ad8a3c575725a5d7d606d843dfe50ac46ff0e7d584b0ca2469",
+        "solution/solution.py": "685d7086cf90df286299ed97fb81233b64f66c86f50b6021a45cbbbb11c0cddf",
+        "task.toml": "39098d93acd99a4c68207fbe0266831e4e72ee028fd85e5794535c085a1fe096",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "2c214462c441a4f4261fd381c75b1a70aefed556073377af4389e469429072b5"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0366",
+      "shape": "77d1a70c9f5d06acf8bd560c96013bc09961b63eee5cc0ad80ec384134a3fb73",
+      "task_sha256": "c6694d2c6d3038434c1f122ac15a5a1041b09f18157f45e52a588a26d2ad27fb",
+      "tests": 5
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "d53a219fd16edc49e6c377e26df4022ac4be513c6c78621dd832639a16335831",
+        "solution/solution.py": "d462adab01151992cf664b0be3816131fa24bd284283c96a4f99d8cc0cbd4b6e",
+        "task.toml": "6df5ea088ea1a23be240ceb79b7a93a9e77272c701cef0aff1abd496ecf98971",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "f198587217ae1f9b129e07a7de61375b950a529d05223b30bf214a4e68f35f89"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0239",
+      "shape": "323b1336e30f6d3367b91ee234c4fae6914e37f1ad4ac0fd64c6a62706ecde0e",
+      "task_sha256": "97aa86b89bf11a7a256ce93562988f25f9569afb0c74f525ea61d4a05a5c6711",
+      "tests": 11
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "5ee2fb4cde1ae24a3d9186b598cacebdc51e21faced1700cdaf7c9fcfe776661",
+        "solution/solution.py": "5b3574f09bf991aa53ffd9e32de3152a9e7f7c6e3010050960024972a2ef17c9",
+        "task.toml": "520bbd46ee952f96ae0508ca11287184c7557e387391d9f0b043fb40c0733a9f",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "c089e0205ba3a518196e52e0748cf422a623d74bb6053a366111cbdbc638fc07"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0319",
+      "shape": "0926fc7b554202c7c0d77097e9257a5d3e015a744673811d296117d391d8b5f3",
+      "task_sha256": "7f59080d8c749bdfe6248ae9f4f94ecd5d63e786e93e3f6844eeae97c9a2673b",
+      "tests": 6
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "c7aac98b8a8beb4a237009b5140ed878871138af526ca1e9b8312d6691aa1caa",
+        "solution/solution.py": "08a1d6f1447f2d662c2e55d238d95b2d4e19dee4ee4097ea42fbf7b88a1a3bc9",
+        "task.toml": "b14389163e93a621f916017fca7ce6c278da37663b13bac9b642812d301f6fb4",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "6d236a5e9c313aa8834a96a3c523a40f2c053348fe495a1fb728570d106068e3"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0234",
+      "shape": "c6c06dd47f9e7a9475301ec415aef12b974c6b1a4fb781fe61b7fe9f7ae0145f",
+      "task_sha256": "8a3794b1359154f66a70e01894af903e199697398bfc3b5bb4ced9b21c6a1186",
+      "tests": 7
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "0872e519578394d1bb1596a3a010d15e5a483cc374d9b355b023419ea02b80b8",
+        "solution/solution.py": "df44e7829d546eaaf8dce314aca85b4daeda69f0ae5b4748418bacacf57bc081",
+        "task.toml": "05173d20a38ac32a8d90f6622c93d79b39db299866b30bc35bbc96a86d8426f8",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "afee2d5b815645dfdf858a340b2dbf7796c5d5aef3c37731eb7b8559acafa36b"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0440",
+      "shape": "3a6aa6c563173d3b70ade86c43172b3c1a45eceda35e67b4b5c57daf11377b9c",
+      "task_sha256": "39797a2bfb67de4ce76082d498cba6c7a473f6235e6685f73450f7940dbf38af",
+      "tests": 7
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "34b8db1f6720223eaf023bc33b2f5f4430fa0c4f44c7c94545adef2c05fc2e20",
+        "solution/solution.py": "ae3818dac68001c258b10daee99615b61572b277907b2ce2c20968b12f2ead9c",
+        "task.toml": "f1d0b907c717cb0f55bf10a6dabb1e5bde534b8678ca7f6ea6a35b82c217eade",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "f1c0e0077518cf10cc2fcc575fcd24bfd63d33d9eb0210d33b7b723f85d96f3a"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0073",
+      "shape": "66e94aed4af5eb84867e4dc0762229243c46163bc95c2729e055eb62735e1f5b",
+      "task_sha256": "fb909bcd77930c07141565e0027747f95f140f9ad474771cd88027ec1a709dd8",
+      "tests": 5
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "1e2529e3d900b132153d6753e8d688f80524be8b28798f0e428f6cd349b91519",
+        "solution/solution.py": "9ce7e81e4b7ae0f868e8c5c21d41b8a656c3b0968a56c148b6e77311bc18d6d4",
+        "task.toml": "8411a604000fedfd172d0065e8d294bf110c341854c678862c4301af5b0525bc",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "a5ec617ce73e7d5622bf33491383b8eebb0e037aa92b65a73072a7959c4a6ea4"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0358",
+      "shape": "7f5bd8f486d2f1c3778afd136f09acd5f034920a9c0e54da8381e22dc9a37795",
+      "task_sha256": "55499b05b245e1f001e49414c3b804c31b0d878d1450ff55d9e80dedd7aa53db",
+      "tests": 5
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "0a912be335ed9fefb73906681423a218ead5dcac10f741964749c67dd9358828",
+        "solution/solution.py": "ab46a836848d6e1cf7f8f1a645a915acd9356fcc3cfd6a173bec60be1dd427e5",
+        "task.toml": "43df1786952755babacc536645cc436a37c8ddf0e49e6fa357dcd41554e5cb01",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "885acffae75585bdd8affc3eb1f64f3f7ce7fd51d50651f0d424122aac3b8340"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0360",
+      "shape": "1d9bd598e4304136c8e3e8fce7919614aa630d1d8a095c871d890ce0f1df4fce",
+      "task_sha256": "445d52d49e056da3a3e34c9f505e02d2925517d62568e3c6a51fe3dcaaa7fd55",
+      "tests": 6
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "48b65e295a77019338981e7d74e1cfc78c2d89a7b658321e64c5b32e34a35ad3",
+        "solution/solution.py": "f729764bc1f566c71a91919740bea41de66e3289253b8b93c0679eda7e0d5b88",
+        "task.toml": "2cdcee0324be3200f6f27431ab82cf605f63cf9435ddd94961c91773fe0c8504",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "59fc0bc66c2075fd73f4f5ffcc2b80a53744f60a38a7981cb5c0b541a2a23e63"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0028",
+      "shape": "5586c617b818b881318b6f2bb7607a12a485fa694ad4a2d06339e6b3a8795909",
+      "task_sha256": "755883670bf3521ae081490162b66ab25b37527870578b1a5d6b031c81263539",
+      "tests": 5
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "fd598de4916e229e28b0a2531fc2acdedeb28e138b0592840b7efd91c7ffbbc3",
+        "solution/solution.py": "59da0fa188a17f1e03aec4fd5c7736a571ad4f6ddf96cda9be771ee27faffc63",
+        "task.toml": "2f3fdf1f07bc3951c10d7d941cb40323cfe660918240c17cf2bb56435e5d96d9",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "cf72e00f861c6b4bb2b15585e34a9e5feeab3234d3cffac3ae1fc37f3b313f51"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0168",
+      "shape": "87861a87c49c66949cbec5d9d7ef01ab4a3a1f6d4e50550cde0880bb6d5bbec9",
+      "task_sha256": "960e2a5328befaf7156079341ca45ae9753d0c3c54a190d28674dd99a674381b",
+      "tests": 7
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "4954f0038459937c4d4113646f4a363451321693616c85064b57d9d9fe682b76",
+        "solution/solution.py": "ed047d5a3e8baa2b6fc0e01513da225efd90fa479b1ae507a49ebfe05891d3ff",
+        "task.toml": "0fc05c33dabac3a7c43b46456772b6c979bcca2dee7cb0ca3db466ca0abb4caa",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "999bb26de69295713e7bf2b6495f12a51be4a0833e159f9d2ab9b1561550a2b5"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0381",
+      "shape": "03c7101c5d9fb8faeb5a291d562d904c8ec11cfe8a8e2b36dd1df8c4005fa33f",
+      "task_sha256": "b908df32885b3674a56a55cd918b96dbc17ed616637139ce3dcc8e7676c4f09e",
+      "tests": 8
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "91c77bd84bf3b86a8d780eefa90cd75cde2930cf14b7b19b1b08a9e351aafad2",
+        "solution/solution.py": "88d6c5ec78be016d225f77f234554b94325c3f19e89df28bac6a85c39578c7bf",
+        "task.toml": "ca5c04e759915eb04aacc7351764b33456922b7fbdf94a37b1a01de66456cb10",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "f9a1f878ed3ef3fabc234740df2f748a3b8794c629d8d8bcfa32d4691d52846d"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0135",
+      "shape": "e4c841d57b2ea33daa8594860f83a34b06b63b157d18ae6cc39d1261d569411c",
+      "task_sha256": "df090e64fd3b415bc164d4e3b7a83bc4458f87b5e38507496385127420e8e933",
+      "tests": 7
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "894774359b59b7f87522119e2776314b2b3eeefb9ba53b605356e8416ad57fb6",
+        "solution/solution.py": "90e6f4101a630eab04ac70bcc01071780a1bd32e043eff446e75f780a477cc14",
+        "task.toml": "29ef4a5283f01a5b2e5444595379fd90734898eeb487c931f6eb6f9ae84660fe",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "897e888a0324949eaee777d4b56c996d09c08ef4d8ca46141844fd095b179e82"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0213",
+      "shape": "287bdb92440308a8c588a6c14aa5743a874b1482831906e16e869d3eea6996eb",
+      "task_sha256": "c205cc733b35bb1e0ae4b9be95011de6ad01d3737f81069d90fc8d33b14553b1",
+      "tests": 6
+    },
+    {
+      "family": "unitsyn",
+      "files": {
+        "environment/Dockerfile": "3c7138b002df0536dfed122e4e41be1bbbd07f9ae8e33c1d9efe29be698f1a06",
+        "instruction.md": "f87c78a31714e4d510af02f3d5ec60e6a96517faac3fd207c730ac724b25727c",
+        "solution/solution.py": "f9aefc2f5154cdfedcf0e38ef569a4cb952505ae7560076e75dff2ba0f879e27",
+        "task.toml": "61f3dbaeabff68eaec8148f02e9c6cda661a8ae09cb4df129b1ff643efa74440",
+        "tests/test.sh": "e590fb8d6e1a76f60fe52f1f650b1624d8300b83bff897b59fb5e2b86f22a4f3",
+        "tests/test_solution.py": "1bef75aac8ac856fc84a8a31cfd3f306df0a89d8ddf6509d4fee7f94806dbd80"
+      },
+      "id": "tasktrove-exp-rpt-unitsyn-python-v3-unitsyn-python-0251",
+      "shape": "351926322dc4bdc384864b85ba32f6a744cba0d58c1074611038c43f9afb9938",
+      "task_sha256": "b65152c41ba092aefb6da98948725ec608835b9075b9ada535adb8520c9c814c",
+      "tests": 7
+    }
+  ]
+}
