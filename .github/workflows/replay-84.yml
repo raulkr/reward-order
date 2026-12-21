@@ -1,0 +1,33 @@
+name: Regrade 84 archived attempts
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    strategy:
+      fail-fast: false
+      matrix:
+        task: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install archive client and pull pinned DuckDB image
+        run: |
+          python3 -m venv "$RUNNER_TEMP/env"
+          "$RUNNER_TEMP/env/bin/python" -m pip install --quiet httpx==0.28.1
+          docker pull ghcr.io/snowflake-labs/data-eng-bench-base@sha256:44ba3dcf5690da2752aa8c0874ffe4c73b124ca0b61b8979b93fe2eb4643b5ca
+      - name: Reconstruct and score six attempts on both verifiers
+        env:
+          INDEX: ${{ matrix.task }}
+        run: |
+          "$RUNNER_TEMP/env/bin/python" -EsB audits/replay-84/hosted.py "$RUNNER_TEMP/private" "$INDEX"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: task-${{ matrix.task }}
+          path: ${{ runner.temp }}/private/observations.json
+          if-no-files-found: error
+          retention-days: 14

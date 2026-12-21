@@ -1,0 +1,36 @@
+[
+  {
+    "submission": 10,
+    "agent": "jitto-build",
+    "agent_version": "2.1.280",
+    "model_name": "anthropic/claude-opus-5-5",
+    "reasoning_effort": "high",
+    "jobs": [
+      "https://hub.harborframework.com/jobs/25ff6e7a-0599-4e46-a3a4-895a2061b5d4",
+      "https://hub.harborframework.com/jobs/ea38e2de-20e3-4c67-a301-cc9a9cc0e1c3",
+      "https://hub.harborframework.com/jobs/d944c515-459b-4a60-b103-7bca1d2f3db3",
+      "https://hub.harborframework.com/jobs/7f4329f0-4d29-4fbc-a337-eb1754ae768e",
+      "https://hub.harborframework.com/jobs/1841283f-947a-4d3e-89a6-ea8b53c8c49a",
+      "https://hub.harborframework.com/jobs/782ba1ec-a313-43dd-b04d-624bdc71ca5b",
+      "https://hub.harborframework.com/jobs/b2acdc90-2aca-41a8-b590-c1e27a99ca4d",
+      "https://hub.harborframework.com/jobs/f9793306-407d-4d8e-827a-b0103e70bcf2",
+      "https://hub.harborframework.com/jobs/1ac7edd0-9a2b-4d46-97d4-50cba20a9871",
+      "https://hub.harborframework.com/jobs/08332e55-149e-4471-8bba-0f013925fe23",
+      "https://hub.harborframework.com/jobs/deb1c2e8-241a-4167-987c-321d63481480",
+      "https://hub.harborframework.com/jobs/1306f1f5-55a6-4088-8942-8a23cb2a9c0d",
+      "https://hub.harborframework.com/jobs/0f9747c1-023b-432a-8910-81bb2ddfa04d"
+    ]
+  },
+  {
+    "submission": 20,
+    "agent": "data-agent",
+    "agent_version": "ea740b5f529929d80ffa129c6911014487a5fbbb",
+    "model_name": "deepseek/deepseek-flash",
+    "reasoning_effort": null,
+    "jobs": [
+      "https://hub.harborframework.com/jobs/c48c4770-5f30-4895-8562-777e04fe5ea4",
+      "https://hub.harborframework.com/jobs/cbf09bac-f91b-4137-a93e-86d3b921f3cc",
+      "https://hub.harborframework.com/jobs/43974998-79e4-4eef-80f0-1fb69c3aa7cd"
+    ]
+  }
+]
