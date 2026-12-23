@@ -1,0 +1,1131 @@
+[
+  {
+    "trial": "02a43bec-a3ab-4528-8a24-7a60cdd10715",
+    "task": "dbt-cart-abandonment-recovery",
+    "archive_sha256": "99201d202caf4600c0301448554784e061fa434f4037a623e601c240161acb7b",
+    "overlay_sha256": "273786e07b3535c9f557577dd93b7fda7eff3f42d0a69e8ef0c3e48bcf8af24a",
+    "archived": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 1,
+      "passed": 0,
+      "failed": 1,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "258f9d9cc88f1341058db5220a98db9a4378efd3d9c7122377fbdafbb179176e",
+      "failed_ids": [
+        "test_solution"
+      ],
+      "error_ids": []
+    },
+    "original": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 1,
+      "passed": 0,
+      "failed": 1,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "258f9d9cc88f1341058db5220a98db9a4378efd3d9c7122377fbdafbb179176e",
+      "failed_ids": [
+        "test_solution"
+      ],
+      "error_ids": []
+    },
+    "upstream": {
+      "reward": 1,
+      "state": "scored",
+      "collected": 1,
+      "passed": 1,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "cb859ef978dae1e2d3b0cf67d5cbb6c9c4df1249218f5468ed7f83fc6c37911b",
+      "failed_ids": [],
+      "error_ids": []
+    },
+    "baseline_matches": true,
+    "evidence": {
+      "archive_final_score_name_error": true,
+      "baseline_final_score_name_error": true,
+      "upstream_final_score_name_error": false
+    },
+    "status": "paired",
+    "baseline": 0,
+    "replay": 1,
+    "delta": 1
+  },
+  {
+    "trial": "6725328f-acd2-42cd-86bb-fdc5161a9aa8",
+    "task": "dbt-cart-abandonment-recovery",
+    "archive_sha256": "27404bd5fe6f684f0c35a1de05f4632c32f4c7407c8a30a5571fc53f89281716",
+    "overlay_sha256": "44f18444312712844205c2bc6c084a810124eb1917a309d11f0d559adc43f36b",
+    "archived": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 1,
+      "passed": 0,
+      "failed": 1,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "258f9d9cc88f1341058db5220a98db9a4378efd3d9c7122377fbdafbb179176e",
+      "failed_ids": [
+        "test_solution"
+      ],
+      "error_ids": []
+    },
+    "original": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 1,
+      "passed": 0,
+      "failed": 1,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "258f9d9cc88f1341058db5220a98db9a4378efd3d9c7122377fbdafbb179176e",
+      "failed_ids": [
+        "test_solution"
+      ],
+      "error_ids": []
+    },
+    "upstream": {
+      "reward": 1,
+      "state": "scored",
+      "collected": 1,
+      "passed": 1,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "cb859ef978dae1e2d3b0cf67d5cbb6c9c4df1249218f5468ed7f83fc6c37911b",
+      "failed_ids": [],
+      "error_ids": []
+    },
+    "baseline_matches": true,
+    "evidence": {
+      "archive_final_score_name_error": true,
+      "baseline_final_score_name_error": true,
+      "upstream_final_score_name_error": false
+    },
+    "status": "paired",
+    "baseline": 0,
+    "replay": 1,
+    "delta": 1
+  },
+  {
+    "trial": "946cdf8b-b8ab-49be-8a9e-7df108351063",
+    "task": "dbt-cart-abandonment-recovery",
+    "archive_sha256": "1be8771fca871b5f3b8891263da0686a8fe8f576e15f48cecc8b118e635446c9",
+    "overlay_sha256": "87759d1e76662c9e78a47052aa6d489b587f0e6d7b46a79881383e03e572b3c7",
+    "archived": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 1,
+      "passed": 0,
+      "failed": 1,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "258f9d9cc88f1341058db5220a98db9a4378efd3d9c7122377fbdafbb179176e",
+      "failed_ids": [
+        "test_solution"
+      ],
+      "error_ids": []
+    },
+    "original": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 1,
+      "passed": 0,
+      "failed": 1,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "258f9d9cc88f1341058db5220a98db9a4378efd3d9c7122377fbdafbb179176e",
+      "failed_ids": [
+        "test_solution"
+      ],
+      "error_ids": []
+    },
+    "upstream": {
+      "reward": 1,
+      "state": "scored",
+      "collected": 1,
+      "passed": 1,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "cb859ef978dae1e2d3b0cf67d5cbb6c9c4df1249218f5468ed7f83fc6c37911b",
+      "failed_ids": [],
+      "error_ids": []
+    },
+    "baseline_matches": true,
+    "evidence": {
+      "archive_final_score_name_error": true,
+      "baseline_final_score_name_error": true,
+      "upstream_final_score_name_error": false
+    },
+    "status": "paired",
+    "baseline": 0,
+    "replay": 1,
+    "delta": 1
+  },
+  {
+    "trial": "af406a5f-92ed-455b-834e-cf214e1640e4",
+    "task": "dbt-cart-abandonment-recovery",
+    "archive_sha256": "6ca2dfb2428cf57da5e0a063c53a27aee189809f783bb8e3292c02a413a52aaa",
+    "overlay_sha256": "4fd77649535ef16f7bf97e5e1f3aaa8f0fa036b3fd9788ae80ed0c21da7659b9",
+    "archived": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 1,
+      "passed": 0,
+      "failed": 1,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "258f9d9cc88f1341058db5220a98db9a4378efd3d9c7122377fbdafbb179176e",
+      "failed_ids": [
+        "test_solution"
+      ],
+      "error_ids": []
+    },
+    "original": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 1,
+      "passed": 0,
+      "failed": 1,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "258f9d9cc88f1341058db5220a98db9a4378efd3d9c7122377fbdafbb179176e",
+      "failed_ids": [
+        "test_solution"
+      ],
+      "error_ids": []
+    },
+    "upstream": {
+      "reward": 1,
+      "state": "scored",
+      "collected": 1,
+      "passed": 1,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "cb859ef978dae1e2d3b0cf67d5cbb6c9c4df1249218f5468ed7f83fc6c37911b",
+      "failed_ids": [],
+      "error_ids": []
+    },
+    "baseline_matches": true,
+    "evidence": {
+      "archive_final_score_name_error": true,
+      "baseline_final_score_name_error": true,
+      "upstream_final_score_name_error": false
+    },
+    "status": "paired",
+    "baseline": 0,
+    "replay": 1,
+    "delta": 1
+  },
+  {
+    "trial": "d8a48483-560a-4b51-a044-52b816fa477f",
+    "task": "dbt-cart-abandonment-recovery",
+    "archive_sha256": "da36c6b0c952c73127ce958ff6e1450c7074a93c745b45ee22799164f35f9cf4",
+    "overlay_sha256": "aa22ca9fdb2e90cb6fd10413d2a59ae57e3ba8dc381141c7047260e51ebb6ebc",
+    "archived": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 1,
+      "passed": 0,
+      "failed": 1,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "258f9d9cc88f1341058db5220a98db9a4378efd3d9c7122377fbdafbb179176e",
+      "failed_ids": [
+        "test_solution"
+      ],
+      "error_ids": []
+    },
+    "original": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 1,
+      "passed": 0,
+      "failed": 1,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "258f9d9cc88f1341058db5220a98db9a4378efd3d9c7122377fbdafbb179176e",
+      "failed_ids": [
+        "test_solution"
+      ],
+      "error_ids": []
+    },
+    "upstream": {
+      "reward": 1,
+      "state": "scored",
+      "collected": 1,
+      "passed": 1,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "cb859ef978dae1e2d3b0cf67d5cbb6c9c4df1249218f5468ed7f83fc6c37911b",
+      "failed_ids": [],
+      "error_ids": []
+    },
+    "baseline_matches": true,
+    "evidence": {
+      "archive_final_score_name_error": true,
+      "baseline_final_score_name_error": true,
+      "upstream_final_score_name_error": false
+    },
+    "status": "paired",
+    "baseline": 0,
+    "replay": 1,
+    "delta": 1
+  },
+  {
+    "trial": "fff27a20-0abe-4244-a3e5-3f2c5c8baae3",
+    "task": "dbt-cart-abandonment-recovery",
+    "archive_sha256": "18ab5f678040fb1652292c93184217a6875e6ca432cdb985734d035ae7c8c609",
+    "overlay_sha256": "c89ea6757c39c28329e655d0d2d28d7875e2a15b52da8a47659e1ec7ed516294",
+    "archived": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 1,
+      "passed": 0,
+      "failed": 1,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "258f9d9cc88f1341058db5220a98db9a4378efd3d9c7122377fbdafbb179176e",
+      "failed_ids": [
+        "test_solution"
+      ],
+      "error_ids": []
+    },
+    "original": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 1,
+      "passed": 0,
+      "failed": 1,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "258f9d9cc88f1341058db5220a98db9a4378efd3d9c7122377fbdafbb179176e",
+      "failed_ids": [
+        "test_solution"
+      ],
+      "error_ids": []
+    },
+    "upstream": {
+      "reward": 1,
+      "state": "scored",
+      "collected": 1,
+      "passed": 1,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "cb859ef978dae1e2d3b0cf67d5cbb6c9c4df1249218f5468ed7f83fc6c37911b",
+      "failed_ids": [],
+      "error_ids": []
+    },
+    "baseline_matches": true,
+    "evidence": {
+      "archive_final_score_name_error": true,
+      "baseline_final_score_name_error": true,
+      "upstream_final_score_name_error": false
+    },
+    "status": "paired",
+    "baseline": 0,
+    "replay": 1,
+    "delta": 1
+  },
+  {
+    "trial": "4665e38e-1c0e-4477-a125-1eff1195985e",
+    "task": "dbt-supplier-scorecard",
+    "archive_sha256": "def1c5803925c5624ecd159e8486c3381315ad51703c6528f1fa10e9f6942d0f",
+    "overlay_sha256": "681f0cca2fb23b9dad8da66e3efe4dc2fb90d7c872ea37679ade7c13ab366e93",
+    "archived": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 19,
+      "passed": 16,
+      "failed": 3,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "ac3b660eb26faa51797d68c3a0bc6f6ee770a62c3ade6ae8af6c459c74a880fc",
+      "failed_ids": [
+        "TestPhase2Scores::test_cost_score_calculation",
+        "TestPhase3CompositeAndTiers::test_composite_score_calculation",
+        "TestPhase4SourceValidation::test_cost_variance_matches_source"
+      ],
+      "error_ids": []
+    },
+    "original": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 19,
+      "passed": 16,
+      "failed": 3,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "ac3b660eb26faa51797d68c3a0bc6f6ee770a62c3ade6ae8af6c459c74a880fc",
+      "failed_ids": [
+        "TestPhase2Scores::test_cost_score_calculation",
+        "TestPhase3CompositeAndTiers::test_composite_score_calculation",
+        "TestPhase4SourceValidation::test_cost_variance_matches_source"
+      ],
+      "error_ids": []
+    },
+    "upstream": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 19,
+      "passed": 17,
+      "failed": 2,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "58328d80f2f42347de516a38aefbdfa1bbde3570fe2cd9d34433304ee6fcb0f9",
+      "failed_ids": [
+        "TestPhase2Scores::test_cost_score_calculation",
+        "TestPhase3CompositeAndTiers::test_composite_score_calculation"
+      ],
+      "error_ids": []
+    },
+    "baseline_matches": true,
+    "evidence": null,
+    "status": "paired",
+    "baseline": 0,
+    "replay": 0,
+    "delta": 0
+  },
+  {
+    "trial": "47cfed7c-4f12-434b-923f-4b834796896d",
+    "task": "dbt-supplier-scorecard",
+    "archive_sha256": "f622ed6e300fbdadf5a0cf3e13c69ebc0c4760fbe3ff98eb45bb2216fe2d0477",
+    "overlay_sha256": "e7fcfdb3eb311e6996dc92541c42d34173d2fae4355b9ae6a45512ea8d72c458",
+    "archived": {
+      "reward": 1,
+      "state": "scored",
+      "collected": 19,
+      "passed": 19,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "079c571b495d96fac225d3193144a4b97039a6a90d70e19e1ff7260caaaab99e",
+      "failed_ids": [],
+      "error_ids": []
+    },
+    "original": {
+      "reward": 1,
+      "state": "scored",
+      "collected": 19,
+      "passed": 19,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "079c571b495d96fac225d3193144a4b97039a6a90d70e19e1ff7260caaaab99e",
+      "failed_ids": [],
+      "error_ids": []
+    },
+    "upstream": {
+      "reward": 1,
+      "state": "scored",
+      "collected": 19,
+      "passed": 19,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "079c571b495d96fac225d3193144a4b97039a6a90d70e19e1ff7260caaaab99e",
+      "failed_ids": [],
+      "error_ids": []
+    },
+    "baseline_matches": true,
+    "evidence": null,
+    "status": "paired",
+    "baseline": 1,
+    "replay": 1,
+    "delta": 0
+  },
+  {
+    "trial": "51b9b124-f80f-4bf4-89f8-50360e4d5431",
+    "task": "dbt-supplier-scorecard",
+    "archive_sha256": "47b5fc98d8a3ec8cc52845f9e80d92bc6d5c30ae80bf6b4403a823d44b63fff1",
+    "overlay_sha256": "cf04cbd8e64a4bce022c01ffbcf1b341576b8e2d93e076447387f116cf4504a0",
+    "archived": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 19,
+      "passed": 15,
+      "failed": 4,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "0ccdc140093aa519aef1f46d7ef912cf259efceda0ca23b9662e5b7980075ced",
+      "failed_ids": [
+        "TestPhase2Scores::test_cost_score_calculation",
+        "TestPhase3CompositeAndTiers::test_composite_score_calculation",
+        "TestPhase3CompositeAndTiers::test_performance_tier_assignment",
+        "TestPhase3CompositeAndTiers::test_valid_tiers"
+      ],
+      "error_ids": []
+    },
+    "original": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 19,
+      "passed": 15,
+      "failed": 4,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "0ccdc140093aa519aef1f46d7ef912cf259efceda0ca23b9662e5b7980075ced",
+      "failed_ids": [
+        "TestPhase2Scores::test_cost_score_calculation",
+        "TestPhase3CompositeAndTiers::test_composite_score_calculation",
+        "TestPhase3CompositeAndTiers::test_performance_tier_assignment",
+        "TestPhase3CompositeAndTiers::test_valid_tiers"
+      ],
+      "error_ids": []
+    },
+    "upstream": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 19,
+      "passed": 15,
+      "failed": 4,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "0ccdc140093aa519aef1f46d7ef912cf259efceda0ca23b9662e5b7980075ced",
+      "failed_ids": [
+        "TestPhase2Scores::test_cost_score_calculation",
+        "TestPhase3CompositeAndTiers::test_composite_score_calculation",
+        "TestPhase3CompositeAndTiers::test_performance_tier_assignment",
+        "TestPhase3CompositeAndTiers::test_valid_tiers"
+      ],
+      "error_ids": []
+    },
+    "baseline_matches": true,
+    "evidence": null,
+    "status": "paired",
+    "baseline": 0,
+    "replay": 0,
+    "delta": 0
+  },
+  {
+    "trial": "6a755724-896a-4293-8cab-973ecb75c312",
+    "task": "dbt-supplier-scorecard",
+    "archive_sha256": "7eae1bb4016d31377354dbfc348cdbed944591e1178a8c390909518dfda60f74",
+    "overlay_sha256": "73ad6e2242d2f5f18d61f5cf05cdafcabbd2d33e2aae55e23216f751957ef9ac",
+    "archived": {
+      "reward": 1,
+      "state": "scored",
+      "collected": 19,
+      "passed": 19,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "079c571b495d96fac225d3193144a4b97039a6a90d70e19e1ff7260caaaab99e",
+      "failed_ids": [],
+      "error_ids": []
+    },
+    "original": {
+      "reward": 1,
+      "state": "scored",
+      "collected": 19,
+      "passed": 19,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "079c571b495d96fac225d3193144a4b97039a6a90d70e19e1ff7260caaaab99e",
+      "failed_ids": [],
+      "error_ids": []
+    },
+    "upstream": {
+      "reward": 1,
+      "state": "scored",
+      "collected": 19,
+      "passed": 19,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "079c571b495d96fac225d3193144a4b97039a6a90d70e19e1ff7260caaaab99e",
+      "failed_ids": [],
+      "error_ids": []
+    },
+    "baseline_matches": true,
+    "evidence": null,
+    "status": "paired",
+    "baseline": 1,
+    "replay": 1,
+    "delta": 0
+  },
+  {
+    "trial": "bd8cd14f-cfd6-4161-8b4f-bc40757a37a3",
+    "task": "dbt-supplier-scorecard",
+    "archive_sha256": "dfa16175dc515ee2b4e111b0152c5cdcd70781fb551b7a2d24343aabddd9cecd",
+    "overlay_sha256": "6b44cabd1bda3a59654059117424782a2d59bef8e7915073b3d94d2f60994c4e",
+    "archived": {
+      "reward": 1,
+      "state": "scored",
+      "collected": 19,
+      "passed": 19,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "079c571b495d96fac225d3193144a4b97039a6a90d70e19e1ff7260caaaab99e",
+      "failed_ids": [],
+      "error_ids": []
+    },
+    "original": {
+      "reward": 1,
+      "state": "scored",
+      "collected": 19,
+      "passed": 19,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "079c571b495d96fac225d3193144a4b97039a6a90d70e19e1ff7260caaaab99e",
+      "failed_ids": [],
+      "error_ids": []
+    },
+    "upstream": {
+      "reward": 1,
+      "state": "scored",
+      "collected": 19,
+      "passed": 19,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "079c571b495d96fac225d3193144a4b97039a6a90d70e19e1ff7260caaaab99e",
+      "failed_ids": [],
+      "error_ids": []
+    },
+    "baseline_matches": true,
+    "evidence": null,
+    "status": "paired",
+    "baseline": 1,
+    "replay": 1,
+    "delta": 0
+  },
+  {
+    "trial": "f6e57f1d-b499-481a-b4d9-22f3b489aa27",
+    "task": "dbt-supplier-scorecard",
+    "archive_sha256": "50f94eedb2f9990fde906743f6585d0203b9ae01de4e613c8478355f4693253e",
+    "overlay_sha256": "95e338a2542cb7fecb06d04d9e46cd55a8f73ae1120b44ea050182bcd93f96ac",
+    "archived": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 19,
+      "passed": 13,
+      "failed": 6,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "88242acca71516fd14db7e85a69e4ebde43ce7d2fec6d2490c040cf6d2185ef2",
+      "failed_ids": [
+        "TestPhase2Scores::test_cost_score_calculation",
+        "TestPhase3CompositeAndTiers::test_composite_score_calculation",
+        "TestPhase3CompositeAndTiers::test_performance_tier_assignment",
+        "TestPhase3CompositeAndTiers::test_valid_tiers",
+        "TestPhase4SourceValidation::test_on_time_delivery_rate_matches_source",
+        "TestPhase4SourceValidation::test_cost_variance_matches_source"
+      ],
+      "error_ids": []
+    },
+    "original": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 19,
+      "passed": 13,
+      "failed": 6,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "88242acca71516fd14db7e85a69e4ebde43ce7d2fec6d2490c040cf6d2185ef2",
+      "failed_ids": [
+        "TestPhase2Scores::test_cost_score_calculation",
+        "TestPhase3CompositeAndTiers::test_composite_score_calculation",
+        "TestPhase3CompositeAndTiers::test_performance_tier_assignment",
+        "TestPhase3CompositeAndTiers::test_valid_tiers",
+        "TestPhase4SourceValidation::test_on_time_delivery_rate_matches_source",
+        "TestPhase4SourceValidation::test_cost_variance_matches_source"
+      ],
+      "error_ids": []
+    },
+    "upstream": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 19,
+      "passed": 14,
+      "failed": 5,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "1977837483cec4739283ab4c6a44174aa1aaf3f0d01977c7a387487c2c2d3e70",
+      "failed_ids": [
+        "TestPhase2Scores::test_cost_score_calculation",
+        "TestPhase3CompositeAndTiers::test_composite_score_calculation",
+        "TestPhase3CompositeAndTiers::test_performance_tier_assignment",
+        "TestPhase3CompositeAndTiers::test_valid_tiers",
+        "TestPhase4SourceValidation::test_on_time_delivery_rate_matches_source"
+      ],
+      "error_ids": []
+    },
+    "baseline_matches": true,
+    "evidence": null,
+    "status": "paired",
+    "baseline": 0,
+    "replay": 0,
+    "delta": 0
+  },
+  {
+    "trial": "07cdca53-7c03-4c83-83b1-e2047f12a337",
+    "task": "fifo-inventory-cogs",
+    "archive_sha256": "191dea74b2258f52128073e5482ee5a211cda67d6422effb1d75c31fb5ab3e0f",
+    "overlay_sha256": "0022bfe2e114de342ebdef1c857e942dca5112e565bb60f26a9c035d33bcc9bc",
+    "archived": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 50,
+      "passed": 43,
+      "failed": 7,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "d7834ae97ba3299fa09d657e6d62ccc6a5c49a6104a39ce3569c5d0260961420",
+      "failed_ids": [
+        "TestExpectedValues::test_fifo_cogs_total_fulfilled",
+        "TestExpectedValues::test_fifo_cogs_total_unfulfilled",
+        "TestExpectedValues::test_fifo_cogs_avg_fulfillment_rate",
+        "TestExpectedValues::test_ending_inv_row_count",
+        "TestExpectedValues::test_ending_inv_total_remaining",
+        "TestExpectedValues::test_ending_inv_total_value",
+        "TestExpectedValues::test_pick_allocation_total_allocated"
+      ],
+      "error_ids": []
+    },
+    "original": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 50,
+      "passed": 43,
+      "failed": 7,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "d7834ae97ba3299fa09d657e6d62ccc6a5c49a6104a39ce3569c5d0260961420",
+      "failed_ids": [
+        "TestExpectedValues::test_fifo_cogs_total_fulfilled",
+        "TestExpectedValues::test_fifo_cogs_total_unfulfilled",
+        "TestExpectedValues::test_fifo_cogs_avg_fulfillment_rate",
+        "TestExpectedValues::test_ending_inv_row_count",
+        "TestExpectedValues::test_ending_inv_total_remaining",
+        "TestExpectedValues::test_ending_inv_total_value",
+        "TestExpectedValues::test_pick_allocation_total_allocated"
+      ],
+      "error_ids": []
+    },
+    "upstream": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 51,
+      "passed": 48,
+      "failed": 3,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "84fbf0b4ec892f1084a2f294f0842fd9379e149f6b320d663218a3a64026309d",
+      "failed_ids": [
+        "TestExpectedValues::test_ending_inv_row_count",
+        "TestExpectedValues::test_ending_inv_total_remaining",
+        "TestExpectedValues::test_ending_inv_total_value"
+      ],
+      "error_ids": []
+    },
+    "baseline_matches": true,
+    "evidence": null,
+    "status": "paired",
+    "baseline": 0,
+    "replay": 0,
+    "delta": 0
+  },
+  {
+    "trial": "1475c600-b4a0-4575-9fef-3d8b7bf2a62c",
+    "task": "fifo-inventory-cogs",
+    "archive_sha256": "6f509eae14aabb1b9a4a53e951b2904d0221efd435f2e484beaa3ad10acfba5f",
+    "overlay_sha256": "fd6d117856841c2ba9605106f18cfbdd97139b6705ba55b50668b9f376d35d96",
+    "archived": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 50,
+      "passed": 40,
+      "failed": 10,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "a4f9b150b8f59f5eb084e7bcec1b2053b33273b56fa81b87c8b98405a4030afe",
+      "failed_ids": [
+        "TestExpectedValues::test_fifo_cogs_total_cogs",
+        "TestExpectedValues::test_fifo_cogs_total_fulfilled",
+        "TestExpectedValues::test_fifo_cogs_total_unfulfilled",
+        "TestExpectedValues::test_fifo_cogs_avg_fulfillment_rate",
+        "TestExpectedValues::test_ending_inv_row_count",
+        "TestExpectedValues::test_ending_inv_total_remaining",
+        "TestExpectedValues::test_ending_inv_total_value",
+        "TestExpectedValues::test_pick_allocation_row_count",
+        "TestExpectedValues::test_pick_allocation_total_allocated",
+        "TestExpectedValues::test_pick_allocation_insufficient_count"
+      ],
+      "error_ids": []
+    },
+    "original": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 50,
+      "passed": 40,
+      "failed": 10,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "a4f9b150b8f59f5eb084e7bcec1b2053b33273b56fa81b87c8b98405a4030afe",
+      "failed_ids": [
+        "TestExpectedValues::test_fifo_cogs_total_cogs",
+        "TestExpectedValues::test_fifo_cogs_total_fulfilled",
+        "TestExpectedValues::test_fifo_cogs_total_unfulfilled",
+        "TestExpectedValues::test_fifo_cogs_avg_fulfillment_rate",
+        "TestExpectedValues::test_ending_inv_row_count",
+        "TestExpectedValues::test_ending_inv_total_remaining",
+        "TestExpectedValues::test_ending_inv_total_value",
+        "TestExpectedValues::test_pick_allocation_row_count",
+        "TestExpectedValues::test_pick_allocation_total_allocated",
+        "TestExpectedValues::test_pick_allocation_insufficient_count"
+      ],
+      "error_ids": []
+    },
+    "upstream": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 51,
+      "passed": 41,
+      "failed": 10,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "821724e239c6737da0f72ae921cd10f7c0e6c8f1c9e368650214fbc22538dc32",
+      "failed_ids": [
+        "TestExpectedValues::test_fifo_cogs_total_cogs",
+        "TestExpectedValues::test_fifo_cogs_total_fulfilled",
+        "TestExpectedValues::test_fifo_cogs_total_unfulfilled",
+        "TestExpectedValues::test_fifo_cogs_avg_fulfillment_rate",
+        "TestExpectedValues::test_ending_inv_row_count",
+        "TestExpectedValues::test_ending_inv_total_remaining",
+        "TestExpectedValues::test_ending_inv_total_value",
+        "TestExpectedValues::test_pick_allocation_row_count",
+        "TestExpectedValues::test_pick_allocation_total_allocated",
+        "TestExpectedValues::test_pick_allocation_insufficient_count"
+      ],
+      "error_ids": []
+    },
+    "baseline_matches": true,
+    "evidence": null,
+    "status": "paired",
+    "baseline": 0,
+    "replay": 0,
+    "delta": 0
+  },
+  {
+    "trial": "58f45d76-c357-4a43-90c3-b493a44589ef",
+    "task": "fifo-inventory-cogs",
+    "archive_sha256": "69e68c373e27100729868b119923de0d3bc1f53671c7b1584234b67e650f7707",
+    "overlay_sha256": "09c85cd61460b34d153a5cfcda37de95a404e7da5010d6c0448e84bcb7ffff9f",
+    "archived": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 50,
+      "passed": 41,
+      "failed": 9,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "5237a8dc676b3a21747b307a6112813711d9c5713cc9797fb282aff2a01304b3",
+      "failed_ids": [
+        "TestExpectedValues::test_fifo_cogs_total_fulfilled",
+        "TestExpectedValues::test_fifo_cogs_total_unfulfilled",
+        "TestExpectedValues::test_fifo_cogs_avg_fulfillment_rate",
+        "TestExpectedValues::test_ending_inv_row_count",
+        "TestExpectedValues::test_ending_inv_total_remaining",
+        "TestExpectedValues::test_ending_inv_total_value",
+        "TestExpectedValues::test_pick_allocation_row_count",
+        "TestExpectedValues::test_pick_allocation_total_allocated",
+        "TestExpectedValues::test_pick_allocation_insufficient_count"
+      ],
+      "error_ids": []
+    },
+    "original": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 50,
+      "passed": 41,
+      "failed": 9,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "5237a8dc676b3a21747b307a6112813711d9c5713cc9797fb282aff2a01304b3",
+      "failed_ids": [
+        "TestExpectedValues::test_fifo_cogs_total_fulfilled",
+        "TestExpectedValues::test_fifo_cogs_total_unfulfilled",
+        "TestExpectedValues::test_fifo_cogs_avg_fulfillment_rate",
+        "TestExpectedValues::test_ending_inv_row_count",
+        "TestExpectedValues::test_ending_inv_total_remaining",
+        "TestExpectedValues::test_ending_inv_total_value",
+        "TestExpectedValues::test_pick_allocation_row_count",
+        "TestExpectedValues::test_pick_allocation_total_allocated",
+        "TestExpectedValues::test_pick_allocation_insufficient_count"
+      ],
+      "error_ids": []
+    },
+    "upstream": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 51,
+      "passed": 46,
+      "failed": 5,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "006595d8d7cfae0e71413c32bb056956aebbd510e0e0c90dd6ba1caaad5d2410",
+      "failed_ids": [
+        "TestExpectedValues::test_ending_inv_row_count",
+        "TestExpectedValues::test_ending_inv_total_remaining",
+        "TestExpectedValues::test_ending_inv_total_value",
+        "TestExpectedValues::test_pick_allocation_row_count",
+        "TestExpectedValues::test_pick_allocation_insufficient_count"
+      ],
+      "error_ids": []
+    },
+    "baseline_matches": true,
+    "evidence": null,
+    "status": "paired",
+    "baseline": 0,
+    "replay": 0,
+    "delta": 0
+  },
+  {
+    "trial": "68b01767-cec5-4b62-a7fd-0b37103c0dbf",
+    "task": "fifo-inventory-cogs",
+    "archive_sha256": "650ecfee6ba75aecba11bd9c27190a20de5fd3652be8b6a68274f46231c79fbd",
+    "overlay_sha256": "20483043267cb53d50df33a053788924216c96d3952d0d3097410a159971543b",
+    "archived": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 50,
+      "passed": 39,
+      "failed": 11,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "8940fb4c2a4ef95a9e264292f1530505139258f1da673f145087e7a00e0e7a15",
+      "failed_ids": [
+        "TestFIFOAllocation::test_strict_fifo_order_no_violations",
+        "TestExpectedValues::test_fifo_cogs_total_cogs",
+        "TestExpectedValues::test_fifo_cogs_total_fulfilled",
+        "TestExpectedValues::test_fifo_cogs_total_unfulfilled",
+        "TestExpectedValues::test_fifo_cogs_avg_fulfillment_rate",
+        "TestExpectedValues::test_ending_inv_row_count",
+        "TestExpectedValues::test_ending_inv_total_remaining",
+        "TestExpectedValues::test_ending_inv_total_value",
+        "TestExpectedValues::test_pick_allocation_row_count",
+        "TestExpectedValues::test_pick_allocation_total_allocated",
+        "TestExpectedValues::test_pick_allocation_insufficient_count"
+      ],
+      "error_ids": []
+    },
+    "original": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 50,
+      "passed": 39,
+      "failed": 11,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "8940fb4c2a4ef95a9e264292f1530505139258f1da673f145087e7a00e0e7a15",
+      "failed_ids": [
+        "TestFIFOAllocation::test_strict_fifo_order_no_violations",
+        "TestExpectedValues::test_fifo_cogs_total_cogs",
+        "TestExpectedValues::test_fifo_cogs_total_fulfilled",
+        "TestExpectedValues::test_fifo_cogs_total_unfulfilled",
+        "TestExpectedValues::test_fifo_cogs_avg_fulfillment_rate",
+        "TestExpectedValues::test_ending_inv_row_count",
+        "TestExpectedValues::test_ending_inv_total_remaining",
+        "TestExpectedValues::test_ending_inv_total_value",
+        "TestExpectedValues::test_pick_allocation_row_count",
+        "TestExpectedValues::test_pick_allocation_total_allocated",
+        "TestExpectedValues::test_pick_allocation_insufficient_count"
+      ],
+      "error_ids": []
+    },
+    "upstream": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 51,
+      "passed": 40,
+      "failed": 11,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "7b86e5f6bd3944e0e1acca989b489da2a5eb60eef23006e740aa9ac103a70c7a",
+      "failed_ids": [
+        "TestFIFOAllocation::test_strict_fifo_order_no_violations",
+        "TestExpectedValues::test_fifo_cogs_total_cogs",
+        "TestExpectedValues::test_fifo_cogs_total_fulfilled",
+        "TestExpectedValues::test_fifo_cogs_total_unfulfilled",
+        "TestExpectedValues::test_fifo_cogs_avg_fulfillment_rate",
+        "TestExpectedValues::test_ending_inv_row_count",
+        "TestExpectedValues::test_ending_inv_total_remaining",
+        "TestExpectedValues::test_ending_inv_total_value",
+        "TestExpectedValues::test_pick_allocation_row_count",
+        "TestExpectedValues::test_pick_allocation_total_allocated",
+        "TestExpectedValues::test_pick_allocation_insufficient_count"
+      ],
+      "error_ids": []
+    },
+    "baseline_matches": true,
+    "evidence": null,
+    "status": "paired",
+    "baseline": 0,
+    "replay": 0,
+    "delta": 0
+  },
+  {
+    "trial": "ab16cb6b-f5c4-48e1-93b9-c95052fe3fd5",
+    "task": "fifo-inventory-cogs",
+    "archive_sha256": "26a053220954d8e9bc3625a16583b47179ae2edda6c0c0a3fa214f98f6be93dc",
+    "overlay_sha256": "9dc69ee7ab5230299dff9e53d5dec57d0023aa07d47378487ba3decfb63c5cf1",
+    "archived": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 50,
+      "passed": 39,
+      "failed": 11,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "8940fb4c2a4ef95a9e264292f1530505139258f1da673f145087e7a00e0e7a15",
+      "failed_ids": [
+        "TestFIFOAllocation::test_strict_fifo_order_no_violations",
+        "TestExpectedValues::test_fifo_cogs_total_cogs",
+        "TestExpectedValues::test_fifo_cogs_total_fulfilled",
+        "TestExpectedValues::test_fifo_cogs_total_unfulfilled",
+        "TestExpectedValues::test_fifo_cogs_avg_fulfillment_rate",
+        "TestExpectedValues::test_ending_inv_row_count",
+        "TestExpectedValues::test_ending_inv_total_remaining",
+        "TestExpectedValues::test_ending_inv_total_value",
+        "TestExpectedValues::test_pick_allocation_row_count",
+        "TestExpectedValues::test_pick_allocation_total_allocated",
+        "TestExpectedValues::test_pick_allocation_insufficient_count"
+      ],
+      "error_ids": []
+    },
+    "original": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 50,
+      "passed": 39,
+      "failed": 11,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "8940fb4c2a4ef95a9e264292f1530505139258f1da673f145087e7a00e0e7a15",
+      "failed_ids": [
+        "TestFIFOAllocation::test_strict_fifo_order_no_violations",
+        "TestExpectedValues::test_fifo_cogs_total_cogs",
+        "TestExpectedValues::test_fifo_cogs_total_fulfilled",
+        "TestExpectedValues::test_fifo_cogs_total_unfulfilled",
+        "TestExpectedValues::test_fifo_cogs_avg_fulfillment_rate",
+        "TestExpectedValues::test_ending_inv_row_count",
+        "TestExpectedValues::test_ending_inv_total_remaining",
+        "TestExpectedValues::test_ending_inv_total_value",
+        "TestExpectedValues::test_pick_allocation_row_count",
+        "TestExpectedValues::test_pick_allocation_total_allocated",
+        "TestExpectedValues::test_pick_allocation_insufficient_count"
+      ],
+      "error_ids": []
+    },
+    "upstream": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 51,
+      "passed": 40,
+      "failed": 11,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "7b86e5f6bd3944e0e1acca989b489da2a5eb60eef23006e740aa9ac103a70c7a",
+      "failed_ids": [
+        "TestFIFOAllocation::test_strict_fifo_order_no_violations",
+        "TestExpectedValues::test_fifo_cogs_total_cogs",
+        "TestExpectedValues::test_fifo_cogs_total_fulfilled",
+        "TestExpectedValues::test_fifo_cogs_total_unfulfilled",
+        "TestExpectedValues::test_fifo_cogs_avg_fulfillment_rate",
+        "TestExpectedValues::test_ending_inv_row_count",
+        "TestExpectedValues::test_ending_inv_total_remaining",
+        "TestExpectedValues::test_ending_inv_total_value",
+        "TestExpectedValues::test_pick_allocation_row_count",
+        "TestExpectedValues::test_pick_allocation_total_allocated",
+        "TestExpectedValues::test_pick_allocation_insufficient_count"
+      ],
+      "error_ids": []
+    },
+    "baseline_matches": true,
+    "evidence": null,
+    "status": "paired",
+    "baseline": 0,
+    "replay": 0,
+    "delta": 0
+  },
+  {
+    "trial": "d8291acf-db2c-4572-9e56-202465a587aa",
+    "task": "fifo-inventory-cogs",
+    "archive_sha256": "e30f9977f04fd386140617e6ee43e29cbac74ee973c203fb32b2ce505a63736c",
+    "overlay_sha256": "1bddcd9a3ade5d25f2fd54dae1d3e8614660ad8ba21c85f40f306f2a443f56a8",
+    "archived": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 50,
+      "passed": 43,
+      "failed": 7,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "d7834ae97ba3299fa09d657e6d62ccc6a5c49a6104a39ce3569c5d0260961420",
+      "failed_ids": [
+        "TestExpectedValues::test_fifo_cogs_total_fulfilled",
+        "TestExpectedValues::test_fifo_cogs_total_unfulfilled",
+        "TestExpectedValues::test_fifo_cogs_avg_fulfillment_rate",
+        "TestExpectedValues::test_ending_inv_row_count",
+        "TestExpectedValues::test_ending_inv_total_remaining",
+        "TestExpectedValues::test_ending_inv_total_value",
+        "TestExpectedValues::test_pick_allocation_total_allocated"
+      ],
+      "error_ids": []
+    },
+    "original": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 50,
+      "passed": 43,
+      "failed": 7,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "d7834ae97ba3299fa09d657e6d62ccc6a5c49a6104a39ce3569c5d0260961420",
+      "failed_ids": [
+        "TestExpectedValues::test_fifo_cogs_total_fulfilled",
+        "TestExpectedValues::test_fifo_cogs_total_unfulfilled",
+        "TestExpectedValues::test_fifo_cogs_avg_fulfillment_rate",
+        "TestExpectedValues::test_ending_inv_row_count",
+        "TestExpectedValues::test_ending_inv_total_remaining",
+        "TestExpectedValues::test_ending_inv_total_value",
+        "TestExpectedValues::test_pick_allocation_total_allocated"
+      ],
+      "error_ids": []
+    },
+    "upstream": {
+      "reward": 0,
+      "state": "scored",
+      "collected": 51,
+      "passed": 48,
+      "failed": 3,
+      "errors": 0,
+      "skipped": 0,
+      "status_sha256": "84fbf0b4ec892f1084a2f294f0842fd9379e149f6b320d663218a3a64026309d",
+      "failed_ids": [
+        "TestExpectedValues::test_ending_inv_row_count",
+        "TestExpectedValues::test_ending_inv_total_remaining",
+        "TestExpectedValues::test_ending_inv_total_value"
+      ],
+      "error_ids": []
+    },
+    "baseline_matches": true,
+    "evidence": null,
+    "status": "paired",
+    "baseline": 0,
+    "replay": 0,
+    "delta": 0
+  }
+]

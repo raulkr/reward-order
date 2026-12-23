@@ -4,7 +4,7 @@ from pathlib import Path
 import argparse
 import json
 import os
-import shutil
+from hashlib import file_digest
 import subprocess
 import sys
 
@@ -43,6 +43,8 @@ def export(rows,cache):
         status='paired'
         if not record['artifact_count']:
             status='no-saved-output'
+        elif record['artifact_count']!=len(tb_replay.INPUTS[r['task']].split()):
+            status='partial-output'
         elif b['score'] is None or h['score'] is None:
             status='replay-error'
         elif b['score']!=r['score']:
@@ -75,6 +77,11 @@ def run(args):
     if args.raw:
         raw=args.raw.resolve()
     fetch_rows(rows,raw,4)
+    archive_pins={r['trial']:r['archive_sha256'] for r in load('archives.json')}
+    for row in rows:
+        with (raw/(row['trial']+'.tgz')).open('rb') as handle:
+            if file_digest(handle,'sha256').hexdigest()!=archive_pins[row['trial']]:
+                raise ValueError('Unexpected archive hash')
     if not args.built:
         py='13' if task in tb_replay.PY13 else '12'
         image=HERE.parent/'terminal-bench-4.1/images'

@@ -1,0 +1,61 @@
+name: Compare an upstream benchmark
+on:
+  workflow_dispatch:
+    inputs:
+      benchmark:
+        type: choice
+        options:
+          - data-eng-bench
+          - terminal-bench-4.0
+          - terminal-bench-2.1
+          - enterprise-2.0
+        required: true
+      revision:
+        description: Optional upstream ref. Leave blank for the default branch.
+        required: false
+        type: string
+      replay:
+        description: Run recognized verifier versions in offline containers
+        type: boolean
+        default: true
+permissions:
+  contents: read
+jobs:
+  impact:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: source
+        env:
+          BENCH: ${{ inputs.benchmark }}
+        run: |
+          case "$BENCH" in
+            data-eng-bench) repo=Snowflake-Labs/data-eng-bench ;;
+            enterprise-2.0) repo=devrev/enterprise-bench ;;
+            terminal-bench-4.0) repo=harbor-framework/terminal-bench ;;
+            terminal-bench-2.1) repo=harbor-framework/terminal-bench-2-1 ;;
+            *) exit 2 ;;
+          esac
+          echo "repo=$repo" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ steps.source.outputs.repo }}
+          ref: ${{ inputs.revision }}
+          path: upstream
+          persist-credentials: false
+          sparse-checkout: tasks
+      - uses: ./integration/upstream
+        id: audit
+        with:
+          benchmark: ${{ inputs.benchmark }}
+          checkout: upstream
+          replay: ${{ inputs.replay }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: grader-impact
+          path: ${{ steps.audit.outputs.report }}
+          retention-days: 14
+          if-no-files-found: error

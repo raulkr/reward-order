@@ -1,0 +1,70 @@
+name: Harbor grader impact
+description: Compare a benchmark Git commit to archived Harbor graders and replay matching outputs.
+inputs:
+  benchmark:
+    description: Choose terminal-bench-4.0, terminal-bench-2.1, data-eng-bench or enterprise-2.0
+    required: true
+  checkout:
+    description: Benchmark checkout relative to the workspace
+    default: '.'
+  commit:
+    description: HEAD or a full commit in the benchmark checkout
+    default: HEAD
+  replay:
+    description: Rerun supported grader pairs in Docker and record local score changes
+    default: 'false'
+outputs:
+  report:
+    description: JSON evidence on the runner
+    value: ${{ steps.compare.outputs.report }}
+  attempts:
+    description: Archived attempts in scope
+    value: ${{ steps.compare.outputs.attempts }}
+  changed-tasks:
+    description: Grader directories with file differences
+    value: ${{ steps.compare.outputs.changed_tasks }}
+  eligible:
+    description: Attempts with matched replay adapters
+    value: ${{ steps.compare.outputs.eligible }}
+  paired:
+    description: Attempts with matching baselines and completed regrades
+    value: ${{ steps.compare.outputs.paired }}
+  gained:
+    description: Local scores from zero to one
+    value: ${{ steps.compare.outputs.gained }}
+  lost:
+    description: Local scores from one to zero
+    value: ${{ steps.compare.outputs.lost }}
+  unpaired:
+    description: Attempted comparisons without matching completed pairs
+    value: ${{ steps.compare.outputs.unpaired }}
+runs:
+  using: composite
+  steps:
+    - id: compare
+      shell: bash
+      env:
+        PROFILE: ${{ inputs.benchmark }}
+        CHECKOUT: ${{ inputs.checkout }}
+        REF: ${{ inputs.commit }}
+        REPLAY: ${{ inputs.replay }}
+      run: |
+        set -euo pipefail
+        umask 077
+        root=$(realpath -e -- "$GITHUB_WORKSPACE/$CHECKOUT")
+        [[ "$root/" == "$GITHUB_WORKSPACE/"* ]] || exit 1
+        work=$(mktemp -d "$RUNNER_TEMP/regrade.XXXXXXXX")
+        args=("$PROFILE" "$root" "$work/impact.json" --ref "$REF")
+        exe=python3
+        case "$REPLAY" in
+          true)
+            python3 -I -m venv "$work/env"
+            exe="$work/env/bin/python"
+            "$exe" -I -m pip install -q httpx==0.28.1
+            args+=(--replay)
+            ;;
+          false) ;;
+          *) exit 2 ;;
+        esac
+        "$exe" -IB "$GITHUB_ACTION_PATH/impact.py" "${args[@]}"
+        echo "report=$work/impact.json" >> "$GITHUB_OUTPUT"

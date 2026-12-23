@@ -1,0 +1,212 @@
+{
+  "eng-l1-a": {
+    "tests/criteria.yaml": "006d2feb6f74aaae299ae243c7cc5d065ebbc6b40af6d71e3d3c120ede59eac8",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "7843f77615b04fc7fd159a3a329a48ec501a6116251efacd8715d762a9b5ece1"
+  },
+  "eng-l1-b": {
+    "tests/criteria.yaml": "ec5fa3651120665d467c84f6789256e3cb1e5c8b73e696ebec6d059443e0295d",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "f674b28edd33b01ae9ec54e6409bbbf065070a630506d9e84f2bec141250f551"
+  },
+  "eng-l1-c": {
+    "tests/criteria.yaml": "c35949d58ca1f269c4e83dbd62c8c166258b6c5f506cb6faded3b2071a364947",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "ba4ae69593f234791b8f964944c99f4c3c52a6c47373f486b9d4647ec12f5e56"
+  },
+  "eng-l1-d": {
+    "tests/criteria.yaml": "6f04aef7fdab53ae972e0da2396e7e87b21ac76dfd72810fccd74d2611c07059",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "b8a964ee44e67972959b67180c98b245dbefdaed5838cd75865026dd3ff51eb8"
+  },
+  "eng-l2-a": {
+    "tests/criteria.yaml": "49cc8bfcb05377ed85e623ada2e022bf8e15dcebf5913edef8d3085f2cc448ce",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "78d88ed0b070fcb0c34e61a076e829912a27be99ba6d78e01940e13466888450"
+  },
+  "eng-l2-b": {
+    "tests/criteria.yaml": "069ca0a64b735b08fb585ac06062fa32050d6d063c37cb6e85c83615a88c28a5",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "7a345a7956895b100b180dfd0e945613ff0ab9ef3ffe2238370ee14cd1dc9732"
+  },
+  "sales-l1-a": {
+    "tests/criteria.yaml": "6d34b4349ed85ffce41ebef5bd3b55c6b7e1892e0befd98767491a99249365cc",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "4b03493096605f65806be747aeb71218efbfb2ca3b0787e8a183ec274279152a"
+  },
+  "sales-l1-b": {
+    "tests/criteria.yaml": "363d0691ceaa5360e4321148f46cd9dd0d5f2f744685e298c95134275eb3f9a0",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "4f287ffec11ee7eb6f9a0f1e1677eb03844d10803dbca43c67e8f6d52c03d984"
+  },
+  "sales-l1-c": {
+    "tests/criteria.yaml": "d444aeb2450bb093f4f7aa4618fa507d64e4ff36b726cdb346f8d3ea0bf67068",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "a78f2905b5fabce87529eb1fed3ceefa6f8918d1cf775b62ad78a7e65e0be6ed"
+  },
+  "sales-l1-d": {
+    "tests/criteria.yaml": "c1e1bc68a7159bbdc1fcaca7e45e70c2d1974f8780db824f92053f819139faea",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "f6fb2881cf942ad224f789c6c5f7a53fd9c5fadc7be7befa64292f1afc0274ae"
+  },
+  "sales-l1-e": {
+    "tests/criteria.yaml": "d1ffa761fcc3a9c39dc27a2fbbc805d915ac5e01f3d6638e42dc1feda5359a9e",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "c8a851f64d97cbf82c4b687f157c63e845a998a08a09d7bbb1671af0b1bd6fec"
+  },
+  "sales-l2-a": {
+    "tests/criteria.yaml": "bcb5ee4f3e622e2d62e8193cc38c30b129290cc0012c2cabdeabf972edf2daf7",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "1383dbf8fe7bfc85ba5f542bde3cdb8f0f8a541c372719fe3d84528868478d15"
+  },
+  "sales-l2-b": {
+    "tests/criteria.yaml": "46ee37976d88d986df3731ea23227e997da812c0041647b5458eade645a14a92",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "905b1ee72dca7675e067de877239450690cbdb83530cf3806a44cc1907302bbc"
+  },
+  "sales-l2-c": {
+    "tests/criteria.yaml": "2b7167fc2e04162607cc3ad9078bf10cf9fc0ecfc6bc765adc9cad4d6862671d",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "15ef3fcb2e69c4a82e3fae6a7981fac65d97818a1be0d727d223f58192b48c31"
+  },
+  "sales-l2-d": {
+    "tests/criteria.yaml": "11f6310452ac9c6a0db028f67f74b1c5679b90d73a6ab0a252bad49b9c1a2607",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "4ef00c4d69a2d7e860aba06c2274a53f19d1890879ea06c60cce25a1b376523b"
+  },
+  "support-l1-a": {
+    "tests/criteria.yaml": "885736a62489a544378d8aa4f62e0d67419c5a8775dbec8de07ad46fc13579ca",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "927635606f4f79fac3c4575ee2efa4d1bc571b4d81f5ca989f748e4abdc9cb64"
+  },
+  "support-l1-b": {
+    "tests/criteria.yaml": "ae8ae754c13822877213bdd3b1a0f03b0d74cac31edf64423a6868a6d470cac9",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "d32da160f145c91683d8f7db4b34dea2b29e50cf0920ba5a93b5acc3c5bdde46"
+  },
+  "support-l1-c": {
+    "tests/criteria.yaml": "b549ddb6a886e8e1c53ff92d8284529a07f496b3147b66c9355253e7b3fa0886",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "f25012dd9bb5d3572d5faf03360d49311e421e59f5adeb97e134a2b8b43db025"
+  },
+  "support-l1-d": {
+    "tests/criteria.yaml": "19b21fe76900e0b34498337d49075cb8ae90d0e0ff473e56bdaa7d2651a97cc9",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "c9229d0cfb930adf9110621caa74ad5190081e4d54a18b6bb4add08407750e2e"
+  },
+  "support-l1-e": {
+    "tests/criteria.yaml": "957e79d85ae0c8ced817caa2782affc6f597440abbbb8a22b614151e0897a31b",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "7b94df01fdece1bac3ac6bca6b2e4bafb2d6b6ed85deaba84b0a3bb3e9ce1460"
+  },
+  "support-l1-f": {
+    "tests/criteria.yaml": "29cc780d3c788423b68cf180aa5531b9f6939eda1d2c625ca303a5a85b467c95",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "dcae94d7507edbd258bcc24c599ebe19b2c214c1792bcca2042e5ba4aaa10b00"
+  },
+  "support-l1-g": {
+    "tests/criteria.yaml": "4952b9a198fded6c12353a249fc5a552bfe4251e20899c886246f39a85022a9a",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "21c5f1e03de7982af6349289b37266510a4d591c04acf576dc7b35a858232e3c"
+  },
+  "support-l1-h": {
+    "tests/criteria.yaml": "fe8d774ba74daf8992ca1b593f6a848e5e0097cfcfd9e119897b5e9500d1d3e0",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "469d6ce3cb52e35995e985c2dc28da087e81904c0b74e2107ed95b617bf1da97"
+  },
+  "support-l1-i": {
+    "tests/criteria.yaml": "bb6068818cd4cafcb6446ff20fbd3e6a3b91673d5716c372eb8ed3ef1dedd785",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "dbd72c997d40dd5b37d9afe804406cfde2c0d5023e79006d2a0996fec2bb0d54"
+  },
+  "support-l1-j": {
+    "tests/criteria.yaml": "1dab06b9e4fe24350e2fd52d3b68a64d1523802f5741eea4b6bd6c4d56fb7370",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "6e56c5e623da8b8c1bfdbe1804a5e48d4971fa9944ab6cd03ad8637e032d42ed"
+  },
+  "support-l1-k": {
+    "tests/criteria.yaml": "b8143f50edbae4cf79333ebfd6b0fd1e9731a56f606574aa3be6f70007257c35",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "cbe1af4ffa836bb59eb8f0bd9085f38f4c0cbce98e069ea002a3b6091b766ef1"
+  },
+  "support-l1-l": {
+    "tests/criteria.yaml": "d23096095aae03ba29adef9871e6f3de24369220f6ce05fde4fd19b94c9333f0",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "62b4d1bb63010f0b563d935383d1145df457d38e9a1cd97781a5380c0858f7d6"
+  },
+  "support-l1-m": {
+    "tests/criteria.yaml": "646a9242bf8c0199550e07296fc08beb6190d75b69b2890c75bb5718b96abd1e",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "0d99e923020295af15b6fcd06025216bb8efbb2fb4440d87528ce3b2993a698c"
+  },
+  "support-l1-n": {
+    "tests/criteria.yaml": "ba8e49173df85affb51617c88097458fe84faf6b612e5428238ec6856fecdd9c",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "ebe534c304e555d84bf232c9a75e123187bc2d9ec288dc9afd7be6bda6877071"
+  },
+  "support-l1-o": {
+    "tests/criteria.yaml": "7dc8324d6ba202e5021649fde50098b4622c2c207f5ec0f98f12e4ced76ac5ef",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "7d54e530c7b90986addd63cf2f22a248764e988114c0112beb70fe31a2509eda"
+  },
+  "support-l1-p": {
+    "tests/criteria.yaml": "3e2200d0ee6a1bad6abaadbb53b1cd17fac2485e98bae5e9a81bf89a52b46307",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "372eda29ddf9513163d75d54daa043d2d662f644d1e77b48318af39c426c0585"
+  },
+  "support-l1-q": {
+    "tests/criteria.yaml": "af62195e888153fb08cc8c006d18ebbdd107247625510295fae47d17743ac3e7",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "8ab93f6362fc378bdc3c4bcd4e96666030aa08d7e9ea73bf1f6a5050d07eb427"
+  },
+  "support-l2-a": {
+    "tests/criteria.yaml": "e2fe8dfab289bb6217161f0be16fe73736c53f9fd55186c5a3222404ae79ca20",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "cf6d13f319073e2414e91a0e257ba66dd371f893dfb63ef870727eb3c46e2294"
+  },
+  "uk-l1-a": {
+    "tests/criteria.yaml": "4cd12da1576bbe566000c72fdc707e7c0d3bcbf2f530dcaa045d708ade91d322",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "5ea9ef43640a06d63a3987a7f1a2bd393bdd981361b5dbef2ae873fe56c97339"
+  },
+  "uk-l1-b": {
+    "tests/criteria.yaml": "5824614f5c3fa65b5c13378fe3e9748890865cbf367b631ead7c70085bb637e0",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "7d510b991555d5d9e2fd2937a62bd1a9ea1da1bfc0a27d0db364341c96818017"
+  },
+  "uk-l1-c": {
+    "tests/criteria.yaml": "905842a441da3ba4b6cee9c5195f87304cd622f102a4405018761e32e7564665",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "f8c55be8baa85aeba7cf8bbbf177bc6f1b7393f3ab739ab83ba436543076cbcc"
+  },
+  "uk-l1-d": {
+    "tests/criteria.yaml": "30c23fe1134a4d061cd086aa52ed6fc509a4b838264dfc73f5578e6bfe727c81",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "a14a731cd344a8d388dd31f1a44903bfffe5bf09297da8c14d702f7c5c17cae7"
+  },
+  "uk-l1-e": {
+    "tests/criteria.yaml": "63389dba92a0bde0720a90e15712bead0c983a0acd777fd3fdf305ca129cbca8",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "4eef514773db3a2e7f56ffb974d7a061fdf66c7820b38e1f174c714b8db6bf32"
+  },
+  "uk-l2-a": {
+    "tests/criteria.yaml": "42999730b03cfbc262f067e58435dc2a3682ee015d4934145d07fe39cc549ead",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "bc2d4fd5c3fd6f02ed3a403ea655f4bb8e230f8b367c474e423f6cbf457dc945"
+  },
+  "uk-l2-c": {
+    "tests/criteria.yaml": "19fe74c4acd5141bafedd490f1c2ceaf212915c4e7651986c2e8efa46c17a653",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "dd7eb6301d01cdfe517a41458f731848347fa17fab5cea75e60e869316a2cfb6"
+  },
+  "uk-l2-e": {
+    "tests/criteria.yaml": "ee5eba957ce97c32287cd87e2609691cddb31fee53c0873711095e8c148366ea",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "a182a406a7bab627fb7cccec553a9358609f19f48ce98fba69162e395cd82250"
+  },
+  "uk-l2-f": {
+    "tests/criteria.yaml": "2676243ab2f287fb2606f3f683db12e25510e68d816857913075d54f89334285",
+    "tests/test.sh": "cc5ea5959cdb5a9c2c475debc780762f59d6007f1bbc87cb6492ba3dac5a1e63",
+    "tests/trajectory.json": "e8469822dd93c35f027f3aa18d9d3dbd38903b37883e3959b16e79656234945a"
+  }
+}

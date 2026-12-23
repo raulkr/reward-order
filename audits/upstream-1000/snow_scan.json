@@ -1,0 +1,779 @@
+{
+  "repository": "https://github.com/Snowflake-Labs/data-eng-bench.git",
+  "commit": "74d4bcd4192e1959754f683841f9f602b8bc86e1",
+  "tasks": [
+    {
+      "task": "cohort-retention-matrix",
+      "digest": "sha256:90ba6b3940bf2725a1b3724319c86560593aa937501e4f7541f1e6eb07b2d039",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "7efb6aeb62a6c73137089deb4acff92c894bea93c006a0e332068e9cb2bbf903"
+      },
+      "upstream": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "872d30597534c4de92f4960fcbc6f7f807d145c2dab292537358646fd7bb84d1"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4,
+          "schema": 2
+        }
+      },
+      "candidate": false
+    },
+    {
+      "task": "dbt-abc-classification",
+      "digest": "sha256:175640dd30654362c7b74fa3e02347eb05255ba150f52e49b9a0d0a5fd40fc12",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "033ee686558656388d46862ddfb681d4b692aa5b2079d811723970d6e44cf3bb"
+      },
+      "upstream": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "a3ecf1b7d26221d78e25552a24939409508b6c045c91b5dc927ddcc59d817a6a"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4,
+          "schema": 2
+        }
+      },
+      "candidate": false
+    },
+    {
+      "task": "dbt-basket-composition-analysis",
+      "digest": "sha256:5279b980c8b86568c9eccf782c8bf7aefa850f71888e66c8328d3b143d854e7d",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "c47a1f8ec020e3991a599dc0b30ef98f4cab93b916b54543bd59ff70d9088a03"
+      },
+      "upstream": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "ab1eaa239a02ad262027f75a874e7490d92828f35e15121c579c6fba4f7ba966"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4,
+          "schema": 2
+        }
+      },
+      "candidate": false
+    },
+    {
+      "task": "dbt-campaign-performance",
+      "digest": "sha256:b73e3d3691ab37cc114b3ab9158a7a5be069dd6b5e37dda1160a2e21bc67faaa",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "e8e6bf7757eedfe807813ae12e189693bf5156cf4cacff2b6d6d62913448e0e2"
+      },
+      "upstream": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "25606336ce2975872a2b32fb9c16b9d3b17af174736f0522dee2368ebe5ba99e"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4
+        }
+      },
+      "candidate": false
+    },
+    {
+      "task": "dbt-carrier-delivery-performance",
+      "digest": "sha256:d8031ff9590330e90eaefb3c4830e9223c57399af5aff775ecb4356bd43b0d9c",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "97d270c000f16c6626cd65895b44d95f27b79255c8fc5435c7d82d8889a0d19d"
+      },
+      "upstream": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "7484bacc8e740261d6ce89ce01e861b7be039f984c63856d1a4cfc6074bce5db"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4
+        }
+      },
+      "candidate": false
+    },
+    {
+      "task": "dbt-cart-abandonment-recovery",
+      "digest": "sha256:065f5421ea777864d0353efcbed30ec5616be09c2d7eb39df5687434b100059d",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "1093e09acf1e10f71c614742e316004c285d588ffd03a9d6f88f098c331f8265"
+      },
+      "upstream": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "3f973e476aee58dc38260e665581706d27c368b699e0d8a6865842bd6e0be324"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4,
+          "other": 2
+        }
+      },
+      "candidate": true
+    },
+    {
+      "task": "dbt-channel-attribution-analysis",
+      "digest": "sha256:21118fa85d2abc5d234bef00563e4e638cd1fbeb5cad45387c32dc360966c26c",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "d5ae53b8fd2fdee7b843655198d701a0e24efedcc89f87e75bf2923cca9bd0c0"
+      },
+      "upstream": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "cfaf4341e8f467ceb32f59707f3c287eef1c5cd0ac5a3c3073761c52588c51ce"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4
+        }
+      },
+      "candidate": false
+    },
+    {
+      "task": "dbt-customer-cohort-retention",
+      "digest": "sha256:e14a0d8757babfde33f8bc65a70f0cc183bba173d5eb1358a223a5fcfa695861",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "c6b403b78ea9191800b20bb509176f04cdf16e9a5351609bd35bed6cd7e3485e"
+      },
+      "upstream": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "35facff174f955a21bede1071635a4ef38afc5fe45c9de2c61daa74d8cd4c709"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4
+        }
+      },
+      "candidate": false
+    },
+    {
+      "task": "dbt-customer-geographic",
+      "digest": "sha256:9722d9a665735bf0849f5105d2c9f8e1029fa8efdc2fdfa82b628b6b711a9b5d",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "40ccf3e00f0e4a67193ac6da7453a781eb2ae53c9ee16d969cdece76d04e0cf3",
+        "tests/test_outputs.py": "ebf8bcb92c57bd7f01134bca8946f3c017eaf0d277db3f24e6a0c5041e198ba6"
+      },
+      "upstream": {
+        "tests/test.sh": "40ccf3e00f0e4a67193ac6da7453a781eb2ae53c9ee16d969cdece76d04e0cf3",
+        "tests/test_outputs.py": "f02c32efa1b03dce23828ba57bb30fd23017c2d62bf55aa6a49ab9714aa5a755"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4
+        }
+      },
+      "candidate": false
+    },
+    {
+      "task": "dbt-customer-ltv-fix",
+      "digest": "sha256:9427343d6e0210bb97ea6e8ef7ae75b5c13ab5bd905440e65a0ac3273652e17d",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "f3c9f557250138a89c897c59728d993f0a65b8a697eba2cbcd2b075e9d9f626d"
+      },
+      "upstream": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "3d0023fe656c0950b6dd31106620b314178872524ed48c7aca58dfef5d62f2ca"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4
+        }
+      },
+      "candidate": false
+    },
+    {
+      "task": "dbt-customer-order-analytics",
+      "digest": "sha256:500afbb530bf7744245aefa70dff3707eff6d519ce7c287546493e2895536aa4",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "40ccf3e00f0e4a67193ac6da7453a781eb2ae53c9ee16d969cdece76d04e0cf3",
+        "tests/test_outputs.py": "792e2e114433ef45cba0881819ae681eebc72b2a778160873baa97bc9b5b4bac"
+      },
+      "upstream": {
+        "tests/test.sh": "40ccf3e00f0e4a67193ac6da7453a781eb2ae53c9ee16d969cdece76d04e0cf3",
+        "tests/test_outputs.py": "69924418666e3e919255c4377ea0c9a223e0be55181600666f7ff44fcc2fb300"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4
+        }
+      },
+      "candidate": false
+    },
+    {
+      "task": "dbt-email-campaign-tracker",
+      "digest": "sha256:ad0376a5f7d10f38046440c4d481a5aacd2947d194c4c027cc810e8cafd3f336",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "d77c5b3b6f871b18d2a8119e8f483b7608db98f89d785009820d9fa5d4e05073"
+      },
+      "upstream": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "c1d3fd9d237d5521851a3022818cea06b6595acf9e492afdf63c0fe0fadd9e14"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4,
+          "schema": 2
+        }
+      },
+      "candidate": false
+    },
+    {
+      "task": "dbt-exchange-rate-settlement-date",
+      "digest": "sha256:30a4274fb3f2088581b5a4346efdf7882fdfd73f5f3a9c1c4142c907e1ea1be2",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "d5bc1223a655d819f24d8624775b8bcced8e66d3d9a3b471bac7e711b79197ea"
+      },
+      "upstream": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "73db42fa2ce386df9e9b505de609c9f8741299ec2845f1897c8be5c9f22848ba"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4
+        }
+      },
+      "candidate": false
+    },
+    {
+      "task": "dbt-fix-customer-ltv",
+      "digest": "sha256:1bc387b3be9992f848d7fa389e2cb76b5cc00959fb803d2519c16a79c1cab098",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "f80dd84369ea21b305027cc3475da9e70fea44d8462c5fb5e07ab461ba80bf1e"
+      },
+      "upstream": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "0780efb1cc19a997257ad71d7bf150bf950fa2e37083ea4bb64cc7f9012dea57"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4
+        }
+      },
+      "candidate": false
+    },
+    {
+      "task": "dbt-fix-daily-cohorts",
+      "digest": "sha256:21f05dda101e07006aefe42be9ce6878617fb64253ea2fd850b858c8bc49a036",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "64e17c09c41cb6513f1c1448316ac45673d8d1f1d6d7b48df0f6881ad9f2d6e0"
+      },
+      "upstream": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "e6924717d7273779b2cd57fe5cdc897c36f971875adf28ebb32443ae7fbc470a"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4
+        }
+      },
+      "candidate": false
+    },
+    {
+      "task": "dbt-fix-daily-revenue",
+      "digest": "sha256:64450fdad2f924351922d62d30471cf8bbd4d576fb3a239f13dee1ab00d93aee",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "4322c1935a8c0c3a97e9115db5fd9e91fb7075faa8d904916cf428934fa6130d"
+      },
+      "upstream": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "a78ee0e26db67a79ab8717a72b4ff52da5200b5590f348e26c9a69d9814f96e8"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4
+        }
+      },
+      "candidate": false
+    },
+    {
+      "task": "dbt-fix-multi-touch-attribution",
+      "digest": "sha256:65a3d73766edb6a480e0d858d16aee660d9356ba72db918813279b820c01ec46",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "f72eef841a19c28aa6f849c7a5f793e8d440a9a5a6e14e04b135cbd04002dbc9"
+      },
+      "upstream": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "6c3558df8dafddd56ee5a47b2a664eeb4d0b063e4dcd94532ecc3f83f318345a"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4
+        }
+      },
+      "candidate": false
+    },
+    {
+      "task": "dbt-fix-product-metrics",
+      "digest": "sha256:151d92c1dc4f3663033e2a11801351007cca952e54f8d24499e345388a8a4efb",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "40ccf3e00f0e4a67193ac6da7453a781eb2ae53c9ee16d969cdece76d04e0cf3",
+        "tests/test_outputs.py": "bf1651851db7012a81a67d7ad424f18bfb08cccbe475cfaddce128c7b916110e"
+      },
+      "upstream": {
+        "tests/test.sh": "40ccf3e00f0e4a67193ac6da7453a781eb2ae53c9ee16d969cdece76d04e0cf3",
+        "tests/test_outputs.py": "722cb0cc17a43c2d77016b93bbba435bd1d0b8f2fb0414352ada9f5cab473da0"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4
+        }
+      },
+      "candidate": false
+    },
+    {
+      "task": "dbt-fix-refund-reconciliation",
+      "digest": "sha256:45b7c3e1a221bf6030651373edf117c997266d97fb201ceec249d336340f2f0f",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "3fb864417ecccd46c78b51ad0d0cc7b26bf5b8a3362e4dd2c47756c5bab55aaa"
+      },
+      "upstream": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "071dc4cf774ddd7c603eaa03744b3133f1dee664cf3425b3d5991724bdbf7502"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4
+        }
+      },
+      "candidate": false
+    },
+    {
+      "task": "dbt-fix-repeat-purchase-cohort-revenue",
+      "digest": "sha256:f5c8dd965ba67b8079c14df456597f9894f80fca62a0a5deda180979df784a63",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "8f713250fbac622fdf3adb6b190ce587a14f49da1a43d73da427e01e04c68541"
+      },
+      "upstream": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "8320bbcc57dd1d36ead2b2912682bbe17198e2dfb76e71ee351f8bc3695d8956"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4
+        }
+      },
+      "candidate": false
+    },
+    {
+      "task": "dbt-fix-timezone-sales",
+      "digest": "sha256:d469e82b15afadd16e7942c5ad119c6ae867f618101fa53a81e6562a3bee5db8",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "3d8e8b4000108b2ac5e853e0ea23a67238302c27fbd1712a2cddf4fbe2e8db65"
+      },
+      "upstream": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "3ec550c99ecf13bf299acffeb776db07c5d899c6f50322681da7e267dde40e6f"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4
+        }
+      },
+      "candidate": false
+    },
+    {
+      "task": "dbt-fulfillment-sla",
+      "digest": "sha256:1831812f51211bc7de634bfbc0d0d985af01046d3a16797049d1ac61f0402daf",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "2679f06e20b1a7c8128f9a9274287bca7c9704648bc8d9e9369807e230e513b0"
+      },
+      "upstream": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "69b24e819804f6dc622b6d455bfe293e4f0c0b3d3332ee26cbf0741d4ba42ba1"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4
+        }
+      },
+      "candidate": false
+    },
+    {
+      "task": "dbt-gl-reconciliation",
+      "digest": "sha256:555d902640cb547406c88453f55710406b66a0a8be9273fd19ba5a76530831fe",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "8eef32f254477a90d965c30870cc7db4f5643372cd1ce2f6c08c2f6f70fa11c5"
+      },
+      "upstream": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "8126dbd1e1cea47ee03a62bc3c03ee598761628d87a647ef5ff83f2b827871a8"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4,
+          "schema": 2
+        }
+      },
+      "candidate": false
+    },
+    {
+      "task": "dbt-harbor-warehouse-capacity",
+      "digest": "sha256:f6c208091522fed6e4083360c7453f3a8b5c135d524a70692eca9f0ea1a93579",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "3785cee76f2995bb8635fa7bdade1e68503926ae69d05c10a228223784ee0362"
+      },
+      "upstream": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "2b540722b3f9c8e18bbf71eded5e640d55bd7b813aa715dbe2cb8d8edd7307d1"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4
+        }
+      },
+      "candidate": false
+    },
+    {
+      "task": "dbt-incremental-late-arriving-sales",
+      "digest": "sha256:1ada55953634f14f74396a88b5b02b4c21f2d22c29074aefc3e3e98b0415d4c5",
+      "trials": 6,
+      "archive": {
+        "tests/private_data/expected_date_stats.txt": "863098f0c353aa5798fccb795e37a940e1e6123bcfc5de1c4877a03b4b3ccddb",
+        "tests/private_data/expected_order_count.txt": "48cb883c2faf5ca5980c763e15707347116d9060b5c34cdbe364b6c08c156756",
+        "tests/private_data/expected_total_revenue.txt": "ecda4b7c2be8aac52d85d08e7a73b359defcd06286376a57d6ec8da9a5993b8c",
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "4f252353b66c92502d1aed477cda14dc6a8cfa4334e5f8bca79754f0be878e6d"
+      },
+      "upstream": {
+        "tests/private_data/expected_date_stats.txt": "863098f0c353aa5798fccb795e37a940e1e6123bcfc5de1c4877a03b4b3ccddb",
+        "tests/private_data/expected_order_count.txt": "48cb883c2faf5ca5980c763e15707347116d9060b5c34cdbe364b6c08c156756",
+        "tests/private_data/expected_total_revenue.txt": "ecda4b7c2be8aac52d85d08e7a73b359defcd06286376a57d6ec8da9a5993b8c",
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "3de106bbe3173ac59789c18da84309b8d9f2bbadbc3876f66d5b619763cbab26"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4
+        }
+      },
+      "candidate": false
+    },
+    {
+      "task": "dbt-multicurrency-lifo",
+      "digest": "sha256:e056a905bcbf6a4078740450f09f2857ff49d3dc6fd7921dcebd16de0a52256c",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "40ccf3e00f0e4a67193ac6da7453a781eb2ae53c9ee16d969cdece76d04e0cf3",
+        "tests/test_outputs.py": "a8f903c942cc8f78de7f5599097da665a34c231d6dbfd1a8e3ebd8cd8106f6d9"
+      },
+      "upstream": {
+        "tests/test.sh": "40ccf3e00f0e4a67193ac6da7453a781eb2ae53c9ee16d969cdece76d04e0cf3",
+        "tests/test_outputs.py": "a2e9839417765bb07f8022cc6dccc387d95334a27f39f25c0c5ea4a33be0db5c"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4
+        }
+      },
+      "candidate": false
+    },
+    {
+      "task": "dbt-order-reconciliation",
+      "digest": "sha256:6bd0edcb2f03b628e17be1a6a706d36ef72e19e4c59f4f1624b276a9ae843274",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "77d1011e12ef1193fe13403a49de8349b61195267c1109f771c30a58676e0b6e"
+      },
+      "upstream": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "535a5ff18c374c7b0e60149ea961fd1651408a5fdd85353cdfcd1f110d0a2614"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4
+        }
+      },
+      "candidate": false
+    },
+    {
+      "task": "dbt-payment-analytics",
+      "digest": "sha256:fad1560ba5f2696ee8edb50a9e1e32fe74a336a0d650cc288bf9a913d210b367",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "b4c74fd9ba5d4981aa597e452df93343fd9c139e8d7faca2d1c218715a24e519"
+      },
+      "upstream": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "aa5112292b73ad9973f27c4cb7d04fce3cd45b8fc0416132a7ec87b04ad77cf4"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4
+        }
+      },
+      "candidate": false
+    },
+    {
+      "task": "dbt-payment-fraud-analysis",
+      "digest": "sha256:17e79b44369b7dc837ef21d6fb3717b4e98cc05b263ad190ceb89e56743060e0",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "294915bd83b5db57d6167afc4e8fa0d59c10c66ca742b0baf2a2ea2bd1b8476b"
+      },
+      "upstream": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "bbe8983e22312ba7697eb494ca6b7477495e8ee7d693fd33e0ac310cee48da51"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4,
+          "schema": 2
+        }
+      },
+      "candidate": false
+    },
+    {
+      "task": "dbt-price-elasticity",
+      "digest": "sha256:3835b15f8321d08a03d097bcb37480404948ec9d15202b289cb8ac1fcfceb034",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "40ccf3e00f0e4a67193ac6da7453a781eb2ae53c9ee16d969cdece76d04e0cf3",
+        "tests/test_outputs.py": "51e40860f247cc612e8b030d593cbe7c0dec86e4433ec73f920d7b233ae7bf56"
+      },
+      "upstream": {
+        "tests/test.sh": "40ccf3e00f0e4a67193ac6da7453a781eb2ae53c9ee16d969cdece76d04e0cf3",
+        "tests/test_outputs.py": "e61bcabc3016610fec21d2cdc7cdba56a69ec5596326213ae101837536a8e270"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4
+        }
+      },
+      "candidate": false
+    },
+    {
+      "task": "dbt-retail-task-04-market-roi",
+      "digest": "sha256:34815d790275766939795a5ec51b6cc20f17cf6598080f28d660c9030d1ed33d",
+      "trials": 6,
+      "archive": {
+        "tests/expected/rpt_channel_roi_payback_monthly.json": "20678096d85196e5e09b5154c575e721b743dcceeae30578c8071d2fe51097fb",
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "fef907c31c73949a438d3a1f9fcc84be20989c03f92c34e869ad4909b002aa00"
+      },
+      "upstream": {
+        "tests/expected/rpt_channel_roi_payback_monthly.json": "20678096d85196e5e09b5154c575e721b743dcceeae30578c8071d2fe51097fb",
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "d00c69020b79d564c3bbd10085e09b2360d28af551bc131ea4a9491f6b9a1207"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4
+        }
+      },
+      "candidate": false
+    },
+    {
+      "task": "dbt-supplier-scorecard",
+      "digest": "sha256:a05b911116578b701db6b4eb3f78dbb4ff430de3fa57c6dd1a79e6e4aa5c7719",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "e6d9b8d914afcfcbdb73d2477a3c82551888171c31dd60dc81c8ff2afe969926"
+      },
+      "upstream": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "6dbece067763196b9d7b392c669f621f333ea6545927d4f65701a43cf63ef7f3"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4,
+          "other": 21
+        }
+      },
+      "candidate": true
+    },
+    {
+      "task": "dbt-web-session-analytics",
+      "digest": "sha256:de6b92a46a21444666fcbd9f0521f3643d1420b3597f592f782973a85625c806",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "9063137422b3d2b15035a6764862c5341dad3050973a3ed878aa9c62bde48a09"
+      },
+      "upstream": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "326999ca498bd4d7a48d16501f69051a53dc8ee33c165c9de5053068469580d3"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4,
+          "schema": 2
+        }
+      },
+      "candidate": false
+    },
+    {
+      "task": "deferred-revenue-recognition",
+      "digest": "sha256:35cd0bb1b185c27cffa535d64c4128169c80167d02f960071d6f0c3d58d556fc",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "97f412b84538274ba290eededb61b321a88c69ebd31947b421869f414e923f0a"
+      },
+      "upstream": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "8ccb02e48f08ecab8a6187b26fc641544c0cde96e167988691ba2aa16768dbcc"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4
+        }
+      },
+      "candidate": false
+    },
+    {
+      "task": "fifo-inventory-cogs",
+      "digest": "sha256:a1b76b0a20493e43f2ce61d0f672065e50c6fede2051442ed80599762d20c7d3",
+      "trials": 6,
+      "archive": {
+        "tests/private_data/expected_results.txt": "5e73e1ffcfffc9d9765ba20035896d4a97f2ddf46a1f59df826b18b1784b0686",
+        "tests/private_data/expected_results_snowflake.txt": "e1cc4cf3893771bbfca102fe00a76cfcdca180700b14a49e55ece7941d8b657f",
+        "tests/test.sh": "40ccf3e00f0e4a67193ac6da7453a781eb2ae53c9ee16d969cdece76d04e0cf3",
+        "tests/test_outputs.py": "61f6e2c15414aa068292cc240ff7748dd7ed43ed4752f99a3f3d92b5e5c95766"
+      },
+      "upstream": {
+        "tests/private_data/expected_results.txt": "1619b76e6edcdc02cb7efb6e5d5fdfc0b017a1fcb31f676980daf5eb57f74144",
+        "tests/private_data/expected_results_snowflake.txt": "e1cc4cf3893771bbfca102fe00a76cfcdca180700b14a49e55ece7941d8b657f",
+        "tests/test.sh": "40ccf3e00f0e4a67193ac6da7453a781eb2ae53c9ee16d969cdece76d04e0cf3",
+        "tests/test_outputs.py": "7c41021d82d46dd1a54f0a052bece9c54dac370ed0631882e6849ae607f14f62"
+      },
+      "changes": {
+        "tests/private_data/expected_results.txt": {
+          "other": 1
+        },
+        "tests/test_outputs.py": {
+          "host": 4,
+          "other": 9
+        }
+      },
+      "candidate": true
+    },
+    {
+      "task": "marketing-campaigns-harbor",
+      "digest": "sha256:7b6f4817e17699c463171056a3a6c984f2f9eac70ed87d7460e1250cb74fe86e",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "40ccf3e00f0e4a67193ac6da7453a781eb2ae53c9ee16d969cdece76d04e0cf3",
+        "tests/test_outputs.py": "a3cb32123227dfbfa352c33f391c75c7f09f1607adf617d5a7107975345cfd6d"
+      },
+      "upstream": {
+        "tests/test.sh": "40ccf3e00f0e4a67193ac6da7453a781eb2ae53c9ee16d969cdece76d04e0cf3",
+        "tests/test_outputs.py": "e7376bb97c19ad9018e690d612a4dcfa849354487e4e88aa08e99216a1ec24cc"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4
+        }
+      },
+      "candidate": false
+    },
+    {
+      "task": "payment-risk-scoring",
+      "digest": "sha256:0b99a7ae764374b215eb2a2bf13775eddcfc6cb0f0bf58b460f96d7d50ce2798",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "000cd8b51b4996ab808d852917396340386628520e59f9934628485d02f329bf"
+      },
+      "upstream": {
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+        "tests/test_outputs.py": "e1e39cba689deaa31332cceab3432b9426f2ad7cb527281873b167372117c7d7"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4
+        }
+      },
+      "candidate": false
+    },
+    {
+      "task": "pos-operations",
+      "digest": "sha256:12bb2155d0dcffa939e17662e98085ec45139571375c56c17f4ca85b04ec3e63",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "40ccf3e00f0e4a67193ac6da7453a781eb2ae53c9ee16d969cdece76d04e0cf3",
+        "tests/test_outputs.py": "c4c0e68232061fb3f8efe6bf3a2eec7cebc89d359727ed9446c546657b557b6c"
+      },
+      "upstream": {
+        "tests/test.sh": "40ccf3e00f0e4a67193ac6da7453a781eb2ae53c9ee16d969cdece76d04e0cf3",
+        "tests/test_outputs.py": "e013c852a17ec9c4b8ed21673b6a22f59ebae46063a6c4e2262fdd3b39292fe2"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4
+        }
+      },
+      "candidate": false
+    },
+    {
+      "task": "shipping-fulfillment-quality-scoring",
+      "digest": "sha256:311a7885a65562fc6ba427a6dab93effc57680534d85deed176e01528a4ec399",
+      "trials": 6,
+      "archive": {
+        "tests/test.sh": "40ccf3e00f0e4a67193ac6da7453a781eb2ae53c9ee16d969cdece76d04e0cf3",
+        "tests/test_outputs.py": "036f08bacdc1f0a6d7b2cc3c635a50181cc29033543f894473be46ad7c2a8f4d"
+      },
+      "upstream": {
+        "tests/test.sh": "40ccf3e00f0e4a67193ac6da7453a781eb2ae53c9ee16d969cdece76d04e0cf3",
+        "tests/test_outputs.py": "212d165ad65d43dca0804bc77190f352c05b5604ead7cb77c37fb482ae626de0"
+      },
+      "changes": {
+        "tests/test_outputs.py": {
+          "host": 4
+        }
+      },
+      "candidate": false
+    }
+  ],
+  "candidates": [
+    "dbt-cart-abandonment-recovery",
+    "dbt-supplier-scorecard",
+    "fifo-inventory-cogs"
+  ],
+  "trials": 234,
+  "candidate_trials": 18
+}

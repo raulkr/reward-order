@@ -1,0 +1,62 @@
+{
+  "commit": "74d4bcd4192e1959754f683841f9f602b8bc86e1",
+  "tasks": {
+    "dbt-cart-abandonment-recovery": {
+      "digest": "sha256:065f5421ea777864d0353efcbed30ec5616be09c2d7eb39df5687434b100059d",
+      "archive": {
+        "tests/test_outputs.py": "1093e09acf1e10f71c614742e316004c285d588ffd03a9d6f88f098c331f8265",
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f"
+      },
+      "upstream": {
+        "tests/test_outputs.py": "3f973e476aee58dc38260e665581706d27c368b699e0d8a6865842bd6e0be324",
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f"
+      }
+    },
+    "dbt-supplier-scorecard": {
+      "digest": "sha256:a05b911116578b701db6b4eb3f78dbb4ff430de3fa57c6dd1a79e6e4aa5c7719",
+      "archive": {
+        "tests/test_outputs.py": "e6d9b8d914afcfcbdb73d2477a3c82551888171c31dd60dc81c8ff2afe969926",
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f"
+      },
+      "upstream": {
+        "tests/test_outputs.py": "6dbece067763196b9d7b392c669f621f333ea6545927d4f65701a43cf63ef7f3",
+        "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f"
+      }
+    },
+    "fifo-inventory-cogs": {
+      "digest": "sha256:a1b76b0a20493e43f2ce61d0f672065e50c6fede2051442ed80599762d20c7d3",
+      "archive": {
+        "tests/private_data/expected_results_snowflake.txt": "e1cc4cf3893771bbfca102fe00a76cfcdca180700b14a49e55ece7941d8b657f",
+        "tests/private_data/expected_results.txt": "5e73e1ffcfffc9d9765ba20035896d4a97f2ddf46a1f59df826b18b1784b0686",
+        "tests/test_outputs.py": "61f6e2c15414aa068292cc240ff7748dd7ed43ed4752f99a3f3d92b5e5c95766",
+        "tests/test.sh": "40ccf3e00f0e4a67193ac6da7453a781eb2ae53c9ee16d969cdece76d04e0cf3"
+      },
+      "upstream": {
+        "tests/private_data/expected_results_snowflake.txt": "e1cc4cf3893771bbfca102fe00a76cfcdca180700b14a49e55ece7941d8b657f",
+        "tests/private_data/expected_results.txt": "1619b76e6edcdc02cb7efb6e5d5fdfc0b017a1fcb31f676980daf5eb57f74144",
+        "tests/test_outputs.py": "7c41021d82d46dd1a54f0a052bece9c54dac370ed0631882e6849ae607f14f62",
+        "tests/test.sh": "40ccf3e00f0e4a67193ac6da7453a781eb2ae53c9ee16d969cdece76d04e0cf3"
+      }
+    }
+  },
+  "trials": {
+    "02a43bec-a3ab-4528-8a24-7a60cdd10715": "99201d202caf4600c0301448554784e061fa434f4037a623e601c240161acb7b",
+    "6725328f-acd2-42cd-86bb-fdc5161a9aa8": "27404bd5fe6f684f0c35a1de05f4632c32f4c7407c8a30a5571fc53f89281716",
+    "946cdf8b-b8ab-49be-8a9e-7df108351063": "1be8771fca871b5f3b8891263da0686a8fe8f576e15f48cecc8b118e635446c9",
+    "af406a5f-92ed-455b-834e-cf214e1640e4": "6ca2dfb2428cf57da5e0a063c53a27aee189809f783bb8e3292c02a413a52aaa",
+    "d8a48483-560a-4b51-a044-52b816fa477f": "da36c6b0c952c73127ce958ff6e1450c7074a93c745b45ee22799164f35f9cf4",
+    "fff27a20-0abe-4244-a3e5-3f2c5c8baae3": "18ab5f678040fb1652292c93184217a6875e6ca432cdb985734d035ae7c8c609",
+    "4665e38e-1c0e-4477-a125-1eff1195985e": "def1c5803925c5624ecd159e8486c3381315ad51703c6528f1fa10e9f6942d0f",
+    "47cfed7c-4f12-434b-923f-4b834796896d": "f622ed6e300fbdadf5a0cf3e13c69ebc0c4760fbe3ff98eb45bb2216fe2d0477",
+    "51b9b124-f80f-4bf4-89f8-50360e4d5431": "47b5fc98d8a3ec8cc52845f9e80d92bc6d5c30ae80bf6b4403a823d44b63fff1",
+    "6a755724-896a-4293-8cab-973ecb75c312": "7eae1bb4016d31377354dbfc348cdbed944591e1178a8c390909518dfda60f74",
+    "bd8cd14f-cfd6-4161-8b4f-bc40757a37a3": "dfa16175dc515ee2b4e111b0152c5cdcd70781fb551b7a2d24343aabddd9cecd",
+    "f6e57f1d-b499-481a-b4d9-22f3b489aa27": "50f94eedb2f9990fde906743f6585d0203b9ae01de4e613c8478355f4693253e",
+    "07cdca53-7c03-4c83-83b1-e2047f12a337": "191dea74b2258f52128073e5482ee5a211cda67d6422effb1d75c31fb5ab3e0f",
+    "1475c600-b4a0-4575-9fef-3d8b7bf2a62c": "6f509eae14aabb1b9a4a53e951b2904d0221efd435f2e484beaa3ad10acfba5f",
+    "58f45d76-c357-4a43-90c3-b493a44589ef": "69e68c373e27100729868b119923de0d3bc1f53671c7b1584234b67e650f7707",
+    "68b01767-cec5-4b62-a7fd-0b37103c0dbf": "650ecfee6ba75aecba11bd9c27190a20de5fd3652be8b6a68274f46231c79fbd",
+    "ab16cb6b-f5c4-48e1-93b9-c95052fe3fd5": "26a053220954d8e9bc3625a16583b47179ae2edda6c0c0a3fa214f98f6be93dc",
+    "d8291acf-db2c-4572-9e56-202465a587aa": "e30f9977f04fd386140617e6ee43e29cbac74ee973c203fb32b2ce505a63736c"
+  }
+}
