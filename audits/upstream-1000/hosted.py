@@ -80,6 +80,7 @@ def run(args):
         if task=='satb-audio-transcription':
             subprocess.run(['docker','build','-t','reward-order:tb41-satb','-'],check=True,
                 input=b'FROM reward-order:tb41-py13\nRUN pip install --only-binary=:all: --no-cache-dir lxml==5.4.0\n')
+    args.raw=raw
     args.files=base/'files'
     args.out=tmp/'pairs'
     args.out.mkdir(exist_ok=True)
