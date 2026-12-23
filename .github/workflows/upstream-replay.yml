@@ -5,7 +5,7 @@ permissions:
   contents: read
 jobs:
   plan:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04-arm
     outputs:
       matrix: ${{ steps.delta.outputs.matrix }}
     steps:
@@ -17,6 +17,10 @@ jobs:
           python3 -m venv "$RUNNER_TEMP/env"
           "$RUNNER_TEMP/env/bin/python" -m pip install -q httpx==0.28.1
           echo "matrix=$("$RUNNER_TEMP/env/bin/python" -EsB audits/upstream-1000/hosted.py plan)" >> "$GITHUB_OUTPUT"
+      - name: Smoke test the hosted archive and container path before fan-out
+        run: |
+          "$RUNNER_TEMP/env/bin/python" -EsB audits/upstream-1000/hosted.py "$RUNNER_TEMP/smoke" fin-saccr-rwa 0 --first
+          python3 -c 'import json,sys; assert json.load(open(sys.argv[1]))[0]["status"]=="paired"' "$RUNNER_TEMP/smoke/summary.json"
   compare:
     needs: plan
     runs-on: ubuntu-24.04-arm

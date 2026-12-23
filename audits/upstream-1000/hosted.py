@@ -58,6 +58,8 @@ def run(args):
     job=next(e for e in plan() if e['task']==task and e['index']==args.index)
     pins=load('tb_sources.json')
     rows=[r for r in load('roster.json') if r['task']==task and r['benchmark']=='terminal-bench-4.0'][args.index::job['parts']]
+    if getattr(args,'first',False):
+        rows=rows[:1]
     tmp=args.work.resolve()
     tmp.mkdir(parents=True,exist_ok=True)
     os.umask(0o077)
@@ -103,6 +105,7 @@ if __name__=='__main__':
         p.add_argument('task')
         p.add_argument('index',type=int)
         p.add_argument('--workers',type=int,default=3,choices=range(1,5))
+        p.add_argument('--first',action='store_true')
         p.add_argument('--built',action='store_true')
         p.add_argument('--raw',type=Path)
         run(p.parse_args())

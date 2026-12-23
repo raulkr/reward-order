@@ -38,6 +38,10 @@ def source(root, task, release):
         if p.is_file():
             actual[p.relative_to(folder).as_posix()] = sha256(p.read_bytes()).hexdigest()
     assert actual == {k:v['sha256'] for k,v in pinned.items()},task
+    # Public grader code only. The host cache is mode 0700 and the container
+    # drops DAC_OVERRIDE, so its bind mount must be readable independently.
+    for item in (folder/'tests',*(folder/'tests').rglob('*')):
+        item.chmod(0o755 if item.is_dir() else 0o644)
     return str(folder/'tests')
 
 
@@ -91,7 +95,12 @@ def run(group,args):
         raise
     if proc.returncode:
         (args.out/(job+'.err')).write_bytes(proc.stderr)
-        raise RuntimeError('Container failure '+job)
+        error=proc.stderr.decode('utf-8',errors='replace')
+        classes=['PermissionError','FileNotFoundError','OSError','CalledProcessError','JSONDecodeError','ValueError','AssertionError','RuntimeError','TypeError','KeyError']
+        diagnosis=next((c for c in classes if c in error),'container startup')
+        frames=[s.split('line ')[-1].split(',')[0] for s in error.splitlines()
+                if 'File "/runner.py", line ' in s and s.split('line ')[-1].split(',')[0].isdigit()]
+        raise RuntimeError(f'Container {job} exited {proc.returncode}: {diagnosis}, runner frames {frames}')
     lines=proc.stdout.splitlines()
     assert len(lines)==len(items)
     for row,part,line in zip(group,items,lines):
