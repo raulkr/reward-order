@@ -13,7 +13,7 @@ import importlib.util
 spec = importlib.util.spec_from_file_location('archive_fetcher', HERE.parent/'attempts-1000/fetch.py')
 old_fetch = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(old_fetch)
-old_fetch.CAP = 480 << 20
+old_fetch.CAP = 600 << 20
 
 def fetch_rows(rows, dest, workers=4):
     os.umask(0o077)
