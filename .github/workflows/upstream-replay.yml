@@ -1,0 +1,44 @@
+name: Replay changed Harbor graders
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.delta.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: delta
+        run: |
+          python3 -m venv "$RUNNER_TEMP/env"
+          "$RUNNER_TEMP/env/bin/python" -m pip install -q httpx==0.28.1
+          echo "matrix=$("$RUNNER_TEMP/env/bin/python" -EsB audits/upstream-1000/hosted.py plan)" >> "$GITHUB_OUTPUT"
+  compare:
+    needs: plan
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify both GitHub source trees and replay the same saved outputs
+        env:
+          TASK: ${{ matrix.task }}
+          PART: ${{ matrix.index }}
+        run: |
+          python3 -m venv "$RUNNER_TEMP/env"
+          "$RUNNER_TEMP/env/bin/python" -m pip install -q httpx==0.28.1
+          "$RUNNER_TEMP/env/bin/python" -EsB audits/upstream-1000/hosted.py "$RUNNER_TEMP/private" "$TASK" "$PART"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: replay-${{ matrix.task }}-${{ matrix.index }}
+          path: ${{ runner.temp }}/private/summary.json
+          if-no-files-found: error
+          retention-days: 14
