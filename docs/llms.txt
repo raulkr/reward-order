@@ -1,5 +1,13 @@
 # Reward Order
 
+## What changed on 1,000 real Harbor attempts?
+
+[Explore the audit](https://raulkr.github.io/reward-order/attempts-1000/) · [JSON](https://raulkr.github.io/reward-order/attempts-1000/results.json) · [CSV](https://raulkr.github.io/reward-order/attempts-1000/results.csv) · [Method and code](https://github.com/raulkr/reward-order/tree/v0.8.0/audits/attempts-1000) · [Paired results](https://raulkr.github.io/reward-order/attempts-1000/monthly.json)
+
+We screened 1,000 public submissions across 130 tasks on five benchmark releases. Targeted AI-assisted review found **seven well-supported false rejections on three tasks**. Exploratory rules flagged 177 submissions, including six of the seven. The seventh was a workbook with valid formulas. This selected sample cannot estimate a benchmark-wide error rate.
+
+In a separate comparison within that sample, changing just the monthly revenue answer key to match [Snowflake PR #9](https://github.com/Snowflake-Labs/data-eng-bench/pull/9) moved five of six local scores from zero to one. Three are among the seven above. Two lack complete setup evidence. No official scores changed.
+
 ## Replaying 84 real agent attempts
 
 [Explore all 84 attempts](https://raulkr.github.io/reward-order/replay-84/) · [JSON](https://raulkr.github.io/reward-order/replay-84/results.json) · [CSV](https://raulkr.github.io/reward-order/replay-84/results.csv) · [Method and code](https://github.com/raulkr/reward-order/tree/v0.7.0/audits/replay-84) · [GitHub run](https://github.com/raulkr/reward-order/actions/runs/50772176030)

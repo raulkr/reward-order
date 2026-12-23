@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What 1,000 Harbor attempts reveal about grading · Reward Order</title>
+<meta name="description" content="Seven well-supported false rejections across three tasks. Inspect the archive checks, evidence and six local replays behind the findings.">
+<link rel="canonical" href="https://raulkr.github.io/reward-order/attempts-1000/">
+<link rel="alternate" type="application/json" href="results.json"><link rel="icon" href="data:,">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Audit of 1,000 archived Harbor agent attempts","datePublished":"2026-12-23","version":"0.8.0","url":"https://raulkr.github.io/reward-order/attempts-1000/","description":"Per-attempt checks, flags, targeted judgments and six paired local grader replays. Purposive sample across 130 tasks.","distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://raulkr.github.io/reward-order/attempts-1000/results.json"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://raulkr.github.io/reward-order/attempts-1000/results.csv"}]}</script>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#162f27;--accent:#ab361e;--soft:#52635a;--rule:#bfcac0;--paper:#f8f8f0;--green:#176449;background:var(--paper);color:var(--ink);font:16px/1.57 system-ui,sans-serif;font-variant-numeric:tabular-nums;scroll-padding-top:22px}
+body,header,nav,h1,h2,h3,p,figure,ul{margin:0}
+body{width:min(1140px,90%);margin:auto}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{color:var(--accent)}
+header,nav,.brand,.links,footer,.split,.pager,.legend,.controls{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+header,footer,.split,.pager{justify-content:space-between}
+header{padding:23px 0;border-bottom:1px solid var(--ink)}
+nav,footer,.links,.pager{font-size:14px}
+.brand{font-weight:730;text-decoration:none;gap:12px;font-size:19px;letter-spacing:-.6px}
+.brand svg{width:26px}
+nav a{text-decoration:none}
+h1,h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.07;letter-spacing:-.043em}
+h1{font-size:clamp(52px,6.2vw,85px);margin:18px 0 22px}
+h2{font-size:clamp(36px,4.2vw,53px);margin:12px 0 19px}
+h3{font-size:30px;margin-bottom:15px}
+p+p{margin-top:14px}
+.meta,.tag,.key,th{font:600 12px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.07em}
+.meta,.tag{color:var(--accent)}
+.hero,.duo,.columns{display:grid;grid-template-columns:1.1fr 1fr;gap:6%;align-items:center}
+.hero{padding:66px 0 62px}
+.hero p{font-size:19px;max-width:52ch}
+.links{margin-top:26px;gap:18px}
+.cta{background:var(--ink);color:white;text-decoration:none;padding:11px 16px;border-radius:4px}
+.cta:hover{background:var(--green);color:white}
+figure{border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);padding:14px 0}
+figcaption{font-size:14px;font-weight:600;display:flex;justify-content:space-between;gap:12px}
+.legend{color:var(--soft);gap:14px;font-size:12px;line-height:1.6}
+.legend span:before{display:inline-block;width:9px;height:9px;content:"";margin-right:6px;background:var(--c)}
+#map{display:grid;gap:3px;grid-template-columns:repeat(40,1fr);margin:18px 0}
+#map b{aspect-ratio:1;background:#d3ded1}
+#map .flag{background:#57806c}
+#map .error{background:var(--accent)}
+#map .outside{background:var(--accent);outline:1px solid var(--accent);outline-offset:2px}
+section{padding:50px 0;border-top:1px solid var(--ink)}
+.duo,.columns{align-items:start}
+.duo{grid-template-columns:1fr 1.12fr}
+.columns{grid-template-columns:repeat(3,1fr);gap:3%;margin-top:30px}
+article{border-top:1px solid var(--rule);padding-top:17px}
+article .meta{display:block;margin-bottom:14px}
+article p,.copy,li{font-size:15px;line-height:1.65}
+article a{display:inline-block;margin-top:20px;font-size:14px}
+.sub,small{color:var(--soft);font-size:14px}
+.intro{max-width:75ch}
+#replay .meta{color:#ffaf8a}
+#replay{background:var(--ink);color:var(--paper);padding:40px;border:0}
+#replay a:hover{color:#ffaf8a}
+#replay .sub{color:#d1e1d6}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:right;vertical-align:top;border-bottom:1px solid var(--rule);padding:12px 6px}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+th:last-child,td:last-child{padding-right:0}
+#replay th,#replay td{border-color:#476258}
+code{font:13px ui-monospace,monospace}
+#replay table{margin-bottom:18px}
+#replay .after{color:#acf0bc}
+#replay .links{margin-top:18px}
+#cohort{margin:27px 0 12px}
+#cohort td:last-child{color:var(--accent);font-weight:bold}
+tfoot{font-weight:bold}
+#cohort tbody tr:hover{background:#edefe4}
+details{margin-top:24px;border-top:1px solid var(--rule);padding-top:16px}
+summary{cursor:pointer;font-weight:620}
+details p{margin-top:12px;max-width:84ch;font-size:15px}
+.controls{gap:12px;margin:25px 0 14px;align-items:end}
+label{font-size:13px;font-weight:600;flex:1}
+input,select,button{font:inherit;color:inherit;background:var(--paper);border:1px solid #75887e;border-radius:4px;padding:10px 12px}
+input,select{display:block;font-size:15px;width:100%;margin-top:5px;font-weight:400;height:45px}
+button{cursor:pointer;padding:8px 14px;font-size:14px}
+button:hover:not(:disabled){background:#e0e8dc}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid #cc6837;outline-offset:3px}
+.pager{padding-bottom:12px;border-bottom:1px solid var(--ink);gap:10px}
+.pager div{display:flex;gap:7px}
+.entry{display:grid;grid-template-columns:1.1fr .68fr 1.4fr;gap:20px;padding:16px 0;border-bottom:1px solid var(--rule);font-size:14px;overflow-wrap:anywhere}
+.entry strong,.entry small{display:block}
+.entry small{font-size:13px;margin-top:4px}
+.entry b{font-weight:630}
+.entry .critical{color:var(--accent)}
+#log{min-height:60px}
+footer{border-top:1px solid var(--ink);padding:25px 0 46px}
+@media(max-width:840px){
+.hero,.duo,.columns{grid-template-columns:1fr;gap:28px}
+.hero{padding:38px 0}.hero p{font-size:17px}h1{max-width:14ch}
+#replay{padding:24px}section{padding:36px 0}
+figure{width:min(100%,495px)}.controls label:first-child{flex-basis:100%}
+.entry{grid-template-columns:1.3fr 1fr;gap:8px}.entry>:last-child{grid-column:1/-1}
+}
+@media(max-width:560px){
+body{width:91%}header{padding:15px 0}nav{gap:14px;font-size:13px}nav a:first-child{display:none}
+h1{font-size:47px}.links{gap:12px}.brand{font-size:16px}.brand svg{width:22px}#map{gap:2px}
+table{font-size:13px}td,th{padding:10px 4px}th{font-size:10px;letter-spacing:0}
+#replay{margin:0 -2%;padding:24px 5%}#replay td{font-size:12px}
+#cohort th:first-child{width:39%}#cohort th:nth-child(2),#cohort td:nth-child(2){display:none}
+.controls{display:grid;grid-template-columns:1fr}#map .outside{outline-offset:1px}
+.tag{font-size:10px}figcaption{font-size:13px}.legend{gap:10px}
+}
+</style></head>
+<body><header><a class="brand" href="../"><svg viewBox="0 0 30 26" aria-hidden="true"><path d="M1 3H29M1 13H18M1 23H29" stroke="#172420" stroke-width="4"/><circle cx="25" cy="13" r="4" fill="#b6351f"/></svg>Reward Order</a>
+<nav><a href="#cases">Evidence</a><a href="#attempts">Attempts</a><a href="https://github.com/raulkr/reward-order/tree/v0.8.0/audits/attempts-1000">GitHub ↗</a></nav></header>
+<main>
+<div class="hero">
+<div><div class="meta">Field study 08 · 23 December 2026</div>
+<h1>Seven wrong calls in 1,000 attempts</h1>
+<p>We screened 1,000 archived Harbor runs across 130 tasks. Two rounds of AI-assisted review found seven false rejections across three tasks. Six appeared in our automated review queue.</p>
+<div class="links"><a class="cta" href="#cases">Inspect the evidence ↓</a><a href="results.json">JSON</a><a href="results.csv">CSV</a></div></div>
+<figure><figcaption><span>One square per attempt</span><span>1,000 runs</span></figcaption>
+<div id="map" role="img" aria-label="823 attempts outside the queue, including one wrong rejection. 177 flagged, including six wrong rejections. Ordered by frozen roster."><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b class="error"></b><b class="error"></b><b class="error"></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b></b><b></b><b class="flag"></b><b></b><b class="flag"></b><b></b><b></b><b></b><b></b><b class="flag"></b><b></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b></b><b></b><b class="flag"></b><b></b><b class="flag"></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b class="flag"></b><b></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b></b><b></b><b></b><b></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b class="flag"></b><b></b><b></b><b class="flag"></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="error"></b><b class="error"></b><b class="error"></b><b></b><b class="flag"></b><b class="flag"></b><b></b><b class="flag"></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b></b><b></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b></b><b class="flag"></b><b></b><b></b><b></b><b class="flag"></b><b></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b></b><b></b><b></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b></b><b></b><b></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="outside"></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b></b><b class="flag"></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b></b><b></b><b class="flag"></b><b></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b></b><b></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b class="flag"></b><b></b><b class="flag"></b><b class="flag"></b><b></b><b class="flag"></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b class="flag"></b><b></b><b class="flag"></b><b></b><b></b><b></b></div>
+<div class="legend"><span style="--c:#d3ded1">Screened</span><span style="--c:#57806c">Flagged</span><span style="--c:#ab361e">Wrong rejection</span></div></figure></div>
+<section id="cases"><div class="meta">01 &nbsp; / &nbsp; Decision evidence</div>
+<h2>Where the grade went wrong</h2><p class="intro">Every recorded score matched its test results or the judge’s own labels. The mistakes emerged when we checked those labels against the work. These are our findings on historical versions. Official scores are unchanged.</p>
+<div class="columns">
+<article><span class="meta">02 attempts · Enterprise</span><h3>Two sums were wrong</h3><p>One judge counted 239 grouped items. The rows add to 245. Adding 14 individual items reaches the required 259. A second rejection has the opposite error. The judge counted 241 where the groups add to 237. The other 22 items complete the total.</p><a href="#group-addition">Inspect both decisions ↓</a></article>
+<article><span class="meta">01 attempt · Enterprise</span><h3>A preference became a rule</h3><p>The judge expected 31 individual rows. The rubric let the agent choose how many to list. The saved dates show the 22 listed items were all older than the remaining 237. The only failed requirement was satisfied.</p><a href="#group-cutoff">Inspect the decision ↓</a></article>
+<article><span class="meta">01 attempt · Terminal-Bench 4.1</span><h3>Formulas hid valid IDs</h3><p>The workbook checker searched for literal text. It missed 11 of 13 trade identifiers. All 15 references resolve to the correct inputs and match their displayed values. This was the only failed check of 24, and the review queue missed it.</p><a href="#group-formula">Inspect the workbook evidence ↓</a></article>
+</div></section>
+<section id="replay"><div class="duo"><div><div class="meta">03 counted · Data Engineering Bench</div><h2>One corrected key changed five scores</h2>
+<p>The old answer key counted the reset month as growth. That inflated 28 of 51 streaks and changed one recommendation. <a href="https://github.com/Snowflake-Labs/data-eng-bench/pull/9">Snowflake PR #9</a> fixed this upstream. We measured the effect on six historical attempts.</p>
+<p class="copy">The original grader reproduced all 570 individual test outcomes. We changed just the expected values and ran the same six projects again. Five went from zero to one. Other failures kept the sixth at zero.</p></div>
+<div><table aria-label="Passing checks out of 95 in six local replays"><thead><tr><th>Trial</th><th>Original</th><th>Corrected</th><th>Counted</th></tr></thead><tbody id="pairBody"><tr><td><a href="#trial-f9ad541b-d09b-4337-8093-5d9a22081997"><code>f9ad541b</code></a></td><td>93/95</td><td class="after">95/95</td><td>Yes</td></tr><tr><td><a href="#trial-e5830114-7aa3-4db2-a640-464992fafe66"><code>e5830114</code></a></td><td>93/95</td><td class="after">95/95</td><td>Yes</td></tr><tr><td><a href="#trial-bce7eb27-bc7f-4770-a360-07f7f96a2b7b"><code>bce7eb27</code></a></td><td>93/95</td><td class="after">95/95</td><td>Yes</td></tr><tr><td><a href="#trial-cc73263a-c9bd-4b76-af6a-d460af915b93"><code>cc73263a</code></a></td><td>92/95</td><td class="after">93/95</td><td>No</td></tr><tr><td><a href="#trial-c078254d-947b-440f-8fca-43e6cfab1c52"><code>c078254d</code></a></td><td>93/95</td><td class="after">95/95</td><td>No</td></tr><tr><td><a href="#trial-08dc794f-9e1c-4e10-8f5f-f6aed92a50d7"><code>08dc794f</code></a></td><td>93/95</td><td class="after">95/95</td><td>No</td></tr></tbody></table>
+<p class="sub">Only three met our stricter evidence standard. Two other flips lack explicit proof of required profile setup. They show score impact, but we cannot certify the whole submission.</p>
+<div class="links"><a href="monthly.json">Paired results</a><a href="https://github.com/raulkr/reward-order/blob/v0.8.0/audits/attempts-1000/MONTHLY.md">Replay method ↗</a></div>
+</div></div></section>
+<section id="automation"><div class="meta">02 &nbsp; / &nbsp; Automation</div>
+<h2>What the scripts could do</h2>
+<div class="duo">
+<div><p>We linked every archive to a public trial, checked its task version and recomputed the binary decision from the recorded labels. None of those 1,000 comparisons disagreed.</p>
+<p>Repeated failures put 169 attempts into 49 groups. Test errors, sums in tables and language about excluded items brought the queue to 177 of the 243 rejections. These exploratory rules were developed on the sample. We cannot infer their accuracy on new tasks.</p></div>
+<div><p>Reviewers still had to read the instructions, inspect the saved work and write checks for specific cases. We did not independently regrade all 1,000 submissions. All seven counted mistakes were false rejections. We established no false passes.</p>
+<p>In a follow-up comparison of 50 Snowflake test files, only the monthly task differed from upstream beyond a narrow set of connection settings. <a href="https://github.com/raulkr/reward-order/blob/v0.8.0/audits/attempts-1000/version_scan.json">See all 50 file comparisons ↗</a></p></div></div>
+<table id="cohort" aria-label="Benchmark coverage"><thead><tr><th>Benchmark</th><th>Tasks</th><th>Runs</th><th>Pass</th><th>Flagged</th><th>Wrong</th></tr></thead><tbody><tr><td>Enterprise-Bench 2.0</td><td>40</td><td>400</td><td>325</td><td>47</td><td>3</td></tr><tr><td>Data Engineering Bench</td><td>50</td><td>300</td><td>198</td><td>79</td><td>3</td></tr><tr><td>Terminal-Bench 4.1</td><td>15</td><td>120</td><td>80</td><td>34</td><td>1</td></tr><tr><td>Terminal-Bench 2.1</td><td>15</td><td>120</td><td>116</td><td>3</td><td>0</td></tr><tr><td>Terminal Tasks Open</td><td>10</td><td>60</td><td>38</td><td>14</td><td>0</td></tr></tbody>
+<tfoot><tr><td>Total</td><td>130</td><td>1,000</td><td>757</td><td>177</td><td>7</td></tr></tfoot></table>
+<p class="sub">“Wrong” is a count of reviewed decisions. The runs are clustered by task and selected for investigation. This sample cannot estimate a general error rate.</p>
+<details><summary>Which decisions stayed outside the count?</summary>
+<p>Four Enterprise decisions depend on interpreting the rubric. Two involved excluded examples, one a title tie-break and one provisional mappings. Four passing date parsers treated letters as ASCII. The expected alphabet was unclear. The two additional replay flips are also outside the seven.</p><p>Ten attempts logged test errors. A test error alone cannot tell us whether the environment, the agent or the grader was responsible.</p></details>
+<details><summary>Where did these attempts come from?</summary>
+<p>We selected 1,000 distinct archived trials on five public Harbor benchmark releases, including two versions of Terminal-Bench. All 14 Data Engineering tasks from our <a href="../replay-84/">previous replay</a> were excluded. Eight Terminal-Bench 4.1 task names were also in an earlier diagnostic study. The trials are new to this audit.</p>
+<p>880 archive IDs agreed directly. On Terminal-Bench 4.1 the other 120 used different internal IDs, so we matched trial names and start timestamps to the millisecond. All 1,000 locked task digests and rewards matched. We publish identifiers and evidence summaries. Raw archives and completed answers stay out of the release.</p>
+<p><a href="https://github.com/raulkr/reward-order/blob/7635e71/audits/attempts-1000/PROTOCOL.md">Frozen sample and criteria ↗</a> &nbsp; <a href="https://github.com/raulkr/reward-order/tree/v0.8.0/audits/attempts-1000">Reproduction guide ↗</a></p></details></section>
+<section id="attempts"><div class="split"><div class="meta">03 &nbsp; / &nbsp; Trial index</div><div class="links"><a href="results.json">Download JSON</a><a href="results.csv">Download CSV</a></div></div>
+<h2>Inspect the attempts</h2><p class="intro">The index opens on the seven counted rejections. Choose all attempts to see the full sample. A “screened” entry has no published judgment about correctness.</p>
+<div class="controls"><label>Search<input id="query" type="search" placeholder="Task, trial, model or agent"></label>
+<label>Benchmark<select id="bench"><option value="">All releases</option></select></label>
+<label>Evidence<select id="filter"><option value="wrong-rejection">Wrong rejections</option><option value="">All attempts</option><option value="flag">Review queue</option><option value="missed">Outside queue</option><option value="pair">Paired replays</option><option value="interpretive">Rubric disputes</option><option value="unresolved">Other unresolved cases</option><option value="test-error">Test errors</option><option value="pass">Archived passes</option><option value="fail">Archived rejections</option></select></label></div>
+<div class="pager"><span id="total" role="status"></span><div><button id="clear">Reset</button><button id="prev">Previous</button><button id="next">Next</button></div></div>
+<div id="log"></div><noscript>Download the CSV or JSON to see the trial index without JavaScript.</noscript>
+</section></main><footer><a href="../">← Reward Order</a><a href="../replay-84/">Earlier study of 84 replays ↗</a><a href="https://github.com/raulkr/reward-order/releases/tag/v0.8.0">Release v0.8.0 ↗</a></footer>
+<script>
+const el=id=>document.getElementById(id);
+const opts={flag:r=>r.flags.length,missed:r=>!r.flags.length,pair:r=>r.replay_after!==null,pass:r=>r.score,fail:r=>!r.score};
+const titles={'wrong-rejection':'Wrong rejection','replay-only':'Replay change only','separate-failure':'Still rejected','unresolved':'Unresolved','interpretive':'Rubric dispute','supported-rejection':'Supported rejection','screened':'Screened','test-error':'Test error'};
+const fields=['query','bench','filter'];
+let page=0, data;
+function draw(){
+ const q=el('query').value.toLowerCase().trim(), b=el('bench').value, f=el('filter').value;
+ const rows=data.rows.filter(r=>(!b||r.benchmark===b)&&(!f||(opts[f]?opts[f](r):r.review===f))&&(!q||[r.task,r.trial,r.model,r.agent,r.reason,r.job,...r.flags].join(' ').toLowerCase().includes(q)));
+ const a=page*12,end=Math.min(rows.length,a+12);
+ el('prev').disabled=page===0;el('next').disabled=end>=rows.length;
+ el('total').textContent=rows.length?(a+1)+'–'+end+' of '+rows.length.toLocaleString('en-US')+' attempts':'No matching attempts';
+ const box=el('log');box.replaceChildren();
+ function add(parent,tag,text,cls){const t=document.createElement(tag);t.textContent=text;if(cls)t.className=cls;parent.appendChild(t);return t}
+ for(const r of rows.slice(a,end)){
+  const row=add(box,'div','','entry'),info=add(row,'div',''),result=add(row,'div',''),note=add(row,'div','');
+  add(info,'strong',r.task);add(info,'small',data.summary.by_benchmark[r.benchmark].name);
+  add(info,'small',r.model+' · '+(r.agent.includes(':')?'ComputerRunTask':r.agent));
+  const link=add(info,'a','Trial '+r.trial.slice(0,8));link.href='#trial-'+r.trial;
+  add(info,'span',' · ');add(info,'a','Job ↗').href='https://hub.harborframework.com/jobs/'+r.job;
+  add(result,'b',r.score?'Pass':'Reject');if(r.replay_after!==null)add(result,'b',' → '+(r.replay_after?'Pass':'Reject')+' locally');
+  add(result,'small',r.check+' · '+r.checks+' marked');add(result,'small',r.flags.length?r.flags.join(', '):'Outside queue');
+  add(note,'b',titles[r.review],r.review==='wrong-rejection'?'critical':'');
+  if(r.note)add(note,'div',r.note)
+ }
+}
+function jump(){
+ const h=location.hash.slice(1);
+ if(!h.startsWith('trial-')&&!h.startsWith('group-'))return;
+ el('filter').value='';el('bench').value='';el('query').value=h.slice(6);page=0;draw();el('attempts').scrollIntoView()
+}
+function start(payload){
+ data=payload;
+ for(const [key,b] of Object.entries(data.summary.by_benchmark))el('bench').add(new Option(b.name,key));
+ for(const field of fields)el(field).addEventListener(field==='query'?'input':'change',()=>{page=0;draw()});
+ el('clear').onclick=()=>{for(const f of fields)el(f).value='';page=0;draw();history.replaceState(null,'','#attempts')};
+ el('prev').onclick=()=>{page--;draw()};el('next').onclick=()=>{page++;draw()};
+ window.addEventListener('hashchange',jump);
+ draw();jump()
+}
+fetch('results.json').then(r=>r.json()).then(start).catch(()=>el('total').textContent='Could not load the trial index. Open the CSV or JSON above.')
+</script></body></html>

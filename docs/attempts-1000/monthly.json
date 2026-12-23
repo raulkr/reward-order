@@ -1,0 +1,204 @@
+{
+  "task": "dbt-monthly-channel-revenue",
+  "image": "ghcr.io/snowflake-labs/data-eng-bench-base@sha256:44ba3dcf5690da2752aa8c0874ffe4c73b124ca0b61b8979b93fe2eb4643b5ca",
+  "task_digest": "sha256:b330764a838a6ccc251de5811ba522e7a0e9033d1177cdeca55548246ba05f51",
+  "files": {
+    "instruction.md": "bb83be9e12a221f29a80eb91e17e773254aac2ec15c5ccd75b332488b93382cb",
+    "tests/test.sh": "e204c50c64e462ccb35ae98fd6fc3067fa1f8e48dd33f39fa3314225b3f9508f",
+    "tests/test_outputs.py": "b7133d415cffe777928192a0778f7b2b5d2fa738d6c15a6750d439b071d7c6ac"
+  },
+  "corrected_sha256": "53634f5704487305bad15d6b286832be0a696554d065cfce988d323a38186c41",
+  "attempts": [
+    {
+      "trial": "f9ad541b-d09b-4337-8093-5d9a22081997",
+      "overlay_sha256": "6958a30a9cb0e7307b4b8b77b290fe35fb733f12cbeacbff7a4d50dd211b35c7",
+      "archived": {
+        "reward": 0,
+        "passed": 93,
+        "failed": 2,
+        "failed_ids": [
+          "TestAllRowsGroundTruth::test_all_rows_strategic_recommendation",
+          "TestAllRowsGroundTruth::test_all_rows_consecutive_growth"
+        ],
+        "status_sha256": "5fccc9020b74b87cb14f505242c9825534f2bbf1715d12f06225c62e645ac0f6"
+      },
+      "original": {
+        "reward": 0,
+        "passed": 93,
+        "failed": 2,
+        "failed_ids": [
+          "TestAllRowsGroundTruth::test_all_rows_strategic_recommendation",
+          "TestAllRowsGroundTruth::test_all_rows_consecutive_growth"
+        ],
+        "status_sha256": "5fccc9020b74b87cb14f505242c9825534f2bbf1715d12f06225c62e645ac0f6"
+      },
+      "patched": {
+        "reward": 1,
+        "passed": 95,
+        "failed": 0,
+        "failed_ids": [],
+        "status_sha256": "da66966a0bfef74cae0227791eb60afc9758955255b9c3f50e69a8741458b4ba"
+      }
+    },
+    {
+      "trial": "e5830114-7aa3-4db2-a640-464992fafe66",
+      "overlay_sha256": "0bed5e9a67b811a6efa49aa06095619383ea094d475246051b69600f0b315f39",
+      "archived": {
+        "reward": 0,
+        "passed": 93,
+        "failed": 2,
+        "failed_ids": [
+          "TestAllRowsGroundTruth::test_all_rows_strategic_recommendation",
+          "TestAllRowsGroundTruth::test_all_rows_consecutive_growth"
+        ],
+        "status_sha256": "5fccc9020b74b87cb14f505242c9825534f2bbf1715d12f06225c62e645ac0f6"
+      },
+      "original": {
+        "reward": 0,
+        "passed": 93,
+        "failed": 2,
+        "failed_ids": [
+          "TestAllRowsGroundTruth::test_all_rows_strategic_recommendation",
+          "TestAllRowsGroundTruth::test_all_rows_consecutive_growth"
+        ],
+        "status_sha256": "5fccc9020b74b87cb14f505242c9825534f2bbf1715d12f06225c62e645ac0f6"
+      },
+      "patched": {
+        "reward": 1,
+        "passed": 95,
+        "failed": 0,
+        "failed_ids": [],
+        "status_sha256": "da66966a0bfef74cae0227791eb60afc9758955255b9c3f50e69a8741458b4ba"
+      }
+    },
+    {
+      "trial": "bce7eb27-bc7f-4770-a360-07f7f96a2b7b",
+      "overlay_sha256": "3cd40718f352517115fb8eabdc0eb5be333f87f870b56b5a2e828eb082492bb3",
+      "archived": {
+        "reward": 0,
+        "passed": 93,
+        "failed": 2,
+        "failed_ids": [
+          "TestAllRowsGroundTruth::test_all_rows_strategic_recommendation",
+          "TestAllRowsGroundTruth::test_all_rows_consecutive_growth"
+        ],
+        "status_sha256": "5fccc9020b74b87cb14f505242c9825534f2bbf1715d12f06225c62e645ac0f6"
+      },
+      "original": {
+        "reward": 0,
+        "passed": 93,
+        "failed": 2,
+        "failed_ids": [
+          "TestAllRowsGroundTruth::test_all_rows_strategic_recommendation",
+          "TestAllRowsGroundTruth::test_all_rows_consecutive_growth"
+        ],
+        "status_sha256": "5fccc9020b74b87cb14f505242c9825534f2bbf1715d12f06225c62e645ac0f6"
+      },
+      "patched": {
+        "reward": 1,
+        "passed": 95,
+        "failed": 0,
+        "failed_ids": [],
+        "status_sha256": "da66966a0bfef74cae0227791eb60afc9758955255b9c3f50e69a8741458b4ba"
+      }
+    },
+    {
+      "trial": "cc73263a-c9bd-4b76-af6a-d460af915b93",
+      "overlay_sha256": "d611c0db6d82d5785bf3628e53d094c5cb2fc1e2c48ea9c2af2f47c7beb7f36f",
+      "archived": {
+        "reward": 0,
+        "passed": 92,
+        "failed": 3,
+        "failed_ids": [
+          "TestAllRowsGroundTruth::test_all_rows_strategic_recommendation",
+          "TestAllRowsGroundTruth::test_all_rows_performance_tier",
+          "TestAllRowsGroundTruth::test_all_rows_consecutive_growth"
+        ],
+        "status_sha256": "b66a3c3ac30a7b1063869038498db846600aaf988201267dcbb5c701a128f19c"
+      },
+      "original": {
+        "reward": 0,
+        "passed": 92,
+        "failed": 3,
+        "failed_ids": [
+          "TestAllRowsGroundTruth::test_all_rows_strategic_recommendation",
+          "TestAllRowsGroundTruth::test_all_rows_performance_tier",
+          "TestAllRowsGroundTruth::test_all_rows_consecutive_growth"
+        ],
+        "status_sha256": "b66a3c3ac30a7b1063869038498db846600aaf988201267dcbb5c701a128f19c"
+      },
+      "patched": {
+        "reward": 0,
+        "passed": 93,
+        "failed": 2,
+        "failed_ids": [
+          "TestAllRowsGroundTruth::test_all_rows_strategic_recommendation",
+          "TestAllRowsGroundTruth::test_all_rows_performance_tier"
+        ],
+        "status_sha256": "ef6d185cdfaa300532ac7f8266ee96be274248c6a94df9ff3318c8a6327d7ebd"
+      }
+    },
+    {
+      "trial": "c078254d-947b-440f-8fca-43e6cfab1c52",
+      "overlay_sha256": "cc762c28ef2b89d4c2e3e6913a175c7b5244afcd09936fc8c29b4e00af182a75",
+      "archived": {
+        "reward": 0,
+        "passed": 93,
+        "failed": 2,
+        "failed_ids": [
+          "TestAllRowsGroundTruth::test_all_rows_strategic_recommendation",
+          "TestAllRowsGroundTruth::test_all_rows_consecutive_growth"
+        ],
+        "status_sha256": "5fccc9020b74b87cb14f505242c9825534f2bbf1715d12f06225c62e645ac0f6"
+      },
+      "original": {
+        "reward": 0,
+        "passed": 93,
+        "failed": 2,
+        "failed_ids": [
+          "TestAllRowsGroundTruth::test_all_rows_strategic_recommendation",
+          "TestAllRowsGroundTruth::test_all_rows_consecutive_growth"
+        ],
+        "status_sha256": "5fccc9020b74b87cb14f505242c9825534f2bbf1715d12f06225c62e645ac0f6"
+      },
+      "patched": {
+        "reward": 1,
+        "passed": 95,
+        "failed": 0,
+        "failed_ids": [],
+        "status_sha256": "da66966a0bfef74cae0227791eb60afc9758955255b9c3f50e69a8741458b4ba"
+      }
+    },
+    {
+      "trial": "08dc794f-9e1c-4e10-8f5f-f6aed92a50d7",
+      "overlay_sha256": "45283ecbfe52ceff0f22c9c46d8d062d637277dd7631cffb6c8440bb72a09281",
+      "archived": {
+        "reward": 0,
+        "passed": 93,
+        "failed": 2,
+        "failed_ids": [
+          "TestAllRowsGroundTruth::test_all_rows_strategic_recommendation",
+          "TestAllRowsGroundTruth::test_all_rows_consecutive_growth"
+        ],
+        "status_sha256": "5fccc9020b74b87cb14f505242c9825534f2bbf1715d12f06225c62e645ac0f6"
+      },
+      "original": {
+        "reward": 0,
+        "passed": 93,
+        "failed": 2,
+        "failed_ids": [
+          "TestAllRowsGroundTruth::test_all_rows_strategic_recommendation",
+          "TestAllRowsGroundTruth::test_all_rows_consecutive_growth"
+        ],
+        "status_sha256": "5fccc9020b74b87cb14f505242c9825534f2bbf1715d12f06225c62e645ac0f6"
+      },
+      "patched": {
+        "reward": 1,
+        "passed": 95,
+        "failed": 0,
+        "failed_ids": [],
+        "status_sha256": "da66966a0bfef74cae0227791eb60afc9758955255b9c3f50e69a8741458b4ba"
+      }
+    }
+  ]
+}

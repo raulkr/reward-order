@@ -1,0 +1,469 @@
+{
+  "commit": "74d4bcd4192e1959754f683841f9f602b8bc86e1",
+  "file": "tests/test_outputs.py",
+  "tasks": [
+    {
+      "task": "dbt-campaign-roi-analysis",
+      "digest": "sha256:5cd15bee0141bd59e2b1972c0acc96b6a39077e10bc5ab5231659779268e7c07",
+      "hub_sha256": "9538bcbbb271429cb03726d45eb91cd3c6b3271f4c33792dbc775c45c0a0b16e",
+      "git_sha256": "5f07ad21ea37d64a53d6271f997e6e97fb8b8b4d71ad364998b32ecc8ac46df7",
+      "line_counts": {
+        "host": 4
+      }
+    },
+    {
+      "task": "dbt-consolidate",
+      "digest": "sha256:2c68753e77a563234d0cb5cc1beac1c25d25e712ebc3309939d6f7ebd593052a",
+      "hub_sha256": "3069ddae63b98afbf1bc6f72eb100529e366e4331c1a8dccbc5de36929eea57f",
+      "git_sha256": "492c05fb743eafb2351023be59e6ce3220326539c9eb4de2e3b68f93d190ac29",
+      "line_counts": {
+        "host": 4,
+        "schema": 2
+      }
+    },
+    {
+      "task": "dbt-coupon-effectiveness",
+      "digest": "sha256:5c5299574079e42a88568421b6fe05b94aa730b16a4d59c834119986aad5fd7d",
+      "hub_sha256": "42e45c1a92bd51f3e323fc137a384727abe9ea4b137b8731b8d9542f19515c73",
+      "git_sha256": "2fcc0290a20e87e720731a1bc310b06063722b07e4605b802ce8a91e1c492693",
+      "line_counts": {
+        "host": 4,
+        "schema": 2
+      }
+    },
+    {
+      "task": "dbt-customer-churn-cohorts",
+      "digest": "sha256:481eb67410c97a9af4a69bcb651c31b69d46114e4349cf12a3ef4b272197f49e",
+      "hub_sha256": "16e3c40cba3e0db83dc643f4c0c4d9f6f4549cc59949cd662844d02a3cfc9ab5",
+      "git_sha256": "048fa30f92ca6a0bdd62f26a56fb08f90c403ad747cb7ac305cff1926cf201e3",
+      "line_counts": {
+        "host": 8
+      }
+    },
+    {
+      "task": "dbt-customer-churn-early-warning",
+      "digest": "sha256:f5cca230c070dbf79cf2c38f26ec46b744dbcef8b5ff8143f6514367e009d0a7",
+      "hub_sha256": "ace73448c7dde035db30d1615c9cd8a6b34d6cad74738f0bd7cdaca65cb4d773",
+      "git_sha256": "05c5ac83aa8b2a8ab2dd7a5877fd00198eca2787e4198762ddb754d02ef3aa73",
+      "line_counts": {
+        "host": 4
+      }
+    },
+    {
+      "task": "dbt-customer-cross-sell-insights",
+      "digest": "sha256:f9f735ae0aa08bb1e77cd577b298b40bb7d5e05fae34b528853389527cb47e78",
+      "hub_sha256": "07433b006f611449d0761ff216a57b71daee906b37bb22a0bc0d62f1925c1872",
+      "git_sha256": "7272c5fa4c711224ef5b434826960920536daf17fb8a9f5a4d4544dfca42d7d4",
+      "line_counts": {
+        "host": 4
+      }
+    },
+    {
+      "task": "dbt-customer-lifecycle-journey",
+      "digest": "sha256:c1fa6747aae64c544c4b1c7edfcb93499d7a46e121bdb3ef34ea1254819b6e74",
+      "hub_sha256": "dbe6bec404cdef48ba3b36af18dac1297e7279860211842116529a74a4842e5a",
+      "git_sha256": "dce6672ecc9e7a0a509fc75e9ae9e473b1ee712db6548e4753ddfa6edea0330f",
+      "line_counts": {
+        "host": 4
+      }
+    },
+    {
+      "task": "dbt-customer-lifetime-value",
+      "digest": "sha256:5996e56602bf0f3bfad4f847ac23c64e992df79ab327ee738bff56c6caa49337",
+      "hub_sha256": "8b9a3f8176d2d5bb036c075b6b8613b27eb914d615a4c0f793f81a6c5aa98b24",
+      "git_sha256": "a7cf0be7114a5b8f2e6b278fb29c37985c0d6c9461abe3113fd82a41112f2627",
+      "line_counts": {
+        "host": 4
+      }
+    },
+    {
+      "task": "dbt-customer-retention-risk",
+      "digest": "sha256:68b88de9271d43448f46be84d5b7d4f0a1cc206a3915f675b1d3a21d357341ee",
+      "hub_sha256": "63078c4aba0b8691059ec5d00ef017ac3b204f96426c7631ab951603d1503ddf",
+      "git_sha256": "db141d3925cf2ee2035bc37471c9de3f6e5ef81aa453f3a4fe7dee3ac094e53f",
+      "line_counts": {
+        "host": 4
+      }
+    },
+    {
+      "task": "dbt-daily-order-summary",
+      "digest": "sha256:829f17a029533afc9a730c041e033de749b962d5cab1225047b8b073ba33bb88",
+      "hub_sha256": "aa2a138a9c8c8ab1e08b379adf5e2e0a53279e27dda92f1571da25939f0e7397",
+      "git_sha256": "f5df5e6afc1a34f44e57b07c9df8c21f7a5c1a0ac9f8a75be2712b76af2d4cd6",
+      "line_counts": {
+        "host": 4,
+        "schema": 2
+      }
+    },
+    {
+      "task": "dbt-dq-macro-enforcement",
+      "digest": "sha256:e19e5a019aed53f9cf02c84b45dc70baa305ab2c799dabf32c4b7edfb073d69b",
+      "hub_sha256": "161efd5398e16156a983ed14a07a8a559aa10422a0c8cccd7317786cddea3ef5",
+      "git_sha256": "0520b86273b3772a80e45d68658987fbfd4a4c9c5d67bedc1c8fefa29fa285a1",
+      "line_counts": {
+        "host": 4
+      }
+    },
+    {
+      "task": "dbt-fix-cac-payback-waterfall",
+      "digest": "sha256:1902158773d3c8015116086837be95ad5c535ac807812c5fb45586a3d0596451",
+      "hub_sha256": "ca7d46be3845e71a9cb892c6c3472da63abbaa2d27720749d9eb218839e4c422",
+      "git_sha256": "e67176c7f6808e028a86b1ee3b6de42b9fc72e46aced6db40252d7e2a2642218",
+      "line_counts": {
+        "host": 4
+      }
+    },
+    {
+      "task": "dbt-fix-category-revenue",
+      "digest": "sha256:7c6d2a72c76bf99452bd972c4c38fd62b89b6d48672dcc3853a1c33721f68ff0",
+      "hub_sha256": "729ac4277275e6d7c2d883ad2cac8b12f015676fef28c2c9d7d244a4e74792f2",
+      "git_sha256": "b40893e40127814177c2e8aeca12cd9c0a26a635f5c17c60670c09479109762e",
+      "line_counts": {
+        "host": 4
+      }
+    },
+    {
+      "task": "dbt-fix-customer-churn",
+      "digest": "sha256:56f8bf32f275bac5455b2382b482a729568e92362948a81590c76aa96d1a7db0",
+      "hub_sha256": "950c7edf5de3bd87847c65534e96a07cf3467eb064f06cefcb3ca84e97f8beb8",
+      "git_sha256": "1d0e44a9663ee23b3e84a95cdd5dd4c6f6b95019d9116ff5a8db224ccb86502e",
+      "line_counts": {
+        "host": 4
+      }
+    },
+    {
+      "task": "dbt-fix-customer-snapshot-and-build-dimension",
+      "digest": "sha256:ccf91cd446cadeabaae2c585842b787b615de2abfdb48392be68f42660064702",
+      "hub_sha256": "9f288ee70642ae8801f9464e789b0971682526d1bbf7a20c1e5841ca47cbb6f1",
+      "git_sha256": "ebbaa9c81261bb2dcb5870394abdaaca29532e3bd044d3593d9786e06a8db4e2",
+      "line_counts": {
+        "host": 4
+      }
+    },
+    {
+      "task": "dbt-fix-division-by-zero",
+      "digest": "sha256:ff5d1b1bf87ad3d37815d8315c017d5746871868ab7c34a98000b1a2b644f623",
+      "hub_sha256": "88223b0d63b94fbbf9c3553329c25fc3038224259a1fd7ec709874a2126db35b",
+      "git_sha256": "3e47cc9167605bde35138bfe57f33987fc63775d791c8d7c7518638b52e80418",
+      "line_counts": {
+        "host": 4
+      }
+    },
+    {
+      "task": "dbt-fix-email-attribution",
+      "digest": "sha256:778cd964791fa4563e198148b4e5dc2dbc1bbc782615eff873ac215a508436cd",
+      "hub_sha256": "7c247651b3f7f48e3adaf6e7b83e5210a8430b4b89f3fd0e46c8d300e477bcfa",
+      "git_sha256": "465f291c5be35875c8df6c7e3f9307f48703778a39474ff5670019e55aa58139",
+      "line_counts": {
+        "host": 4,
+        "schema": 2
+      }
+    },
+    {
+      "task": "dbt-fix-inventory-balance",
+      "digest": "sha256:83b3669be0354cd6815aff9aac575e0033be960f395caced891ed907b5e563ec",
+      "hub_sha256": "1985d1b4dcdf8f3dcd4534ce5000f149e22e82900909eb3011da8c1b511b645a",
+      "git_sha256": "ab6cd076a1beb365fcbcc83e69e9603d69852d5ad0a2296da437e0aece2ec6c1",
+      "line_counts": {
+        "host": 4
+      }
+    },
+    {
+      "task": "dbt-fix-inventory-model",
+      "digest": "sha256:a67f25260c74ab712593775173e3eb4a2d571b805cbe8e5e6a5299ced2f3b65b",
+      "hub_sha256": "b9d1ba90ee6ae5172fa550aa924dae450a37b22f1da29ec2a90127410ba25a7d",
+      "git_sha256": "a5ce852b9507c04c4235ff8a0c6b5b37a24eda0693e19c2ad0e77355d09a5f37",
+      "line_counts": {
+        "host": 4
+      }
+    },
+    {
+      "task": "dbt-fix-marketing-attribution",
+      "digest": "sha256:32295291a01d0e0c9c702b06e7fc3ecd32e6e928c72d054efd32658265d54302",
+      "hub_sha256": "4538f02980cf3d30dd943c0b5d042e3be8567f917e9f19ed7d45bd1c9708f5cd",
+      "git_sha256": "16753a7b9316169e6c1dc74bec47daf0c555496c768681d52d8e900a1f9f53eb",
+      "line_counts": {
+        "host": 4
+      }
+    },
+    {
+      "task": "dbt-fraud-detection-model",
+      "digest": "sha256:da411f7330ba63e81e15538fc18a0d61d431d40956d33bf8b453d1eb30e65d67",
+      "hub_sha256": "88c0e1ae7cf587faa269902d62e166312999423d08b9a64aa73c467886795fd9",
+      "git_sha256": "4e980cb650b8868f86636f17360a12f21f2b749e5cb5e45bd59ee21b9573e311",
+      "line_counts": {
+        "host": 4
+      }
+    },
+    {
+      "task": "dbt-harbor-marketing-mix-model",
+      "digest": "sha256:dee76e5eb3124118f7b2d0b9ce1b150580f31fd3dd1494bb1cb8315b0914f548",
+      "hub_sha256": "6eac0d2b3b571844c45e7f49bc152208413552086508ecb8b9e59fac1bbea436",
+      "git_sha256": "639d3ef1dd6de4a15659542b51626455a33d1af642b7687564c46ef2d104009e",
+      "line_counts": {
+        "host": 4
+      }
+    },
+    {
+      "task": "dbt-harbor-product-affinity",
+      "digest": "sha256:beb945b94b83cce21a9ecc4fac51867d601b188f98adf8560738bd5a7b9575cc",
+      "hub_sha256": "c06454f755a8b5d1c21d5091f1f2663b89bd109cfe9783a471009a2d4eb53ed3",
+      "git_sha256": "8d2d7cdb87d641e3580c2691a5bc6abe2af84f3ef3e2279661d9da21c4d31636",
+      "line_counts": {
+        "host": 4
+      }
+    },
+    {
+      "task": "dbt-inventory-analysis",
+      "digest": "sha256:f7eb7779e12279d2ba437388a180446020fbf3d6d087a3ec5425a335d8b7053f",
+      "hub_sha256": "f4a9b30b92cdb30d3ded7dcf03a40f95de3cf33779cfe12ad878fc19ca799653",
+      "git_sha256": "d176ccef76befb1f30aa57684ce4be06fa92b215d452d515557cc8319d4866d8",
+      "line_counts": {
+        "host": 4,
+        "schema": 2
+      }
+    },
+    {
+      "task": "dbt-loyalty-points-analysis",
+      "digest": "sha256:648368ad34a83289062c4f99b285bd6e97f9611b6ef8c16a3aa9be7c3b8886b7",
+      "hub_sha256": "740e4c7229f0323031dd66b575ff295fdfb2ef31411a73e56beff7efebcec419",
+      "git_sha256": "846ba50445b4531ea956151d66d96494cf110474f7312b0db539023c36527e73",
+      "line_counts": {
+        "host": 4
+      }
+    },
+    {
+      "task": "dbt-monthly-channel-revenue",
+      "digest": "sha256:b330764a838a6ccc251de5811ba522e7a0e9033d1177cdeca55548246ba05f51",
+      "hub_sha256": "b7133d415cffe777928192a0778f7b2b5d2fa738d6c15a6750d439b071d7c6ac",
+      "git_sha256": "69b3434748d0cda20e9c8f285a8a9e2ff717596fbd381a8d7e658e325594d7b0",
+      "line_counts": {
+        "host": 4,
+        "schema": 2,
+        "other": 60
+      }
+    },
+    {
+      "task": "dbt-order-fulfillment-analytics",
+      "digest": "sha256:9fb017e61d50856cc95765ef3ef3570f9167ee137e68b00caf9cccc4e1e53018",
+      "hub_sha256": "2460968dc70426f5e8199c4ca8ae87949c5c4f6c51fd4bc944058ac306975f07",
+      "git_sha256": "1aa336a90dd720323dc24c3dfad599801b488ec1bb99421d6b5f534b8004815e",
+      "line_counts": {
+        "host": 6
+      }
+    },
+    {
+      "task": "dbt-order-fulfillment-metrics",
+      "digest": "sha256:cbc43fb170c32f26261c57d9871e8213157ce1687ae037db721d42a2921858ed",
+      "hub_sha256": "034f14036990474b4e85264377080ec831d28a65814a9ee52b3d253ea1fd04c5",
+      "git_sha256": "c810201f11e9686a242a98a3a0448f06fcb65c4cb2492ad4bd0c76403bb5c863",
+      "line_counts": {
+        "host": 4
+      }
+    },
+    {
+      "task": "dbt-product-affinity",
+      "digest": "sha256:db225bee8c7f5574ed240bc4745e95813345563cee012475000e63874f1724fb",
+      "hub_sha256": "d4280b8772f84b01bbed41d0a412fd47699e1834fa4dbc57fe864237102776c0",
+      "git_sha256": "3923291d8b461a657d7b55322c1f5dc8ebef08a066faeef7f475c91aa4da34fe",
+      "line_counts": {
+        "host": 4,
+        "schema": 2
+      }
+    },
+    {
+      "task": "dbt-product-category-analytics",
+      "digest": "sha256:3146a4b8baa28c8433abd87a9fe0d5670627e64114acad523db803cea23843a1",
+      "hub_sha256": "da4dce623bdded868e8fac454bd38cba1317817d6c097f70d28cbbe9ea8ace07",
+      "git_sha256": "d3dd78ea3db6bacfdafc7515183175fd28dc2edccf46721339a3175c4d67dbb8",
+      "line_counts": {
+        "host": 4
+      }
+    },
+    {
+      "task": "dbt-product-performance-metrics",
+      "digest": "sha256:90e9e81e54c2b3a328435d33b30d6db43ec59b2de2bfa2c834f2670d05f0a0e2",
+      "hub_sha256": "3949080f759efa68945fbc585687104f3b5dd5d59576c76f2043400354aedc3d",
+      "git_sha256": "22e3265995950abfa89960ac717377927e7b4df78ce6ad3290f227a3782ec20a",
+      "line_counts": {
+        "host": 4,
+        "schema": 2
+      }
+    },
+    {
+      "task": "dbt-product-return-rate-analysis",
+      "digest": "sha256:2023e7dc18ccdac62db2edaa0eebac1b5d3c612ac2b9c8e495032144bdaf7a0a",
+      "hub_sha256": "99575b7eddf1cbc67b773f2befeb75a98bb695b9e56d61e61019c125a264ed79",
+      "git_sha256": "642afca20b816563d9804aedd9ecd664474c0bfb38e9366615a742c7f86ad2ff",
+      "line_counts": {
+        "host": 4,
+        "schema": 2
+      }
+    },
+    {
+      "task": "dbt-receivables-aging-buckets",
+      "digest": "sha256:c96adc5e8b81a3c5404b1d583e9ad6b234fb6482c3691d525dcdead7b7195ad5",
+      "hub_sha256": "9959d45b3c753d7114c4a410ff6558a0fff0ff2b9e893f32264ffa6e160a0a82",
+      "git_sha256": "9fa8042d9433285268735c02cc06d50fc851d5e5fe636def10a5f4ef00247b9b",
+      "line_counts": {
+        "host": 4
+      }
+    },
+    {
+      "task": "dbt-retail-task-01-channel-revenue",
+      "digest": "sha256:03439dbb697b02d09fd01cf86998a73771453b32ba0e073b8d2626d6621dc701",
+      "hub_sha256": "4a8edd99efc29fb60db82449a633b31f6fa5f757acca3d86fa997659aa21ccc5",
+      "git_sha256": "bb459dd8837f05fef349c25348202e4dea06fcf56686e188cfa9dcbef9072b5e",
+      "line_counts": {
+        "host": 4
+      }
+    },
+    {
+      "task": "dbt-retail-task-07-cart-recovery",
+      "digest": "sha256:dd9a59ae736bbe368b03cf61eea5bf8b55ce1770f81b6af7bdc56b123ff49951",
+      "hub_sha256": "e9863ab99c67c134492c46b27fe4ea9af50b5ed26e30717a0986c98901d419c6",
+      "git_sha256": "13730ab775a0f4bd188a978b55cc72be9e962beb347e913a257106b0e1e5f193",
+      "line_counts": {
+        "host": 4
+      }
+    },
+    {
+      "task": "dbt-retail-task-10-trust-risk",
+      "digest": "sha256:26ea3c4f703a805e0f2c6b698d33150233d6bdbe3ece427b2b6cb09f6f1f9351",
+      "hub_sha256": "81994eea68ef0a9cce432d3db6e87d443270cf86f473c7e81ff9abce19501967",
+      "git_sha256": "58c7e672b14d11ad8bf0645b6e58f7822686ca68fd71eee4567eee6fd12e79a5",
+      "line_counts": {
+        "host": 4
+      }
+    },
+    {
+      "task": "dbt-rfm-customer-segmentation",
+      "digest": "sha256:6be4cec20df441748eda0617883047fa8f5ce54c2d663ad08c868a44e4a08939",
+      "hub_sha256": "0d8ac7fec4eec1462c75fc2a39e1591d65789499e3fc4e418d532877a54ef8df",
+      "git_sha256": "262f75345d7792f6962dbb126821b8dcc3af32815e25ee2adbafe6116937f74e",
+      "line_counts": {
+        "host": 4,
+        "schema": 2
+      }
+    },
+    {
+      "task": "dbt-rfm-customer-segmentation-2",
+      "digest": "sha256:b4c543263942a8196e71d8028cc53b96bc5e05810e949f9663d719b5fdd9f6de",
+      "hub_sha256": "4ef9e0a872d33fd6196c02ba1ff401753227befb74b208f4aa18a827dfce91b5",
+      "git_sha256": "636ea8e5079821a5cd719bbe47086338cde73f8579324219bc2f476e0e1dd4b8",
+      "line_counts": {
+        "host": 4
+      }
+    },
+    {
+      "task": "dbt-rfm-customer-tiering",
+      "digest": "sha256:648b341e21bb3bfa98f5fa9e0a0f4bd712c65dbec2d494be5df62276b411f80a",
+      "hub_sha256": "a3a5d62f278750fded6911a3e3c9ecd4eee997826996bc71bf9e20202ea7337f",
+      "git_sha256": "6edf37cf2ad9a34a958294f29d3ab2283202ee55aefb72682328204b77cde357",
+      "line_counts": {
+        "host": 4
+      }
+    },
+    {
+      "task": "dbt-sales-funnel-analysis",
+      "digest": "sha256:faf35786298293c75b0fe11213d8eb08312f94e16cf3d71e8d5b469f24ae05ec",
+      "hub_sha256": "040c57267ccd618229c302f060ba7a84ca87773c28656fdbbdb4971ab16f2807",
+      "git_sha256": "edb7b0e94c7048e2566b5da6d7f375c667da058546da82b20c409c602afcb8a7",
+      "line_counts": {
+        "host": 4
+      }
+    },
+    {
+      "task": "dbt-session-attribution",
+      "digest": "sha256:5feb05d5c7be529040206c13583d1d2ebc907c078cade3b68ccd8699d6827ae0",
+      "hub_sha256": "70ad7edadc57b98f775a6906c955d449c5819f27ea46147c423bdda881ab4fb2",
+      "git_sha256": "9c6d6fa76d8d5658010566c46c8132d76747e4b4e3bb29d8df260a89713c8a9f",
+      "line_counts": {
+        "host": 4
+      }
+    },
+    {
+      "task": "dbt-supplier-payment-optimization",
+      "digest": "sha256:338a299bfda5fed36eb964781aaf2622672e6689c65a263d7f7fefe81c6b8cfc",
+      "hub_sha256": "c2772c25560663b42575db3a95ccc3794f5c9ec1eee49e50d1082568fa03c6c3",
+      "git_sha256": "3d3249aa6dd7ff5568414a8522ae14b5c0d8b854c95f8a9d94c93fb586df08d5",
+      "line_counts": {
+        "host": 4
+      }
+    },
+    {
+      "task": "dbt-test-orders-filter",
+      "digest": "sha256:fc98afc6439134a12496ddeec02b8e8f7343b3e84bed3e0ddb01b02bffdcea6d",
+      "hub_sha256": "059a28c846354d2ad3a8df9dd42ad7ee6034caa764aa62ace626960580c81a15",
+      "git_sha256": "02c844c558016a9f34f56c02f6e1a9262af2430edf42326910c7bca36a8ceffb",
+      "line_counts": {
+        "host": 4
+      }
+    },
+    {
+      "task": "dbt-three-way-matching",
+      "digest": "sha256:973fa7906d0863620981500061510d4a55af55f86acff43bb61aa7ef4a737ffd",
+      "hub_sha256": "5de8ed3c7f4085fc0405313ae20dd5b00ddfe02f611a9bfe7b377a538bae05a6",
+      "git_sha256": "e6bc9282a4693d470c3b7881486f9c44f7edb716dda74c740232876c23b1d5b5",
+      "line_counts": {
+        "host": 4
+      }
+    },
+    {
+      "task": "dbt-weekly-sales-growth",
+      "digest": "sha256:d85ecfddfe879ca351754d93925935cb3e578df9904c0b3ae2643e5984d46f67",
+      "hub_sha256": "001750d2552ce2d60c5e6f7e3d397365f481e673b49904c119a60ef2afaed83e",
+      "git_sha256": "fa9bd0a4cc3ae44512e07008c45fa9daf1a9f0b3f6c082f75cffe30825454233",
+      "line_counts": {
+        "host": 4
+      }
+    },
+    {
+      "task": "late-arriving-orders-reconciliation",
+      "digest": "sha256:2d0e7a61942f8c75c5a1809831d2027569d28953b2f69912233fad5fabbdb7e5",
+      "hub_sha256": "7eecd9272fa973fca15c24e8317a5147a3e76fae579d52b1a884e2c1e9b6e2cf",
+      "git_sha256": "cec369463f64124f3e3d70d2842c71d33a91b225354ecd81c526b0267e82b256",
+      "line_counts": {
+        "host": 4
+      }
+    },
+    {
+      "task": "promotional-lift-analysis",
+      "digest": "sha256:8b58db2574716a86e3ca390d80ea014798a818094db69a3eff8fd3738abda10c",
+      "hub_sha256": "419ea5dad931e447686ae149948299d0fafe23b0c16839650cde54a35e1ab2a4",
+      "git_sha256": "9251823f4b4be65afb7cdb04391e27caaa59e4726f3ec6eafd1904061d7d7483",
+      "line_counts": {
+        "host": 4,
+        "schema": 2
+      }
+    },
+    {
+      "task": "tier-migration-analysis",
+      "digest": "sha256:edbf5e77bd87e207205bb381d47ee2b4ab7e2ee8bd14b44198bfea8287666060",
+      "hub_sha256": "d0d691179aad5a5b7b8d40751654bb01290edaae9684fea7eb0b946bbe581f60",
+      "git_sha256": "2fc6f06b8197ba8ef91935abfd76a00c4e067582ec55141b4f2b6ae4c5352ef5",
+      "line_counts": {
+        "host": 4
+      }
+    },
+    {
+      "task": "time-decay-attribution-model",
+      "digest": "sha256:06dccc020bae74c0b9dfda79bc4cdd45cfc4db25a868d5b5f5890ee3f1ae148a",
+      "hub_sha256": "df51e65d28896e7ec6840b04c86470129a0ab9a7c892cf607d74880d4fa08ef5",
+      "git_sha256": "a9c6cd21d385ba853320e0d3cf70c99effc47807ca22c4f8decec6e4737c7444",
+      "line_counts": {
+        "host": 4,
+        "schema": 2
+      }
+    },
+    {
+      "task": "web-session-quality-scoring",
+      "digest": "sha256:098e23f39c7025da16af21ee8aa41af8dc82be91935f138fb384e7fc03af82ac",
+      "hub_sha256": "f129848434bd0ed5756b24b19aae21692497d8c4faffc07c7e616f1b5f218f2d",
+      "git_sha256": "89fc5b1adbd163b1522ede61713ea777c5c9602052a2a065d74c30ffbac1c495",
+      "line_counts": {
+        "host": 4
+      }
+    }
+  ]
+}
