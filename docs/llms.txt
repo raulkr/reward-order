@@ -1,5 +1,13 @@
 # Reward Order
 
+## Did upstream grader changes move real scores?
+
+[Explore 1,000 new trials](https://raulkr.github.io/reward-order/upstream-1000/) · [Use the GitHub Action](https://github.com/raulkr/reward-order/tree/v0.9.0/integration/upstream) · [JSON](https://raulkr.github.io/reward-order/upstream-1000/results.json) · [CSV](https://raulkr.github.io/reward-order/upstream-1000/results.csv) · [Reproduce the study](https://github.com/raulkr/reward-order/tree/v0.9.0/audits/upstream-1000)
+
+We compared 153 task directories on four Harbor benchmark releases with their archived graders. **12 of 633 comparable scores rose from zero to one.** The other 621 stayed the same. Six gains came from a reward-writing bug that Snowflake had already fixed. Six came from revised music harmony rules. This selected sample measures score changes only. No official rewards changed.
+
+The GitHub Action matches changed grader files to historical attempts, reruns reviewed versions in offline containers and reports which scores moved. New grader versions require review before execution. [Terminal-Bench run](https://github.com/raulkr/reward-order/actions/runs/51279974606) · [Data Engineering Bench run](https://github.com/raulkr/reward-order/actions/runs/51280764313)
+
 ## What changed on 1,000 real Harbor attempts?
 
 [Explore the audit](https://raulkr.github.io/reward-order/attempts-1000/) · [JSON](https://raulkr.github.io/reward-order/attempts-1000/results.json) · [CSV](https://raulkr.github.io/reward-order/attempts-1000/results.csv) · [Method and code](https://github.com/raulkr/reward-order/tree/v0.8.0/audits/attempts-1000) · [Paired results](https://raulkr.github.io/reward-order/attempts-1000/monthly.json)

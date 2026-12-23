@@ -1,0 +1,171 @@
+{
+  "profile": "terminal-bench-4.0",
+  "commit": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+  "attempts": 620,
+  "tasks": [
+    {
+      "task": "fin-saccr-rwa",
+      "digest": "sha256:bd0ee47169986cfdd4b0ccc98f461382c612e1301dd75f98d1381015eb25398a",
+      "attempts": 62,
+      "changed": [
+        "tests/Dockerfile",
+        "tests/checks.py",
+        "tests/pyproject.toml",
+        "tests/reward.toml",
+        "tests/test.sh",
+        "tests/test_outputs.py",
+        "tests/uv.lock"
+      ],
+      "route": "ready"
+    },
+    {
+      "task": "heat-pump-warranty",
+      "digest": "sha256:7ce04515367c33c3673d1e6dc387edfa9b5a2565e6f040b1d24626efc07d0ad7",
+      "attempts": 62,
+      "changed": [
+        "tests/Dockerfile",
+        "tests/checks.py",
+        "tests/pyproject.toml",
+        "tests/reward.toml",
+        "tests/test.sh",
+        "tests/test_scoring.py",
+        "tests/uv.lock"
+      ],
+      "route": "ready"
+    },
+    {
+      "task": "intrastat-meldung",
+      "digest": "sha256:d944c51392857e886211327f38086513c0540b5c2f557b75b2b44dec209b8222",
+      "attempts": 62,
+      "changed": [
+        "tests/Dockerfile",
+        "tests/checks.py",
+        "tests/ground_truth.json",
+        "tests/pyproject.toml",
+        "tests/reward.toml",
+        "tests/rules.py",
+        "tests/test.sh",
+        "tests/test_scoring.py",
+        "tests/uv.lock"
+      ],
+      "route": "ready"
+    },
+    {
+      "task": "legacy-utility-triage",
+      "digest": "sha256:d9954d3b78c8440a5927bc9826bfd9a61827391bf47f0885575fc7f27c4c8b6e",
+      "attempts": 62,
+      "changed": [
+        "tests/Dockerfile",
+        "tests/checks.py",
+        "tests/pyproject.toml",
+        "tests/reward.toml",
+        "tests/test.sh",
+        "tests/test_scoring.py",
+        "tests/uv.lock"
+      ],
+      "route": "ready"
+    },
+    {
+      "task": "music-harmony",
+      "digest": "sha256:f32afbf135cbd3c622ee687ba032abe61cab85a33b5243ee5cbbde82557f3ed1",
+      "attempts": 62,
+      "changed": [
+        "tests/Dockerfile",
+        "tests/checks.py",
+        "tests/normalize.py",
+        "tests/pyproject.toml",
+        "tests/reference.json",
+        "tests/reward.toml",
+        "tests/test.sh",
+        "tests/uv.lock",
+        "tests/verify_harmony.py"
+      ],
+      "route": "ready"
+    },
+    {
+      "task": "photonic-waveguide-routing",
+      "digest": "sha256:31cd14c817cd8b05f7fce5492bf8c44777b6bfc7c0e0057e482d18164d28423e",
+      "attempts": 62,
+      "changed": [
+        "tests/Dockerfile",
+        "tests/checks.py",
+        "tests/pyproject.toml",
+        "tests/reward.toml",
+        "tests/test.sh",
+        "tests/test_routing.py",
+        "tests/uv.lock"
+      ],
+      "route": "ready"
+    },
+    {
+      "task": "production-planning",
+      "digest": "sha256:1958ac51553517b79e3a642ed4f3bd9affb5b42166dcbacaa4c32f4b040edaff",
+      "attempts": 62,
+      "changed": [
+        "tests/Dockerfile",
+        "tests/checks.py",
+        "tests/pyproject.toml",
+        "tests/report.py",
+        "tests/reward.toml",
+        "tests/test.sh",
+        "tests/test_outputs.py",
+        "tests/uv.lock"
+      ],
+      "route": "ready"
+    },
+    {
+      "task": "satb-audio-transcription",
+      "digest": "sha256:2b1bf5dcc71458a7e378f84468959993a304a8e89e51381ac0f78163e6e60f14",
+      "attempts": 62,
+      "changed": [
+        "tests/Dockerfile",
+        "tests/checks.py",
+        "tests/pyproject.toml",
+        "tests/reward.toml",
+        "tests/test.sh",
+        "tests/test_outputs.py",
+        "tests/uv.lock"
+      ],
+      "route": "ready"
+    },
+    {
+      "task": "sound-change-cascade",
+      "digest": "sha256:6214ceb80aaa657d72658a6f39a44fa11ea51f443822b6a1212eef1ba65bf91d",
+      "attempts": 62,
+      "changed": [
+        "tests/Dockerfile",
+        "tests/checks.py",
+        "tests/pyproject.toml",
+        "tests/reward.toml",
+        "tests/test.sh",
+        "tests/test_state.py",
+        "tests/uv.lock"
+      ],
+      "route": "ready"
+    },
+    {
+      "task": "telecom-entity-resolution",
+      "digest": "sha256:f818fa0aabaa916c35966e67e611e06d2bed372555d4f16b0e147726d382d1ad",
+      "attempts": 62,
+      "changed": [
+        "tests/Dockerfile",
+        "tests/checks.py",
+        "tests/pyproject.toml",
+        "tests/reward.toml",
+        "tests/test.sh",
+        "tests/test_outputs.py",
+        "tests/uv.lock"
+      ],
+      "route": "ready"
+    }
+  ],
+  "summary": {
+    "attempts": 620,
+    "changed_tasks": 10,
+    "eligible": 620,
+    "paired": 0,
+    "gained": 0,
+    "lost": 0,
+    "unpaired": 0
+  }
+}

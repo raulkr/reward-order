@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>@@changed@@ score changes in @@paired@@ paired Harbor replays · Reward Order</title>
+<meta name="description" content="What happens when upstream graders change? Explore 1,000 new Harbor attempts, @@paired@@ comparable replays and the GitHub Action that measured them.">
+<link rel="canonical" href="https://raulkr.github.io/reward-order/upstream-1000/">
+<link rel="alternate" type="application/json" href="results.json"><link rel="icon" href="data:,">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Replaying upstream grader changes on 1,000 Harbor attempts","datePublished":"2026-12-23","version":"0.9.0","url":"https://raulkr.github.io/reward-order/upstream-1000/","description":"Paired historical verifier runs and explicit exclusions on four benchmark releases. Selected sample.","distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://raulkr.github.io/reward-order/upstream-1000/results.json"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://raulkr.github.io/reward-order/upstream-1000/results.csv"}]}</script>
+<style>
+@@css@@
+#map .paired{background:#51806a}
+#map .flip{background:var(--accent)}
+#map b{border-radius:1px}
+.hero h1{font-size:clamp(48px,5.7vw,80px)}
+.hero h1 em{font-style:normal;color:var(--accent)}
+#cohort th:first-child{width:auto}
+#cohort td:first-child{max-width:210px}
+#cohort tbody tr:hover{background:#e6ede3}
+#cases .columns{grid-template-columns:repeat(2,1fr);gap:5%}
+#cases h3{margin:0 0 14px}
+#replay{display:grid;grid-template-columns:1fr 1.15fr;gap:5%}
+#replay td,#replay th{padding-top:7px;padding-bottom:7px}
+#replay td:first-child{text-align:left;width:60%;overflow-wrap:anywhere}
+#replay table{font-size:14px}
+#replay td.after{font-weight:700}
+#replay .cta{background:var(--paper);color:var(--ink)}
+#replay a.cta:hover{color:var(--accent)}
+#replay p{margin:18px 0}
+#replay h2{margin-top:13px}
+#replay .links a{display:inline-block}
+#replay table a{display:inline;text-underline-offset:3px}
+#attempts{padding-top:48px}
+#attempts .entry{grid-template-columns:1.3fr .92fr 1fr}
+#attempts .entry a{margin-right:10px}
+#attempts .entry small{overflow-wrap:anywhere}
+#attempts .entry .flip{color:var(--accent)}
+#attempts [role=status]{font-size:14px}
+#cases .intro{font-size:18px}
+@media(max-width:840px){#cases .columns,#replay{grid-template-columns:1fr;gap:22px}#attempts .entry{grid-template-columns:1.3fr 1fr}#replay td:first-child{width:auto}.legend{gap:11px}}
+@media(max-width:560px){#replay table{font-size:12px}#cohort td,#cohort th{padding:9px 3px}#cohort td:first-child{width:39%}header{gap:12px}.hero h1{font-size:clamp(43px,11.6vw,60px)}#cohort th{font-size:10px}.entry{font-size:13px}nav{gap:10px}}
+</style></head>
+@@brand@@
+<nav><a href="#cases">Findings</a><a href="#attempts">Trials</a><a href="@@action@@">GitHub Action ↗</a></nav></header>
+<main>
+<div class="hero">
+<div><div class="meta">Field study 09 · 23 December 2026</div>
+<h1>Same work.<br><em>@@changed@@ scores changed.</em></h1>
+<p>We checked 1,000 new Harbor attempts against upstream grader changes. For @@paired@@, we could score the same work twice and reproduce the original result. @@direction@@</p>
+<div class="links"><a class="cta" href="#attempts">Inspect the changes ↓</a><a href="results.json">JSON</a><a href="results.csv">CSV</a></div></div>
+<figure><figcaption><span>One square per attempt</span><span>1,000 attempts</span></figcaption>
+<div id="map" aria-hidden="true">@@map@@</div>
+<div class="legend"><span style="--c:#ab361e">@@changed@@ changed</span><span style="--c:#51806a">@@stable@@ stable</span><span style="--c:#d3ded1">@@excluded@@ without a pair</span></div>
+</figure></div>
+<section id="cases"><div class="meta">01 &nbsp; / &nbsp; Findings</div>
+<h2>Why did the scores move?</h2>
+<p class="intro">@@finding@@ The comparison measures what the newer grader would award. No official score was updated.</p>
+<div class="columns">
+<article><span class="meta">Cart recovery &nbsp; / &nbsp; 0 → 6 passes out of 6</span><h3>A crash erased the reward</h3>
+<p>On all six dbt projects the old grader computed a score, then tried to save a variable that did not exist. We reproduced the same error seen in the original logs. Snowflake merged the fix in August. The September and November attempts still used the older version.</p>
+<a href="#task-dbt-cart-abandonment-recovery">Six attempts ↓</a> &nbsp; · &nbsp; <a href="https://github.com/Snowflake-Labs/data-eng-bench/pull/4">Snowflake fix ↗</a></article>
+<article><span class="meta">Music harmony &nbsp; / &nbsp; 3 → 9 passes out of 61</span><h3>The rules changed</h3>
+<p>Four submissions had failed only a leading-tone rule, one only a chord-spelling rule and one both. The revision allows a note to be held in certain passages and recognizes more seventh chords. All six passed the newer grader’s 13 checks. That does not prove that every piece was correct.</p>
+<a href="#task-music-harmony">62 attempts ↓</a> &nbsp; · &nbsp; <a href="https://github.com/raulkr/reward-order/blob/v0.9.0/audits/upstream-1000/MUSIC.md">Rule evidence ↗</a></article>
+</div></section>
+<section id="replay"><div><div class="meta">02 &nbsp; / &nbsp; Paired replays</div>
+<h2>@@old_passes@@ passes before.<br>@@new_passes@@ after.</h2>
+<p>We kept the work fixed and ran each version of the grader. @@rate@@% of the @@paired@@ comparable attempts changed. We selected tasks with known revisions and available evidence, so the percentage only describes this sample.</p>
+<p class="sub">In FIFO inventory, passing checks rose from 245 to 263, yet every attempt still failed at least one check. In supplier scorecard, two more checks passed. Neither change moved a final score.</p>
+<div class="links"><a class="cta" href="@@action@@">Use the GitHub Action ↗</a><a href="@@method@@">Reproduce the study</a></div></div>
+<div><table><thead><tr><th>Task</th><th>Pairs</th><th>Before</th><th>After</th></tr></thead><tbody>@@tasktable@@</tbody>
+<tfoot><tr><td>Total</td><td>@@paired@@</td><td>@@old_passes@@</td><td>@@new_passes@@</td></tr></tfoot></table><div class="sub">Before and after count passing submissions. Choose a task to see its trials, including any excluded attempts.</div></div>
+</section>
+<section id="scope"><div class="meta">03 &nbsp; / &nbsp; Coverage</div><h2>From 1,000 attempts to @@paired@@ pairs</h2>
+<p class="intro">The scan compared files in 153 task test directories. Changes in 50 directories touched 856 attempts. We skipped 216 with connection changes specific to Snowflake because the runs used DuckDB. Two more needed a new model judgment.</p>
+<table id="cohort"><thead><tr><th>Benchmark</th><th>Tasks</th><th>Trials</th><th>Sent to replay</th><th>Paired</th><th>Changed</th></tr></thead><tbody>@@benchmarks@@</tbody>
+<tfoot><tr><td>Total</td><td>153</td><td>1,000</td><td>638</td><td>@@paired@@</td><td>@@changed@@</td></tr></tfoot></table>
+<p class="sub">@@gaps@@ A dash means the benchmark had no matched comparisons.</p>
+<details><summary>How much was automatic?</summary><p>Given a Git checkout and the frozen roster, the Action hashes the grader files, finds changed tasks and maps them to historical attempts. Reviewed versions can trigger a replay. The runner checks the old reward before counting a change and publishes per-trial results.</p>
+<p>We chose the tasks, identified which files each grader needed and reviewed how to reconstruct dbt projects. Nine Jitto attempts required edits specific to their traces. New, unfamiliar grader versions are reported for review. The Action does not run arbitrary code from a new pull request.</p>
+<p><a href="https://github.com/raulkr/reward-order/actions/runs/51279974606">Terminal-Bench run</a> · <a href="https://github.com/raulkr/reward-order/actions/runs/@@snowrun@@">Data Engineering Bench run</a> · <a href="@@method@@/plans">Git scans</a></p></details>
+<details><summary>What makes two scores comparable?</summary><p>We verified all 1,000 archives, recorded rewards and locked task digests. 635 matched by internal ID, 365 by trial name and start time within a millisecond. Trial IDs, archive hashes and trajectory hashes were disjoint from the two earlier cohorts.</p>
+<p>Terminal-Bench used saved files in a shared runtime for each pair. The original grader had to reproduce the recorded 0 or 1. For the 18 reconstructed Data Engineering Bench projects, the archived outcomes of every named test also had to agree. Reproducing a score cannot certify every detail of a historical environment.</p>
+<p><a href="https://github.com/raulkr/reward-order/blob/v0.9.0/audits/upstream-1000/PROTOCOL.md">Selection protocol</a> · <a href="https://github.com/raulkr/reward-order/blob/v0.9.0/audits/upstream-1000/TB_SOURCES.md">Terminal-Bench versions</a> · <a href="https://github.com/raulkr/reward-order/blob/v0.9.0/audits/upstream-1000/SNOW.md">Data Engineering Bench evidence</a></p></details>
+</section>
+<section id="attempts"><div class="meta">04 &nbsp; / &nbsp; Trial index</div><h2>Inspect the attempts</h2><p>Start with the changed scores. Clear the filters to see every trial and why some could not be compared.</p>
+<div class="controls"><label>Search<input id="query" type="search" placeholder="Task, trial, model or agent"></label>
+<label>Benchmark<select id="bench"><option value="">All benchmarks</option>@@options@@</select></label>
+<label>Outcome<select id="filter"><option value="changed" selected>Score changed</option><option value="">All outcomes</option><option value="stable">Same score</option><option value="paired">All pairs</option><option value="excluded">Without a pair</option>@@filters@@</select></label>
+<button type="button" id="clear">Clear</button></div>
+<div class="pager"><span role="status" id="total">Loading trial index…</span><div><button id="prev" disabled>Previous</button><button id="next" disabled>Next</button></div></div>
+<div id="log"></div><noscript>Download the CSV or JSON above to see the full trial index without JavaScript.</noscript></section>
+</main>
+<footer><a class="brand" href="../">Reward Order</a><a href="../attempts-1000/">Previous 1,000 attempts</a><a href="../replay-84/">First 84 replays</a><a href="@@method@@">Source &amp; method ↗</a></footer>
+<script>
+const el=id=>document.getElementById(id);
+const reasons=@@reasons@@;
+function show(data){
+const names=Object.fromEntries(data.benchmarks.map(b=>[b.benchmark,b.label]));
+const rows=data.rows.sort((a,b)=>Number(!!b.delta)-Number(!!a.delta)||a.task.localeCompare(b.task));
+let page=0;
+function add(parent,kind,txt){const e=document.createElement(kind);e.textContent=txt;parent.append(e);return e}
+function render(){
+ const q=el('query').value.trim().toLowerCase(), b=el('bench').value, f=el('filter').value;
+ const checks={changed:r=>!!r.delta,stable:r=>r.delta===0,excluded:r=>r.status!=='paired'};
+ const matches=rows.filter(r=>(!b||r.benchmark===b)&&(!f||(checks[f]?checks[f](r):r.status===f))&&(!q||[r.trial,r.job,r.model,r.task,r.agent].join(' ').toLowerCase().includes(q)));
+ const start=page*12,end=Math.min(start+12,matches.length);
+ el('prev').disabled=!page;el('next').disabled=end===matches.length;
+ el('total').textContent=matches.length?(start+1)+'–'+end+' of '+matches.length.toLocaleString('en-US')+' attempts':'No matching attempts';
+ const log=el('log');log.replaceChildren();
+ for(const r of matches.slice(start,end)){
+  const div=add(log,'div','');div.className='entry';
+  const title=add(div,'div','');add(title,'strong',r.task);add(title,'small',names[r.benchmark]);
+  const links=add(title,'small','');add(links,'a','Trial '+r.trial.slice(0,8)).href='#trial-'+r.trial;
+  add(links,'a','Job ↗').href='https://hub.harborframework.com/jobs/'+r.job;
+  const score=add(div,'div','');
+  if(r.status==='paired'){const tag=add(score,'strong',r.baseline+' → '+r.replay);tag.className=r.delta?'flip':'';add(score,'small',r.delta?'Score changed':'Same score')}
+  else{add(score,'strong',reasons[r.status]);add(score,'small','Recorded '+r.recorded+' · excluded')}
+  const info=add(div,'div',r.model);add(info,'small',r.agent+' · '+r.revision.slice(0,8))
+ }
+}
+function clear(q=''){page=0;el('filter').value='';el('bench').value='';el('query').value=q;render()}
+function jump(){
+ const m=location.hash.match(/^#(task|trial)-([a-z0-9-]+)$/);if(!m)return;
+ clear(m[2]);el('attempts').scrollIntoView()
+}
+function resetHash(){if(location.hash.match(/^#(task|trial)-/))history.replaceState(null,'',location.pathname+'#attempts')}
+for(const id of ['bench','query','filter'])el(id).oninput=()=>{page=0;resetHash();render()};
+el('clear').onclick=()=>{resetHash();clear()};
+for(const k of ['prev','next'])el(k).onclick=()=>{page+=k==='prev'?-1:1;render();el('attempts').scrollIntoView()};
+window.addEventListener('hashchange',jump);render();jump()
+}
+fetch('results.json').then(r=>r.json()).then(show).catch(()=>el('total').textContent='Could not load the index. Use the CSV or JSON above.')
+</script></body></html>

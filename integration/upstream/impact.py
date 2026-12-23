@@ -190,6 +190,17 @@ def main():
             print(f"{summary['eligible']} attempts match replay adapters. {summary['paired']} paired, {summary['gained']} gained, {summary['lost']} lost, {summary['unpaired']} unresolved in runs.\n",file=out)
             if not args.replay:
                 print('Scan only. No scores were recomputed.\n',file=out)
+            if pairs:
+                print('| Task | Paired | Gained | Lost | Excluded |\n|---|---:|---:|---:|---:|',file=out)
+                for t in mapped:
+                    cases=[r for r in pairs if r['task']==t['task']]
+                    if not cases:
+                        continue
+                    complete=sum(r['status']=='paired' for r in cases)
+                    gains=sum(r['delta']==1 for r in cases)
+                    losses=sum(r['delta']==-1 for r in cases)
+                    print(f"| {t['task']} | {complete} | {gains} | {losses} | {len(cases)-complete} |",file=out)
+                print('\n### Grader revisions\n',file=out)
             print('| Task | Files changed | Attempts | Route |\n|---|---:|---:|---|',file=out)
             for t in mapped:
                 if t['changed']:

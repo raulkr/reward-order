@@ -1,0 +1,368 @@
+{
+  "profile": "data-eng-bench",
+  "commit": "74d4bcd4192e1959754f683841f9f602b8bc86e1",
+  "attempts": 234,
+  "tasks": [
+    {
+      "task": "cohort-retention-matrix",
+      "digest": "sha256:90ba6b3940bf2725a1b3724319c86560593aa937501e4f7541f1e6eb07b2d039",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    },
+    {
+      "task": "dbt-abc-classification",
+      "digest": "sha256:175640dd30654362c7b74fa3e02347eb05255ba150f52e49b9a0d0a5fd40fc12",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    },
+    {
+      "task": "dbt-basket-composition-analysis",
+      "digest": "sha256:5279b980c8b86568c9eccf782c8bf7aefa850f71888e66c8328d3b143d854e7d",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    },
+    {
+      "task": "dbt-campaign-performance",
+      "digest": "sha256:b73e3d3691ab37cc114b3ab9158a7a5be069dd6b5e37dda1160a2e21bc67faaa",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    },
+    {
+      "task": "dbt-carrier-delivery-performance",
+      "digest": "sha256:d8031ff9590330e90eaefb3c4830e9223c57399af5aff775ecb4356bd43b0d9c",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    },
+    {
+      "task": "dbt-cart-abandonment-recovery",
+      "digest": "sha256:065f5421ea777864d0353efcbed30ec5616be09c2d7eb39df5687434b100059d",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "ready"
+    },
+    {
+      "task": "dbt-channel-attribution-analysis",
+      "digest": "sha256:21118fa85d2abc5d234bef00563e4e638cd1fbeb5cad45387c32dc360966c26c",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    },
+    {
+      "task": "dbt-customer-cohort-retention",
+      "digest": "sha256:e14a0d8757babfde33f8bc65a70f0cc183bba173d5eb1358a223a5fcfa695861",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    },
+    {
+      "task": "dbt-customer-geographic",
+      "digest": "sha256:9722d9a665735bf0849f5105d2c9f8e1029fa8efdc2fdfa82b628b6b711a9b5d",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    },
+    {
+      "task": "dbt-customer-ltv-fix",
+      "digest": "sha256:9427343d6e0210bb97ea6e8ef7ae75b5c13ab5bd905440e65a0ac3273652e17d",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    },
+    {
+      "task": "dbt-customer-order-analytics",
+      "digest": "sha256:500afbb530bf7744245aefa70dff3707eff6d519ce7c287546493e2895536aa4",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    },
+    {
+      "task": "dbt-email-campaign-tracker",
+      "digest": "sha256:ad0376a5f7d10f38046440c4d481a5aacd2947d194c4c027cc810e8cafd3f336",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    },
+    {
+      "task": "dbt-exchange-rate-settlement-date",
+      "digest": "sha256:30a4274fb3f2088581b5a4346efdf7882fdfd73f5f3a9c1c4142c907e1ea1be2",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    },
+    {
+      "task": "dbt-fix-customer-ltv",
+      "digest": "sha256:1bc387b3be9992f848d7fa389e2cb76b5cc00959fb803d2519c16a79c1cab098",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    },
+    {
+      "task": "dbt-fix-daily-cohorts",
+      "digest": "sha256:21f05dda101e07006aefe42be9ce6878617fb64253ea2fd850b858c8bc49a036",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    },
+    {
+      "task": "dbt-fix-daily-revenue",
+      "digest": "sha256:64450fdad2f924351922d62d30471cf8bbd4d576fb3a239f13dee1ab00d93aee",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    },
+    {
+      "task": "dbt-fix-multi-touch-attribution",
+      "digest": "sha256:65a3d73766edb6a480e0d858d16aee660d9356ba72db918813279b820c01ec46",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    },
+    {
+      "task": "dbt-fix-product-metrics",
+      "digest": "sha256:151d92c1dc4f3663033e2a11801351007cca952e54f8d24499e345388a8a4efb",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    },
+    {
+      "task": "dbt-fix-refund-reconciliation",
+      "digest": "sha256:45b7c3e1a221bf6030651373edf117c997266d97fb201ceec249d336340f2f0f",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    },
+    {
+      "task": "dbt-fix-repeat-purchase-cohort-revenue",
+      "digest": "sha256:f5c8dd965ba67b8079c14df456597f9894f80fca62a0a5deda180979df784a63",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    },
+    {
+      "task": "dbt-fix-timezone-sales",
+      "digest": "sha256:d469e82b15afadd16e7942c5ad119c6ae867f618101fa53a81e6562a3bee5db8",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    },
+    {
+      "task": "dbt-fulfillment-sla",
+      "digest": "sha256:1831812f51211bc7de634bfbc0d0d985af01046d3a16797049d1ac61f0402daf",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    },
+    {
+      "task": "dbt-gl-reconciliation",
+      "digest": "sha256:555d902640cb547406c88453f55710406b66a0a8be9273fd19ba5a76530831fe",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    },
+    {
+      "task": "dbt-harbor-warehouse-capacity",
+      "digest": "sha256:f6c208091522fed6e4083360c7453f3a8b5c135d524a70692eca9f0ea1a93579",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    },
+    {
+      "task": "dbt-incremental-late-arriving-sales",
+      "digest": "sha256:1ada55953634f14f74396a88b5b02b4c21f2d22c29074aefc3e3e98b0415d4c5",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    },
+    {
+      "task": "dbt-multicurrency-lifo",
+      "digest": "sha256:e056a905bcbf6a4078740450f09f2857ff49d3dc6fd7921dcebd16de0a52256c",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    },
+    {
+      "task": "dbt-order-reconciliation",
+      "digest": "sha256:6bd0edcb2f03b628e17be1a6a706d36ef72e19e4c59f4f1624b276a9ae843274",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    },
+    {
+      "task": "dbt-payment-analytics",
+      "digest": "sha256:fad1560ba5f2696ee8edb50a9e1e32fe74a336a0d650cc288bf9a913d210b367",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    },
+    {
+      "task": "dbt-payment-fraud-analysis",
+      "digest": "sha256:17e79b44369b7dc837ef21d6fb3717b4e98cc05b263ad190ceb89e56743060e0",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    },
+    {
+      "task": "dbt-price-elasticity",
+      "digest": "sha256:3835b15f8321d08a03d097bcb37480404948ec9d15202b289cb8ac1fcfceb034",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    },
+    {
+      "task": "dbt-retail-task-04-market-roi",
+      "digest": "sha256:34815d790275766939795a5ec51b6cc20f17cf6598080f28d660c9030d1ed33d",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    },
+    {
+      "task": "dbt-supplier-scorecard",
+      "digest": "sha256:a05b911116578b701db6b4eb3f78dbb4ff430de3fa57c6dd1a79e6e4aa5c7719",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "ready"
+    },
+    {
+      "task": "dbt-web-session-analytics",
+      "digest": "sha256:de6b92a46a21444666fcbd9f0521f3643d1420b3597f592f782973a85625c806",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    },
+    {
+      "task": "deferred-revenue-recognition",
+      "digest": "sha256:35cd0bb1b185c27cffa535d64c4128169c80167d02f960071d6f0c3d58d556fc",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    },
+    {
+      "task": "fifo-inventory-cogs",
+      "digest": "sha256:a1b76b0a20493e43f2ce61d0f672065e50c6fede2051442ed80599762d20c7d3",
+      "attempts": 6,
+      "changed": [
+        "tests/private_data/expected_results.txt",
+        "tests/test_outputs.py"
+      ],
+      "route": "ready"
+    },
+    {
+      "task": "marketing-campaigns-harbor",
+      "digest": "sha256:7b6f4817e17699c463171056a3a6c984f2f9eac70ed87d7460e1250cb74fe86e",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    },
+    {
+      "task": "payment-risk-scoring",
+      "digest": "sha256:0b99a7ae764374b215eb2a2bf13775eddcfc6cb0f0bf58b460f96d7d50ce2798",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    },
+    {
+      "task": "pos-operations",
+      "digest": "sha256:12bb2155d0dcffa939e17662e98085ec45139571375c56c17f4ca85b04ec3e63",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    },
+    {
+      "task": "shipping-fulfillment-quality-scoring",
+      "digest": "sha256:311a7885a65562fc6ba427a6dab93effc57680534d85deed176e01528a4ec399",
+      "attempts": 6,
+      "changed": [
+        "tests/test_outputs.py"
+      ],
+      "route": "connection-only"
+    }
+  ],
+  "summary": {
+    "attempts": 234,
+    "changed_tasks": 39,
+    "eligible": 18,
+    "paired": 0,
+    "gained": 0,
+    "lost": 0,
+    "unpaired": 0
+  }
+}
